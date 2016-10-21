@@ -11,10 +11,16 @@ Follow the instructions at: [How to connect to the Nextcloud Box](How-to-connect
 
 # 3. Add your external domain to Nextcloud
 
+List the domains you're currently using
+
+`# sudo nextcloud.occ config:system:get trusted_domains`
+
+Create a new entry
+
 `# sudo nextcloud.occ config:system:set trusted_domains 2
 --value=your.domain`
 
-*Note: replace "your.domain" with the domain name registered at step 1*
+*Note: replace "your.domain" with the domain name registered at step 1 and replace the number 2 with the actual number where the new entry will be created. For a 3rd entry, you would use the number 3*
 
 # 4. Enable HTTPS
 
