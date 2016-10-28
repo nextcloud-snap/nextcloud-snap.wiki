@@ -4,6 +4,8 @@ This documentation is about providing help for both, users of the [Nextcloud Box
 
 A snap is a package which contains a confined application running on the snapd platform which is available for many Linux distributions. For more information, please visit: http://snapcraft.io
 
+If you want to discuss the Box or ask questions, [see this forum topic](https://help.nextcloud.com/t/the-great-nextcloud-box-topic/3510).
+
 ## Current issues
 
 Unfortunately, a broken OS component was pushed to the Box at the end of September. Since then a fix has been developed, but one of the component won't be automatically updated and **ALL** users are required to use a terminal app to fix the problem. This will be fixed in the next image which is going to be released to the manufacturer soon.
