@@ -8,19 +8,7 @@ If you want to discuss the Box or ask questions, [see this forum topic](https://
 
 ## Current issues
 
-Unfortunately, a broken OS component was pushed to the Box at the end of September. Since then a fix has been developed, but one of the component won't be automatically updated and **ALL** users are required to use a terminal app to fix the problem. This will be fixed in the next image which is going to be released to the manufacturer soon.
-
-### Windows
-
-1. [Connect to the Box](https://github.com/nextcloud/nextcloud-snap/wiki/How-to-connect-to-the-Nextcloud-Box)
-1. Type `sudo apt update && sudo apt dist-upgrade` and press "Enter"
-1. Press the "y" key to accept the proposed changes
-1. Type `sudo snap refresh ubuntu-core` and press "Enter"
-1. Type `sudo snap refresh` and press "Enter"
-
-*Note: You will be asked for a password. Type in the password you used for step 1*
-
-*Note2: It's important to refresh all snaps after you're updated ubuntu-core*
+We keep a list of problems and solution [in this wiki post](https://github.com/nextcloud/nextcloud-snap/wiki/Problems-and-their-solutions).
 
 ## Users
 
