@@ -5,6 +5,8 @@
 1. Open both port 80 and port 443
 1. Forward both ports to the IP used by your Box
 
+If your Internet Service Provider and Router supports IPv6, the Nextcloud Box already has a public IP address. Just look up your IPv6 address (e.g. `2001:0db8:85a3:0000:0000:8a2e:0370:7334`) and point your domain to it. Of course this restricts access to your Box to devices/services that support IPv6.
+
 # 2. Connect to the Box
 
 Follow the instructions at: [How to connect to the Nextcloud Box.](How-to-connect-to-the-Nextcloud-Box) Note that this only works AFTER you have initiated and installed your Nextcloud Box via the web interface, see [Getting Started](Getting-started)
