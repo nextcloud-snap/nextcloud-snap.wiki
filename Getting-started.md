@@ -10,10 +10,12 @@ On the [Nextcloud Box website](https://nextcloud.com/box) you can find pictures 
 1. Plug the the microUSB male connector into the side of the computer (lead it over the hard drive) 
 1. Place the microUSB female connector in the corner shown on the diagram
 1. Make sure all cables stay inside the box by using the half-rounded plastic cable guide, as shown on the diagram
+ * this can require some pushing, don't worry, the cables can handle the bend.
 1. Connect the separate USB cable to the female microUSB connector (do not yet connect it to the charger!)
 1. Connect the network cable and lead it out over the cable which will be connected to the charger
 1. Insert the microSD card in the computer. You'll find a little hole for that on the opposite side of the USB ports
 1. Now that everything is connected, close the Box, plug the network cable in your wireless router and connect the USB cable to the charger to turn it all on.
+1. You will see some lights start to blink, red and green. Do not interrupt the first boot!
 
 *Note: The "computer" is the single-board computer that you've purchased to use in the Box. It's typically a Raspberry Pi 2.*
 
