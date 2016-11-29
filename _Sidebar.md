@@ -13,6 +13,7 @@
 	* [How to restart from scratch](How-to-restart-from-scratch)
 	* [Advanced configurations](Advanced-configurations)
 	* [**User FAQ**](User-FAQ)
+	* [Hardware support](Hardware-support)
 
 * Nextcloud Snap developers
 	* [Release strategy](Release-strategy)
