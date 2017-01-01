@@ -1,6 +1,7 @@
-There can be times when something goes really wrong and your SD card becomes unreadable. In this case, you may need to flash a new SD card and for this you will need to have a backup of the one you got with the Nextcloud Box.
+When it's time to restore, you can follow these guides:
 
-We can't currently provide a download link, but here is how to back up the image which currently ships with it.
+https://github.com/nextcloud/nextcloud-snap/wiki/Flashing-an-image
+
 
 ## Windows
 
