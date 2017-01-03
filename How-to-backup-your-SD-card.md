@@ -2,6 +2,7 @@ When it's time to restore, you can follow these guides:
 
 https://github.com/nextcloud/nextcloud-snap/wiki/Flashing-an-image
 
+There you can also find links to our images.
 
 ## Windows
 
