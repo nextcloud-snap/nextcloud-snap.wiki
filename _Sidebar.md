@@ -7,7 +7,7 @@
 	* [Connecting the Nextcloud Box to the Internet](Connecting-the-Nextcloud-Box-to-the-Internet)
 	* [How to backup your SD card](How-to-backup-your-SD-card)
 	* [Flashing an image](Flashing-an-image)
-	* [Enabling HTTPS (SSLS, TLS)](Enabling-HTTPS-(SSLS,-TLS))
+	* [Enabling HTTPS (SSL, TLS)](Enabling-HTTPS-(SSL,-TLS))
 	* [How to manage your snaps](How-to-manage-your-snaps)
 	* [Included CLI utilities](Included-CLI-utilities)
 	* [Finding files](Finding-files)
