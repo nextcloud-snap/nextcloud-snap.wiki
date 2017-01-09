@@ -22,3 +22,19 @@ Unfortunately, you then don't know when the process has completed unless the dev
 A: The hard drive has several sleep modes and spins down automatically after a few hours, but as long as there is some activity, from logs per example, then it won't be able to go to sleep. 
 
 ----
+
+**Q: Can I change the PHP or Apache configuration? **
+
+A: Unfortunately, this is not possible at this time
+
+----
+
+**Q: How can I access other storage locations? **
+
+A: This requires some advanced skills. You will need to do the following:
+
+1. Use SSH to type the following command: `$ sudo snap connect nextcloud:removable-media ubuntu-core:removable-media`
+2. Mount your storage location inside /media
+3. Use the eternal storage app to mount that folder inside Nextcloud
+
+----
