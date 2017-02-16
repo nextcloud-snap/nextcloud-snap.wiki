@@ -11,7 +11,7 @@ We will have the following mapping between branches and channels:
 * Branches -> Channels
 * master -> stable
 * develop -> candidate
-* stable10-daily via cronjob -> beta
+* stable11-daily via cronjob -> beta
 * master-daily via cronjob -> edge
 
 So the candidate channel is being used to test new Snap features, while the beta and edge channels can be used to test new Nextcloud features
