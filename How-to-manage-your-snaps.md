@@ -73,6 +73,5 @@ but sometimes, a Snap cannot be confined and requires a special switch to be ins
 ## Recommended Snaps
 
 * nextcloud
-* spreed-webrtc
 * Rocket Chat
 * transmissionbt (beta, devmode)
