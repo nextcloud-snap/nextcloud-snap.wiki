@@ -26,10 +26,4 @@ Create a new entry
 
 # 4. Enable HTTPS
 
-Test to see if you can install a Let's Encrypt SSL certificate
-
-`$ sudo nextcloud.enable-https -d`
-
-If everything went well, then install the certificate
-
-`$ sudo nextcloud.enable-https`
+See [this article](https://github.com/nextcloud/nextcloud-snap/wiki/Enabling-HTTPS-(SSL,-TLS))
