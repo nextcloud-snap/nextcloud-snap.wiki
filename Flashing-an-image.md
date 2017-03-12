@@ -51,4 +51,16 @@ You may need to be root to run this, so you can use _sudo_ or _su_ to root befor
 
 ## Mac OS X
 
-The instructions for Linux might work. Help welcome!
+Insert the SD Card and figure out which device it was assigned by using diskutil.
+
+`diskutil list`
+
+For example, the SD Card could be something like _/dev/disk2_ - we're working with this example right now.
+
+Flash the image with the following:
+
+`sudo dd bs=1m if=./Nextcloud_sdcard.bin of=/dev/disk2`
+
+After flashing, securely remove the SD Card from the system.
+
+`sudo diskutil unmountDisk /dev/disk2`
