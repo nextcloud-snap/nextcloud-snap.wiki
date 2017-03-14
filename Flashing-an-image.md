@@ -49,7 +49,7 @@ Where _if_ is the input file(the device) and _of_ is the output file.
 
 You may need to be root to run this, so you can use _sudo_ or _su_ to root before running the write. Be sure to not write to the wrong drive, it would overwrite all data!
 
-## Mac OS X
+## macOS
 
 Insert the SD Card and figure out which device it was assigned by using diskutil.
 
