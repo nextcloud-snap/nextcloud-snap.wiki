@@ -20,7 +20,7 @@ The release of the Ubuntu Core 16 images for the WDL/NextCloud box allows you to
 
 ## Copy Ubuntu Core 16 installer image to SD card
 
-You will find more informations <here>
+You will find more informations [here](https://github.com/nextcloud/nextcloud-snap/wiki/Flashing-an-image)
 
 ## Out-Of-Box Experience (OOBE) 
 1) At the beginning of OOBE, the device will prompt “Press enter to configure” 
