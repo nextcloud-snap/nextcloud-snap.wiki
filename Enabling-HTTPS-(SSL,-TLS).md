@@ -6,7 +6,7 @@ Follow the instructions at: [How to connect to the Nextcloud Box](How-to-connect
 
 To install a Let's Encrypt SSL certificate, type:
 
-`$ sudo nextcloud.enable-https`
+`$ sudo nextcloud.enable-https lets-encrypt`
 
 If you'd rather use a self-signed certificate, you can type:
 
