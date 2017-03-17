@@ -6,6 +6,6 @@ The snap is nice for getting up and running quickly with minimal space, and will
 
 However, the snap is very opinionated. Don't want to use Apache? Sorry, the snap uses it. Don't want to use MySQL? Sorry, MariaDB does not run on ARM. Something other than PHP 7.0.15? We picked the version we feel gives the best results. In other words, it's not very tinker-friendly. We don't do this to be mean, **we do this so that we can reliably update it without your needing to worry about it**.
 
-The VM is much more flexible. It's a full version of Ubuntu server edition, allowing you to tweak whatever you need and it comes with many apps which are not that easy to configure for inexperienced administrators. This of course makes it larger. Since it's virtualized you can assign disk, CPU, memory, and network quotas to it (you'd need to install the snap in lxc or a VM to get the same abilities).
+The VM is much more flexible. It's a full version of Ubuntu server edition, allowing you to tweak whatever you need and it comes with many apps which are not that easy to configure for inexperienced administrators. This of course makes it larger. Since it's virtualized you can assign disk, CPU, memory, and network quotas to it (you'd need to install the snap in an lxc container or a VM to get the same abilities).
 
 Adapted from https://github.com/nextcloud/nextcloud-snap/issues/236
