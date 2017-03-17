@@ -13,6 +13,7 @@
 	* [Finding files](Finding-files)
 	* [How to restart from scratch](How-to-restart-from-scratch)
 	* [Advanced configurations](Advanced-configurations)
+	* [Snap or VM?](Snap-or-VM%3F)
 	* [**User FAQ**](User-FAQ)
 	* [Hardware support](Hardware-support)
 
