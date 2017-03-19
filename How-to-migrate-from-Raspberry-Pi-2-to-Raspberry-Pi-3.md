@@ -4,7 +4,7 @@ If you want to switch from Raspberry Pi 2 to Raspberry Pi 3, your need to upgrad
 
 ## Where can I find the new image?
 
-The new release is [here](https://oem-share.canonical.com/partners/irvine/share/temp/ubuntu-core-16-armhf-rpi2-rpi3-installer-20170217.img)
+The new image will shortly be available
 
 ## Disconnecting your Raspberry Pi 2
 ## Upgrade your image
