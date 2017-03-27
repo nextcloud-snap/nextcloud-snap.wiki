@@ -7,6 +7,8 @@ You have two options:
 
 ## First option: Ubuntu SSO account for out-of-box experience (OOBE) 
 
+This option requires to plug in a keyboard and a monitor to your Nextcloud box.
+
 First, user needs to create a Ubuntu SSO Account.
 
 1) Ubuntu SSO account is required to setup an user profile. User needs to create an Ubuntu SSO account before logging into Ubuntu Core 16. 
@@ -47,6 +49,8 @@ After the OOBE is done completely, you can use SSH to log into the system:
 -------------------------------- 
 ## Second option: Creating a Core System User
 
+This option allows you to connect to your Nextcloud box from your device.
+
 You may want to create a secure system user on your unmanaged Core device. Then you can log into the device and, for example, install new snap applications. 
 
 *Note​ that you can not add a system user to a device that already has one.*
@@ -54,18 +58,13 @@ You may want to create a secure system user on your unmanaged Core device. Then 
 An Ubuntu system is needed. If you do not have Ubuntu already you can create an Ubuntu virtual machine in Windows with VirtualBox, and do similar in Mac OS.
 
 To make the system user with this procedure, you need the following:
+
 * An Ubuntu 16.04 system. This is ​**step one**​ , covered below.
-An Ubuntu Store account. If you have not already created one, please visit
-https://login.ubuntu.com/​ and create an Ubuntu store account. Be sure to permanently
-remember the username and password you create. N
-ote​ : In your account, you must fill
-the ​ Developer namespace . ​ See:
-https://myapps.developer.ubuntu.com/dev/account/ ​ You can use
-firstnamelastname, or any other value.
-The ​ brand​ of the device. This is provided to you by the entity that created the Core
-system.
-The ​ model ​ of the device. This is also provided to you by the entity that created the
-Core system.
+* An Ubuntu Store account. This is the first step of this documentation. In your account, you must fill
+the ​ Developer namespace . ​ See: https://myapps.developer.ubuntu.com/dev/account/ ​ You can use firstnamelastname, or any other value.
+* The ​ brand​ of the device. This is provided to you by the entity that created the Core system.
+* The ​ model ​ of the device. This is also provided to you by the entity that created the Core system.
+
 The result of this procedure is a new file (named “auto-import.assert”) that you copy to a
 USB stick and insert in your device. The device responds by creating your user account, so
 you can log in and, for example, install snap applications.
