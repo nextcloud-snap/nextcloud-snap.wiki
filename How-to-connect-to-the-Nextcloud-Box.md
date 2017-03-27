@@ -2,7 +2,7 @@ Once the Nextcloud box is locally reachable, you may want to connect it to the I
 
 ## Ubuntu SSO account for out-of-box experience (OOBE) 
 
-First, you need to create a Ubuntu SSO Account.
+First, user needs to create a Ubuntu SSO Account.
 
 1) Ubuntu SSO account is required to setup an user profile. User needs to create an Ubuntu SSO account before logging into Ubuntu Core 16. 
 2) To create Ubuntu SSO account, go to ​https://login.ubuntu.com 
@@ -14,6 +14,12 @@ First, you need to create a Ubuntu SSO Account.
 ![](https://cloud.githubusercontent.com/assets/26001373/24001706/26fee7e6-0a5f-11e7-91fa-0002aff896c4.jpg)
 ![](https://cloud.githubusercontent.com/assets/26001373/24001707/26ff9236-0a5f-11e7-8e48-3be264ebc1c7.jpg)
 ![](https://cloud.githubusercontent.com/assets/26001373/24001709/2726ac5e-0a5f-11e7-8750-bc6447ca4956.jpg)
+
+## Connecting to the Nextcloud box
+
+You have two options:
+* either you plug a keyboard and a monitor to go through the Out-of-the-box-experience and complete the device configuration
+* or you can create a secure system user on their unmanaged Core device. Then they can log into the device and, for example, install new snap applications.
 
 5) Link to the instructions how to generate SSH Key: https://help.ubuntu.com/community/SSH/OpenSSH/Keys  
 6) For Window users, please refer to the following link about how to generate SSH key: https://support.rackspace.com/how-to/generating-rsa-keys-with-ssh-puttygen 
