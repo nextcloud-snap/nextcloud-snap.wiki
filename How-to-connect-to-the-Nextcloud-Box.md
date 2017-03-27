@@ -22,8 +22,6 @@ First, user needs to create a Ubuntu SSO Account.
 ![](https://cloud.githubusercontent.com/assets/26001373/24001707/26ff9236-0a5f-11e7-8e48-3be264ebc1c7.jpg)
 ![](https://cloud.githubusercontent.com/assets/26001373/24001709/2726ac5e-0a5f-11e7-8750-bc6447ca4956.jpg)
 
-## Connecting to the Nextcloud box
-
 5) Link to the instructions how to generate SSH Key: https://help.ubuntu.com/community/SSH/OpenSSH/Keys  
 6) For Window users, please refer to the following link about how to generate SSH key: https://support.rackspace.com/how-to/generating-rsa-keys-with-ssh-puttygen 
 7) User needs a keyboard and a monitor plugged to the device to be able go through OOBE and complete the device configuration. 
@@ -65,29 +63,19 @@ the ​ Developer namespace . ​ See: https://myapps.developer.ubuntu.com/dev/a
 * The ​ brand​ of the device. This is provided to you by the entity that created the Core system.
 * The ​ model ​ of the device. This is also provided to you by the entity that created the Core system.
 
-The result of this procedure is a new file (named “auto-import.assert”) that you copy to a
-USB stick and insert in your device. The device responds by creating your user account, so
-you can log in and, for example, install snap applications.
-Page - 1Note ​ As mentioned, the user can only be created upon USB insertion if the device is
-not already ​ managed. This means the device cannot already have a system user. For
-example, some devices provide a configuration experience in an attached console when
-they turn on. If this configuration experience was ever completed and a user was created,
-then you cannot add another one using this procedure. Instead, you could log in using that
+The result of this procedure is a new file (named “auto-import.assert”) that you copy to a USB stick and insert in your device. The device responds by creating your user account, so you can log in and, for example, install snap applications.
+
+Note: ​ As mentioned, the user can only be created upon USB insertion if the device is not already ​ managed. This means the device cannot already have a system user. For example, some devices provide a configuration experience in an attached console when they turn on. If this configuration experience was ever completed and a user was created, then you cannot add another one using this procedure. Instead, you could log in using that
 account.
-Step one: Get your Ubuntu 16.04 system
-You need Ubuntu (desktop or server) 16.04. If you have Ubuntu 16.04 installed on a computer,
-you can skip this step and continue with creating the system user as explained below.
-If you run Windows, you can create an Ubuntu system inside Windows using VirtualBox, and in
-in Mac OS using similar steps.
-VirtualBox allows you to create ​ virtual machines inside your host operating system (inside
-Windows). Each virtual machine runs its own operating system inside a window in Windows.
-That is, the virtual machine has its own window and is just like any other application.
-The following link/document explains how to create a VirtualBox virtual machine in Windows
-and install Ubuntu16.04 into it. You can use this Ubuntu instance to complete the process of
-creating a system user file as described below.
-https://docs.google.com/document/d/1ICArEXDFgYuWDIGYmDQX2BQDMx8c1ZOiX_EZRPXNi
-ik/edit
-Step two: Create your system user in Ubuntu Xenial
+
+
+### Step one: Get your Ubuntu 16.04 system
+
+You need Ubuntu (desktop or server) 16.04. If you have Ubuntu 16.04 installed on a computer,you can skip this step and continue with creating the system user as explained below.
+
+If you run Windows, you can create an Ubuntu system inside Windows using VirtualBox, and in Mac OS using similar steps. VirtualBox allows you to create ​ virtual machines inside your host operating system (inside Windows). Each virtual machine runs its own operating system inside a window in Windows. That is, the virtual machine has its own window and is just like any other application. The following link/document explains how to create a VirtualBox virtual machine in Windows and install Ubuntu16.04 into it. You can use this Ubuntu instance to complete the process of creating a system user file as described [here](https://docs.google.com/document/d/1ICArEXDFgYuWDIGYmDQX2BQDMx8c1ZOiX_EZRPXNi)
+
+### Step two: Create your system user in Ubuntu Xenial
 Here we cover how to use your Ubuntu 16.04 system to create a system user on your core
 device.
 Note​ Screenshots in the following show Ubuntu running in a VirtualBox Ubuntu
