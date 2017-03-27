@@ -76,8 +76,10 @@ You need Ubuntu (desktop or server) 16.04. If you have Ubuntu 16.04 installed on
 If you run Windows, you can create an Ubuntu system inside Windows using VirtualBox, and in Mac OS using similar steps. VirtualBox allows you to create ​ virtual machines inside your host operating system (inside Windows). Each virtual machine runs its own operating system inside a window in Windows. That is, the virtual machine has its own window and is just like any other application. The following link/document explains how to create a VirtualBox virtual machine in Windows and install Ubuntu16.04 into it. You can use this Ubuntu instance to complete the process of creating a system user file as described [here](https://docs.google.com/document/d/1ICArEXDFgYuWDIGYmDQX2BQDMx8c1ZOiX_EZRPXNi)
 
 ### Step two: Create your system user in Ubuntu Xenial
-Here we cover how to use your Ubuntu 16.04 system to create a system user on your core
-device.
+
+# WORK IN PROGRESS
+
+Here we cover how to use your Ubuntu 16.04 system to create a system user on your core device.
 Note​ Screenshots in the following show Ubuntu running in a VirtualBox Ubuntu
 virtual machine on Windows. The commands and procedures shown here work in any
 Ubuntu 16.04 Desktop system, whether installed natively or in in a virtual machine.
