@@ -1,6 +1,8 @@
-The release of the Ubuntu Core 16 images for the WDL/NextCloud box allows you to connect through Ubuntu SSO.
+Once the Nextcloud box is locally reachable, you may want to connect it to the Internet. To enhance security, connecting your Nextcloud box now requires to create a user profile and a core system user on your Nextcloud box.
 
 ## Ubuntu SSO account for out-of-box experience (OOBE) 
+
+First, you need to create a Ubuntu SSO Account.
 
 1) Ubuntu SSO account is required to setup an user profile. User needs to create an Ubuntu SSO account before logging into Ubuntu Core 16. 
 2) To create Ubuntu SSO account, go to ​https://login.ubuntu.com 
