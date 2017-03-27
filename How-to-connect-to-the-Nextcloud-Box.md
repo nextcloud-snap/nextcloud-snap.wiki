@@ -1,6 +1,11 @@
 Once the Nextcloud box is locally reachable, you may want to connect it to the Internet. To enhance security, connecting your Nextcloud box now requires to create a user profile and a core system user on your Nextcloud box.
 
-## Ubuntu SSO account for out-of-box experience (OOBE) 
+You have two options:
+* either you plug a keyboard and a monitor to go through the Out-of-the-box-experience and complete the device configuration
+* or you can create a secure system user on their unmanaged Core device. Then they can log into the device and, for example, install new snap applications.
+
+
+## First option: Ubuntu SSO account for out-of-box experience (OOBE) 
 
 First, user needs to create a Ubuntu SSO Account.
 
@@ -17,18 +22,10 @@ First, user needs to create a Ubuntu SSO Account.
 
 ## Connecting to the Nextcloud box
 
-You have two options:
-* either you plug a keyboard and a monitor to go through the Out-of-the-box-experience and complete the device configuration
-* or you can create a secure system user on their unmanaged Core device. Then they can log into the device and, for example, install new snap applications.
-
 5) Link to the instructions how to generate SSH Key: https://help.ubuntu.com/community/SSH/OpenSSH/Keys  
 6) For Window users, please refer to the following link about how to generate SSH key: https://support.rackspace.com/how-to/generating-rsa-keys-with-ssh-puttygen 
 7) User needs a keyboard and a monitor plugged to the device to be able go through OOBE and complete the device configuration. 
 8) Internet connection is required.
-
-## Copy Ubuntu Core 16 installer image to SD card
-
-You will find more informations [here](https://github.com/nextcloud/nextcloud-snap/wiki/Flashing-an-image)
 
 ## Out-Of-Box Experience (OOBE) 
 1) At the beginning of OOBE, the device will prompt “Press enter to configure” 
@@ -48,6 +45,162 @@ After the OOBE is done completely, you can use SSH to log into the system:
 * Password: Ubuntu Core 16 uses SSH key of the default user to log in, so the private SSH key needs to be placed in the ~/.ssh folder. 
 
 -------------------------------- 
+## Second option: Creating a Core System User
+
+You may want to create a secure system user on your unmanaged Core device. Then you can log into the device and, for example, install new snap applications. 
+
+*Note​ that you can not add a system user to a device that already has one.*
+
+An Ubuntu system is needed. If you do not have Ubuntu already you can create an Ubuntu virtual machine in Windows with VirtualBox, and do similar in Mac OS.
+
+To make the system user with this procedure, you need the following:
+* An Ubuntu 16.04 system. This is ​**step one**​ , covered below.
+An Ubuntu Store account. If you have not already created one, please visit
+https://login.ubuntu.com/​ and create an Ubuntu store account. Be sure to permanently
+remember the username and password you create. N
+ote​ : In your account, you must fill
+the ​ Developer namespace . ​ See:
+https://myapps.developer.ubuntu.com/dev/account/ ​ You can use
+firstnamelastname, or any other value.
+The ​ brand​ of the device. This is provided to you by the entity that created the Core
+system.
+The ​ model ​ of the device. This is also provided to you by the entity that created the
+Core system.
+The result of this procedure is a new file (named “auto-import.assert”) that you copy to a
+USB stick and insert in your device. The device responds by creating your user account, so
+you can log in and, for example, install snap applications.
+Page - 1Note ​ As mentioned, the user can only be created upon USB insertion if the device is
+not already ​ managed. This means the device cannot already have a system user. For
+example, some devices provide a configuration experience in an attached console when
+they turn on. If this configuration experience was ever completed and a user was created,
+then you cannot add another one using this procedure. Instead, you could log in using that
+account.
+Step one: Get your Ubuntu 16.04 system
+You need Ubuntu (desktop or server) 16.04. If you have Ubuntu 16.04 installed on a computer,
+you can skip this step and continue with creating the system user as explained below.
+If you run Windows, you can create an Ubuntu system inside Windows using VirtualBox, and in
+in Mac OS using similar steps.
+VirtualBox allows you to create ​ virtual machines inside your host operating system (inside
+Windows). Each virtual machine runs its own operating system inside a window in Windows.
+That is, the virtual machine has its own window and is just like any other application.
+The following link/document explains how to create a VirtualBox virtual machine in Windows
+and install Ubuntu16.04 into it. You can use this Ubuntu instance to complete the process of
+creating a system user file as described below.
+https://docs.google.com/document/d/1ICArEXDFgYuWDIGYmDQX2BQDMx8c1ZOiX_EZRPXNi
+ik/edit
+Step two: Create your system user in Ubuntu Xenial
+Here we cover how to use your Ubuntu 16.04 system to create a system user on your core
+device.
+Note​ Screenshots in the following show Ubuntu running in a VirtualBox Ubuntu
+virtual machine on Windows. The commands and procedures shown here work in any
+Ubuntu 16.04 Desktop system, whether installed natively or in in a virtual machine.
+Launch the ​ Terminal​ app
+Click the top icon on the left panel (just beneath U
+buntu Desktop​ ) and type in “terminal”, then
+click the ​ Terminal​ icon to launch it.
+Page - 2Install the ​ snapcraft​ package
+You use snapcraft to login to the Ubuntu store and create and register a security key.
+Enter the following command to install the best version of snapcraft and snapd:
+$ sudo apt update && sudo apt install snapcraft
+Note​ The dollar sign (“​ $ ​ ”) in the command above represents the command p
+rompt and
+is probably different in your terminal. You need to enter everything stated above a
+fter the dollar
+sign command prompt.
+Enter your password as prompted.
+Page - 3Update ​ snapd ​ package
+Please ensure snapd is up to date, as follows:
+$ sudo apt install snapd
+Sign in to your Ubuntu store account with ​ snapcraft
+In the terminal, sign in with:
+$ snapcraft login
+Provide your Ubuntu store account email and password as prompted.
+Page - 4Create a security key
+Create a security key named “system-user” as follows (you can name it differently if you want,
+but you need to use the name later):
+$ snapcraft create-key system-user
+Enter a password for this key as prompted.
+Note​ You ​ must remember this key’s password. You can not use the key without the
+password.
+Page - 5It takes some time to create key. And it requires system activity to create it (this activity makes
+the key random and secure). During the period of creation, please do other activities in Ubuntu,
+for example, launch the Firefox browser (third icon from the top on the left in this case) and
+open tabs, open pages, and etc. The more you do, the faster the key is created.
+The key is created when the terminal command prompt is returned, as here:
+Page - 6Register the security key
+In the terminal, enter the following to register your new key:
+$ snapcraft register-key system-user
+Enter your Ubuntu store email and password as prompted.
+And after that, enter your key password as prompted.
+Page - 7Install the make-system-user snap
+The make-system-user snap provides a tool that you can run to make a file
+(auto-import.assert) that you can later place on a USB stick and insert into a Core device to
+create the system-user account.
+Install the make-system-user snap as follows:
+$ sudo snap install make-system-user --classic
+Create your system-user file
+As noted with additional detail previously, you need the following from your device
+provider
+●
+Brand: This can be a long set of letters and numbers). In this example we use
+“mybrand”.
+Page - 8●
+Model: This can be human readable or a not. In this example we use “mymodel”
+Note ​ The ​ brand ​ and ​ model ​ you use must be correct. They must be exactly what the
+device provider gave you (including capitalization). If they are not correct, the user will not
+be created on the system when you insert the USB stick into the device later (but the
+command here will succeed normally). This is a security feature that protects the system
+from having a user created by someone who does not know the required information.
+You also need the name of the snapcraft key you created previously, which in this case we
+named: “system-user”
+Tip​ Display your keys with: ​ $ snapcraft keys
+You also need a username and password for the account to be created on the device. In this
+case we use “myuser” and “mypassword”.
+Note​ ​ You must not forget the username and password of the account.
+Run the following command, replacing the command arguments in ​ italics with the appropriate
+values as explained above:
+$ make-system-user.run --brand ​ mybrand --model ​ mymodel --username m
+yuser --password
+mypassword --key ​ system-user
+Enter the password for your key as prompted:
+On success , the following message displays:
+Done. You may copy auto-import.assert to a USB stick and insert it
+into an unmanaged Core system, after which you can log in using the
+username and password you provided.
+And, the following file is created in your current directory: auto-import.assert
+Tip ​ Display command help with m
+ake-system-user.run --help
+You can verify the file exists with the l ​ s command:
+$ ls
+auto-import.assert
+Page - 9Copy the auto-import.assert file onto a USB stick
+Tip ​ If you are in a virtual machine on Windows, you may find it easiest to open your
+web email (gmail, hotmail, etc.) and attach the file to a message you mail to yourself. Then,
+in Windows, download the email attachment and copy it into the top level directory of a
+USB stick.
+Insert the USB stick into the device
+Wait 10 seconds or so to ensure the system-user is imported from the USB stick.
+Log into the device with the user account
+You can now log into the device in various ways. The approach you should take depends on the
+particular device. One method is to sign in remotely from an Ubuntu system (or any system that
+has the ssh command, for example (enter your new user’s password as prompted):
+$ ssh -o "IdentitiesOnly=yes" myuser@192.168.0.101
+myuser@192.168.0.101's password:
+Welcome to Ubuntu Core 16 (GNU/Linux 4.4.0-1030-raspi2 armv7l)
+* Documentation: https://help.ubuntu.com
+* Management: https://landscape.canonical.com
+* Support:
+https://ubuntu.com/advantage
+Welcome to Snappy Ubuntu Core, a transactionally updated Ubuntu.
+* See https://ubuntu.com/snappy
+It's a brave new world here in Snappy Ubuntu Core! This machine
+does not use apt-get or deb packages. Please see 'snap --help'
+for app installation and transactional updates.
+Last login: Fri Feb
+myuser@localhost:~$
+3 15:55:37 2017 from 192.168.0.111
+Done
+Page - 10
 
 By default, the Box can be reached easily via your browser on the local network, see the inlay which came with your Box for the URL. But if you want to log in through ssh, follow the instructions below.
 
