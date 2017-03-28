@@ -219,21 +219,23 @@ has the ssh command, for example (enter your new user’s password as prompted):
 
 `$ ssh -o "IdentitiesOnly=yes" myuser@192.168.0.101 myuser@192.168.0.101's password:`
 
-Welcome to Ubuntu Core 16 (GNU/Linux 4.4.0-1030-raspi2 armv7l)
-* Documentation: https://help.ubuntu.com
-* Management: https://landscape.canonical.com
-* Support:
-https://ubuntu.com/advantage
-Welcome to Snappy Ubuntu Core, a transactionally updated Ubuntu.
-* See https://ubuntu.com/snappy
-It's a brave new world here in Snappy Ubuntu Core! This machine
-does not use apt-get or deb packages. Please see 'snap --help'
-for app installation and transactional updates.
-Last login: Fri Feb
-myuser@localhost:~$
-3 15:55:37 2017 from 192.168.0.111
-Done
-Page - 10
+`Welcome to Ubuntu Core 16 (GNU/Linux 4.4.0-1030-raspi2 armv7l)`
+`* Documentation: https://help.ubuntu.com`
+`* Management: https://landscape.canonical.com`
+`* Support:`
+`https://ubuntu.com/advantage`
+`Welcome to Snappy Ubuntu Core, a transactionally updated Ubuntu.`
+`* See https://ubuntu.com/snappy`
+`It's a brave new world here in Snappy Ubuntu Core! This machine`
+`does not use apt-get or deb packages. Please see 'snap --help'`
+`for app installation and transactional updates.`
+`Last login: Fri Feb`
+`myuser@localhost:~$`
+`3 15:55:37 2017 from 192.168.0.111`
+
+-------------------------------
+
+# Old way
 
 By default, the Box can be reached easily via your browser on the local network, see the inlay which came with your Box for the URL. But if you want to log in through ssh, follow the instructions below.
 
