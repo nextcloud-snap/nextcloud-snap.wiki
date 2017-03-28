@@ -80,12 +80,11 @@ If you run Windows, you can create an Ubuntu system inside Windows using Virtual
 # WORK IN PROGRESS
 
 Here we cover how to use your Ubuntu 16.04 system to create a system user on your core device.
-Note​ Screenshots in the following show Ubuntu running in a VirtualBox Ubuntu
-virtual machine on Windows. The commands and procedures shown here work in any
-Ubuntu 16.04 Desktop system, whether installed natively or in in a virtual machine.
-Launch the ​ Terminal​ app
-Click the top icon on the left panel (just beneath U
-buntu Desktop​ ) and type in “terminal”, then
+
+*Note:​ Screenshots in the following show Ubuntu running in a VirtualBox Ubuntu virtual machine on Windows. The commands and procedures shown here work in any Ubuntu 16.04 Desktop system, whether installed natively or in in a virtual machine.*
+
+1) Launch the ​ Terminal​ app
+Click the top icon on the left panel (just beneath Ubuntu Desktop​ ) and type in “terminal”, then
 click the ​ Terminal​ icon to launch it.
 Page - 2Install the ​ snapcraft​ package
 You use snapcraft to login to the Ubuntu store and create and register a security key.
