@@ -119,45 +119,50 @@ Provide your Ubuntu store account email and password as prompted.
 
 ![](https://cloud.githubusercontent.com/assets/26001373/24396311/066e206c-13a3-11e7-85b3-2a562161cfcf.png)
 
-Create a security key
+5) Create a security key
+
 Create a security key named “system-user” as follows (you can name it differently if you want,
 but you need to use the name later):
-$ snapcraft create-key system-user
+
+`$ snapcraft create-key system-user`
+
 Enter a password for this key as prompted.
+
 Note​ You ​ must remember this key’s password. You can not use the key without the
 password.
-Page - 5It takes some time to create key. And it requires system activity to create it (this activity makes
-the key random and secure). During the period of creation, please do other activities in Ubuntu,
-for example, launch the Firefox browser (third icon from the top on the left in this case) and
-open tabs, open pages, and etc. The more you do, the faster the key is created.
+
+It takes some time to create key. And it requires system activity to create it (this activity makes the key random and secure). During the period of creation, please do other activities in Ubuntu, for example, launch the Firefox browser (third icon from the top on the left in this case) and open tabs, open pages, and etc. The more you do, the faster the key is created.
+
 The key is created when the terminal command prompt is returned, as here:
-Page - 6Register the security key
+
+6) Register the security key
+
 In the terminal, enter the following to register your new key:
-$ snapcraft register-key system-user
+
+`$ snapcraft register-key system-user`
+
 Enter your Ubuntu store email and password as prompted.
+
 And after that, enter your key password as prompted.
-Page - 7Install the make-system-user snap
-The make-system-user snap provides a tool that you can run to make a file
-(auto-import.assert) that you can later place on a USB stick and insert into a Core device to
-create the system-user account.
+
+7) Install the make-system-user snap
+
+The make-system-user snap provides a tool that you can run to make a file (auto-import.assert) that you can later place on a USB stick and insert into a Core device to create the system-user account.
+
 Install the make-system-user snap as follows:
-$ sudo snap install make-system-user --classic
+
+`$ sudo snap install make-system-user --classic`
+
 Create your system-user file
+
 As noted with additional detail previously, you need the following from your device
 provider
-●
-Brand: This can be a long set of letters and numbers). In this example we use
-“mybrand”.
-Page - 8●
-Model: This can be human readable or a not. In this example we use “mymodel”
-Note ​ The ​ brand ​ and ​ model ​ you use must be correct. They must be exactly what the
-device provider gave you (including capitalization). If they are not correct, the user will not
-be created on the system when you insert the USB stick into the device later (but the
-command here will succeed normally). This is a security feature that protects the system
-from having a user created by someone who does not know the required information.
-You also need the name of the snapcraft key you created previously, which in this case we
-named: “system-user”
-Tip​ Display your keys with: ​ $ snapcraft keys
+* Brand: This can be a long set of letters and numbers). In this example we use “mybrand”.
+* Model: This can be human readable or a not. In this example we use “mymodel”
+> Note ​ The ​ brand ​ and ​ model ​ you use must be correct. They must be exactly what the device provider gave you (including capitalization). If they are not correct, the user will not be created on the system when you insert the USB stick into the device later (but the command here will succeed normally). This is a security feature that protects the system from having a user created by someone who does not know the required information. You also need the name of the snapcraft key you created previously, which in this case we named: “system-user”
+
+>> Tip:​ Display your keys with: ​ `$ snapcraft keys`
+
 You also need a username and password for the account to be created on the device. In this
 case we use “myuser” and “mypassword”.
 Note​ ​ You must not forget the username and password of the account.
