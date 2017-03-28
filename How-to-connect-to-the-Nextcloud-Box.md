@@ -131,9 +131,13 @@ Enter a password for this key as prompted.
 Note​ You ​ must remember this key’s password. You can not use the key without the
 password.
 
+![](https://cloud.githubusercontent.com/assets/26001373/24396312/066ec800-13a3-11e7-8a73-57ec4cec3c1d.png)
+
 It takes some time to create key. And it requires system activity to create it (this activity makes the key random and secure). During the period of creation, please do other activities in Ubuntu, for example, launch the Firefox browser (third icon from the top on the left in this case) and open tabs, open pages, and etc. The more you do, the faster the key is created.
 
 The key is created when the terminal command prompt is returned, as here:
+
+![Key created](https://cloud.githubusercontent.com/assets/26001373/24396307/066ab418-13a3-11e7-80b7-fceb8a42fe6d.png)
 
 6) Register the security key
 
@@ -153,12 +157,13 @@ Install the make-system-user snap as follows:
 
 `$ sudo snap install make-system-user --classic`
 
-Create your system-user file
+8) Create your system-user file
 
 As noted with additional detail previously, you need the following from your device
 provider
 * Brand: This can be a long set of letters and numbers). In this example we use “mybrand”.
 * Model: This can be human readable or a not. In this example we use “mymodel”
+
 > Note ​ The ​ brand ​ and ​ model ​ you use must be correct. They must be exactly what the device provider gave you (including capitalization). If they are not correct, the user will not be created on the system when you insert the USB stick into the device later (but the command here will succeed normally). This is a security feature that protects the system from having a user created by someone who does not know the required information. You also need the name of the snapcraft key you created previously, which in this case we named: “system-user”
 
 >> Tip:​ Display your keys with: ​ `$ snapcraft keys`
