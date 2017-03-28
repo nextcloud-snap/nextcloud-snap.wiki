@@ -149,6 +149,8 @@ Enter your Ubuntu store email and password as prompted.
 
 And after that, enter your key password as prompted.
 
+![](https://cloud.githubusercontent.com/assets/26001373/24396309/066b33f2-13a3-11e7-90d7-1710c4a752be.png)
+
 7) Install the make-system-user snap
 
 The make-system-user snap provides a tool that you can run to make a file (auto-import.assert) that you can later place on a USB stick and insert into a Core device to create the system-user account.
