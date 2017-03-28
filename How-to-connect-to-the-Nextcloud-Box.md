@@ -4,6 +4,8 @@ You have two options:
 * either you plug a keyboard in the USB port and a monitor in the HDMI port to go through the Out-of-the-box-experience and complete the device configuration
 * or you can create a secure system user on their unmanaged Core device. Then they can log into the device and, for example, install new snap applications.
 
+In both cases, you need to create a Ubuntu SSO
+
 
 ## First option: Ubuntu SSO account for out-of-box experience (OOBE) 
 
