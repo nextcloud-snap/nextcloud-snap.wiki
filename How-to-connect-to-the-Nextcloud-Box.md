@@ -101,15 +101,25 @@ You use snapcraft to login to the Ubuntu store and create and register a securit
 
 * Enter your password as prompted.
 
-* Update ​ snapd ​ package
+![](https://cloud.githubusercontent.com/assets/26001373/24396310/066da128-13a3-11e7-803c-8091207c4458.png)
+
+3) Update ​ snapd ​ package
 
 Please ensure snapd is up to date, as follows:
-$ sudo apt install snapd
-Sign in to your Ubuntu store account with ​ snapcraft
+
+`$ sudo apt install snapd`
+
+4) Sign in to your Ubuntu store account with ​ snapcraft
+
 In the terminal, sign in with:
-$ snapcraft login
+
+`$ snapcraft login`
+
 Provide your Ubuntu store account email and password as prompted.
-Page - 4Create a security key
+
+![](https://cloud.githubusercontent.com/assets/26001373/24396311/066e206c-13a3-11e7-85b3-2a562161cfcf.png)
+
+Create a security key
 Create a security key named “system-user” as follows (you can name it differently if you want,
 but you need to use the name later):
 $ snapcraft create-key system-user
