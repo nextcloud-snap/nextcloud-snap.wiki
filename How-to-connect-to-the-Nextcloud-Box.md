@@ -84,19 +84,25 @@ Here we cover how to use your Ubuntu 16.04 system to create a system user on you
 *Note:​ Screenshots in the following show Ubuntu running in a VirtualBox Ubuntu virtual machine on Windows. The commands and procedures shown here work in any Ubuntu 16.04 Desktop system, whether installed natively or in in a virtual machine.*
 
 1) Launch the ​ Terminal​ app
+
 Click the top icon on the left panel (just beneath Ubuntu Desktop​ ) and type in “terminal”, then
 click the ​ Terminal​ icon to launch it.
-Page - 2Install the ​ snapcraft​ package
+![terminal screenshot](https://cloud.githubusercontent.com/assets/26001373/24396308/066b2b46-13a3-11e7-9985-940c7a64af5d.png)
+
+2) Install the ​ snapcraft​ package
+
 You use snapcraft to login to the Ubuntu store and create and register a security key.
-Enter the following command to install the best version of snapcraft and snapd:
-$ sudo apt update && sudo apt install snapcraft
-Note​ The dollar sign (“​ $ ​ ”) in the command above represents the command p
-rompt and
-is probably different in your terminal. You need to enter everything stated above a
-fter the dollar
-sign command prompt.
-Enter your password as prompted.
-Page - 3Update ​ snapd ​ package
+
+* Enter the following command to install the best version of snapcraft and snapd:
+
+`$ sudo apt update && sudo apt install snapcraft`
+
+*Note​: The dollar sign (“​ $ ​ ”) in the command above represents the command prompt and is probably different in your terminal. You need to enter everything stated above after the dollar sign command prompt.*
+
+* Enter your password as prompted.
+
+* Update ​ snapd ​ package
+
 Please ensure snapd is up to date, as follows:
 $ sudo apt install snapd
 Sign in to your Ubuntu store account with ​ snapcraft
