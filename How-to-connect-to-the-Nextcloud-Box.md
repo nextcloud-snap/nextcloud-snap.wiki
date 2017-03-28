@@ -1,7 +1,7 @@
 Once the Nextcloud box is locally reachable, you may want to connect it to the Internet. To enhance security, connecting your Nextcloud box now requires to create a user profile and a core system user on your Nextcloud box.
 
 You have two options:
-* either you plug a keyboard and a monitor to go through the Out-of-the-box-experience and complete the device configuration
+* either you plug a keyboard in the USB port and a monitor in the HDMI port to go through the Out-of-the-box-experience and complete the device configuration
 * or you can create a secure system user on their unmanaged Core device. Then they can log into the device and, for example, install new snap applications.
 
 
