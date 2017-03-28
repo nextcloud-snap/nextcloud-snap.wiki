@@ -83,13 +83,13 @@ Here we cover how to use your Ubuntu 16.04 system to create a system user on you
 
 *Note:​ Screenshots in the following show Ubuntu running in a VirtualBox Ubuntu virtual machine on Windows. The commands and procedures shown here work in any Ubuntu 16.04 Desktop system, whether installed natively or in in a virtual machine.*
 
-1) Launch the ​ Terminal​ app
+#### Launch the ​Terminal​ app
 
 Click the top icon on the left panel (just beneath Ubuntu Desktop​ ) and type in “terminal”, then
 click the ​ Terminal​ icon to launch it.
 ![terminal screenshot](https://cloud.githubusercontent.com/assets/26001373/24396308/066b2b46-13a3-11e7-9985-940c7a64af5d.png)
 
-2) Install the ​ snapcraft​ package
+#### Install the ​ snapcraft​ package
 
 You use snapcraft to login to the Ubuntu store and create and register a security key.
 
@@ -103,13 +103,13 @@ You use snapcraft to login to the Ubuntu store and create and register a securit
 
 ![](https://cloud.githubusercontent.com/assets/26001373/24396310/066da128-13a3-11e7-803c-8091207c4458.png)
 
-3) Update ​ snapd ​ package
+#### Update ​snapd​ package
 
 Please ensure snapd is up to date, as follows:
 
 `$ sudo apt install snapd`
 
-4) Sign in to your Ubuntu store account with ​ snapcraft
+#### Sign in to your Ubuntu store account with ​ snapcraft
 
 In the terminal, sign in with:
 
@@ -119,7 +119,7 @@ Provide your Ubuntu store account email and password as prompted.
 
 ![](https://cloud.githubusercontent.com/assets/26001373/24396311/066e206c-13a3-11e7-85b3-2a562161cfcf.png)
 
-5) Create a security key
+#### Create a security key
 
 Create a security key named “system-user” as follows (you can name it differently if you want,
 but you need to use the name later):
@@ -128,7 +128,7 @@ but you need to use the name later):
 
 Enter a password for this key as prompted.
 
-Note​ You ​ must remember this key’s password. You can not use the key without the
+Note​: You ​ must remember this key’s password. You can not use the key without the
 password.
 
 ![](https://cloud.githubusercontent.com/assets/26001373/24396312/066ec800-13a3-11e7-8a73-57ec4cec3c1d.png)
@@ -139,7 +139,7 @@ The key is created when the terminal command prompt is returned, as here:
 
 ![Key created](https://cloud.githubusercontent.com/assets/26001373/24396307/066ab418-13a3-11e7-80b7-fceb8a42fe6d.png)
 
-6) Register the security key
+#### Register the security key
 
 In the terminal, enter the following to register your new key:
 
@@ -151,7 +151,7 @@ And after that, enter your key password as prompted.
 
 ![](https://cloud.githubusercontent.com/assets/26001373/24396309/066b33f2-13a3-11e7-90d7-1710c4a752be.png)
 
-7) Install the make-system-user snap
+#### Install the make-system-user snap
 
 The make-system-user snap provides a tool that you can run to make a file (auto-import.assert) that you can later place on a USB stick and insert into a Core device to create the system-user account.
 
@@ -159,49 +159,66 @@ Install the make-system-user snap as follows:
 
 `$ sudo snap install make-system-user --classic`
 
-8) Create your system-user file
+#### Create your system-user file
 
 As noted with additional detail previously, you need the following from your device
-provider
+provider:
+
 * Brand: This can be a long set of letters and numbers). In this example we use “mybrand”.
 * Model: This can be human readable or a not. In this example we use “mymodel”
 
-> Note ​ The ​ brand ​ and ​ model ​ you use must be correct. They must be exactly what the device provider gave you (including capitalization). If they are not correct, the user will not be created on the system when you insert the USB stick into the device later (but the command here will succeed normally). This is a security feature that protects the system from having a user created by someone who does not know the required information. You also need the name of the snapcraft key you created previously, which in this case we named: “system-user”
+*Note: The ​ brand ​ and ​ model ​ you use must be correct. They must be exactly what the device provider gave you (including capitalization). If they are not correct, the user will not be created on the system when you insert the USB stick into the device later (but the command here will succeed normally). This is a security feature that protects the system from having a user created by someone who does not know the required information. You also need the name of the snapcraft key you created previously, which in this case we named: “system-user”*
 
->> Tip:​ Display your keys with: ​ `$ snapcraft keys`
+> Tip:​ Display your keys with: ​ `$ snapcraft keys`
 
-You also need a username and password for the account to be created on the device. In this
-case we use “myuser” and “mypassword”.
-Note​ ​ You must not forget the username and password of the account.
+You also need a username and password for the account to be created on the device. In this case we use “myuser” and “mypassword”.
+
+*Note:​​ You must not forget the username and password of the account.*
+
 Run the following command, replacing the command arguments in ​ italics with the appropriate
 values as explained above:
-$ make-system-user.run --brand ​ mybrand --model ​ mymodel --username m
-yuser --password
-mypassword --key ​ system-user
+
+`$ make-system-user.run --brand ​ mybrand --model ​ mymodel --username myuser --password`
+
+`mypassword --key ​ system-user`
+
 Enter the password for your key as prompted:
+
 On success , the following message displays:
-Done. You may copy auto-import.assert to a USB stick and insert it
-into an unmanaged Core system, after which you can log in using the
-username and password you provided.
+
+> Done. You may copy auto-import.assert to a USB stick and insert it
+> into an unmanaged Core system, after which you can log in using the
+> username and password you provided.
+
 And, the following file is created in your current directory: auto-import.assert
-Tip ​ Display command help with m
-ake-system-user.run --help
-You can verify the file exists with the l ​ s command:
-$ ls
-auto-import.assert
-Page - 9Copy the auto-import.assert file onto a USB stick
-Tip ​ If you are in a virtual machine on Windows, you may find it easiest to open your
+
+Tip : Display command help with `make-system-user.run --help`
+
+You can verify the file exists with the ls command:
+
+`$ ls`
+
+`auto-import.assert`
+
+#### Copy the auto-import.assert file onto a USB stick
+
+> Tip: ​If you are in a virtual machine on Windows, you may find it easiest to open your
 web email (gmail, hotmail, etc.) and attach the file to a message you mail to yourself. Then,
 in Windows, download the email attachment and copy it into the top level directory of a
 USB stick.
-Insert the USB stick into the device
+
+### Insert the USB stick into the device
+
 Wait 10 seconds or so to ensure the system-user is imported from the USB stick.
+
 Log into the device with the user account
+
 You can now log into the device in various ways. The approach you should take depends on the
 particular device. One method is to sign in remotely from an Ubuntu system (or any system that
 has the ssh command, for example (enter your new user’s password as prompted):
-$ ssh -o "IdentitiesOnly=yes" myuser@192.168.0.101
-myuser@192.168.0.101's password:
+
+`$ ssh -o "IdentitiesOnly=yes" myuser@192.168.0.101 myuser@192.168.0.101's password:`
+
 Welcome to Ubuntu Core 16 (GNU/Linux 4.4.0-1030-raspi2 armv7l)
 * Documentation: https://help.ubuntu.com
 * Management: https://landscape.canonical.com
