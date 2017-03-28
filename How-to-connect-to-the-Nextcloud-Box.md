@@ -1,4 +1,4 @@
-Once the Nextcloud box is locally reachable, you may want to connect it to the Internet. To enhance security, connecting your Nextcloud box now requires to create a user profile and a core system user on your Nextcloud box.
+To enhance security, connecting your Nextcloud box now requires to create a user profile and a core system user on your Nextcloud box.
 
 You have two options:
 * either you plug a keyboard in the USB port and a monitor in the HDMI port to go through the Out-of-the-box-experience and complete the device configuration
