@@ -77,8 +77,6 @@ If you run Windows, you can create an Ubuntu system inside Windows using Virtual
 
 ### Step two: Create your system user in Ubuntu Xenial
 
-# WORK IN PROGRESS
-
 Here we cover how to use your Ubuntu 16.04 system to create a system user on your core device.
 
 *Note:​ Screenshots in the following show Ubuntu running in a VirtualBox Ubuntu virtual machine on Windows. The commands and procedures shown here work in any Ubuntu 16.04 Desktop system, whether installed natively or in in a virtual machine.*
@@ -93,13 +91,13 @@ click the ​ Terminal​ icon to launch it.
 
 You use snapcraft to login to the Ubuntu store and create and register a security key.
 
-* Enter the following command to install the best version of snapcraft and snapd:
+Enter the following command to install the best version of snapcraft and snapd:
 
 `$ sudo apt update && sudo apt install snapcraft`
 
 *Note​: The dollar sign (“​ $ ​ ”) in the command above represents the command prompt and is probably different in your terminal. You need to enter everything stated above after the dollar sign command prompt.*
 
-* Enter your password as prompted.
+Enter your password as prompted.
 
 ![](https://cloud.githubusercontent.com/assets/26001373/24396310/066da128-13a3-11e7-803c-8091207c4458.png)
 
@@ -128,8 +126,8 @@ but you need to use the name later):
 
 Enter a password for this key as prompted.
 
-Note​: You ​ must remember this key’s password. You can not use the key without the
-password.
+*Note​: You ​ must remember this key’s password. You can not use the key without the
+password.*
 
 ![](https://cloud.githubusercontent.com/assets/26001373/24396312/066ec800-13a3-11e7-8a73-57ec4cec3c1d.png)
 
@@ -169,7 +167,7 @@ provider:
 
 *Note: The ​ brand ​ and ​ model ​ you use must be correct. They must be exactly what the device provider gave you (including capitalization). If they are not correct, the user will not be created on the system when you insert the USB stick into the device later (but the command here will succeed normally). This is a security feature that protects the system from having a user created by someone who does not know the required information. You also need the name of the snapcraft key you created previously, which in this case we named: “system-user”*
 
-> Tip:​ Display your keys with: ​ `$ snapcraft keys`
+**Tip**:​ Display your keys with: ​ `$ snapcraft keys`
 
 You also need a username and password for the account to be created on the device. In this case we use “myuser” and “mypassword”.
 
@@ -202,7 +200,7 @@ You can verify the file exists with the ls command:
 
 #### Copy the auto-import.assert file onto a USB stick
 
-> Tip: ​If you are in a virtual machine on Windows, you may find it easiest to open your
+**Tip**: ​If you are in a virtual machine on Windows, you may find it easiest to open your
 web email (gmail, hotmail, etc.) and attach the file to a message you mail to yourself. Then,
 in Windows, download the email attachment and copy it into the top level directory of a
 USB stick.
