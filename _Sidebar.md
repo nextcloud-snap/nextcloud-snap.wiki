@@ -3,7 +3,7 @@
 * Nextcloud Box users
 	* [Getting started](Getting-started)
 	* [Problems and their solutions](Problems-and-their-solutions)
-	* [How to connect to the Nextcloud Box](How-to-connect-to-the-Nextcloud-Box)
+	* [How to connect to the Nextcloud Box with SSH](How-to-connect-to-the-Nextcloud-Box-with-SSH)
 	* [Connecting the Nextcloud Box to the Internet](Connecting-the-Nextcloud-Box-to-the-Internet)
 	* [How to backup your SD card](How-to-backup-your-SD-card)
 	* [Flashing an image](Flashing-an-image)
