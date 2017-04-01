@@ -9,7 +9,7 @@ If your Internet Service Provider and Router supports IPv6, the Nextcloud Box al
 
 # 2. Connect to the Box
 
-Follow the instructions at: [How to connect to the Nextcloud Box.](How-to-connect-to-the-Nextcloud-Box) Note that this only works AFTER you have initiated and installed your Nextcloud Box via the web interface, see [Getting Started](Getting-started)
+Follow the instructions at: [How to connect to the Nextcloud Box with SSH](How-to-connect-to-the-Nextcloud-Box-with-SSH). Note that this only works AFTER you have initiated and installed your Nextcloud Box via the web interface, see [Getting Started](Getting-started)
 
 # 3. Add your external domain to Nextcloud
 
