@@ -8,7 +8,7 @@ The Nextcloud Box comes with a built-in Snap manager which allows users to add a
 
 If you can't access the web interface, it could be because the store has not been enabled yet. 
 
-[Follow these steps](How-to-connect-to-the-Nextcloud-Box) to connect to the Box via SSH and type:
+[Follow these steps](How-to-connect-to-the-Nextcloud-Box-with-SSH) to connect to the Box via SSH and type:
 
 `$ sudo snap install snapweb --beta`
 
@@ -41,7 +41,7 @@ Connect to the store at `http:<your box's IP or hostname>:4200`
 
 ## 1. Connect to the Box
 
-Follow the instructions at: [How to connect to the Nextcloud Box](How-to-connect-to-the-Nextcloud-Box)
+Follow the instructions at: [How to connect to the Nextcloud Box with SSH](How-to-connect-to-the-Nextcloud-Box-with-SSH)
 
 ## 2. Look for specific Snaps
 
