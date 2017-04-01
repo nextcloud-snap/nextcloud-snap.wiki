@@ -4,7 +4,7 @@ The Nextcloud Snap comes with a general purpose SSL configuration compatible wit
 
 ### Editing the file
 
-*Note: We assume you already know how to [connect to your Nextcloud Box via SSH](How-to-connect-to-the-Nextcloud-Box)*
+*Note: We assume you already know how to [connect to your Nextcloud Box via SSH](How-to-connect-to-the-Nextcloud-Box-with-SSH)*
 
 Edit the provided custom.conf file and make modifications to the SSL section.
 
