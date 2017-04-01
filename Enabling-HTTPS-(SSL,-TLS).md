@@ -1,6 +1,6 @@
 # 1. Connect to the Box
 
-Follow the instructions at: [How to connect to the Nextcloud Box](How-to-connect-to-the-Nextcloud-Box)
+Follow the instructions at: [How to connect to the Nextcloud Box with SSH](How-to-connect-to-the-Nextcloud-Box-with-SSH)
 
 # 2. Enable HTTPS
 
