@@ -2,9 +2,9 @@ You can make a backup of your SD Card image, [instructions here.](https://github
 
 You can get original SD card images [from our download server.](https://download.nextcloud.com/server/images/)
 
-*Note* that the images for Pi2 and Pi3 are different!
+**Note** that the images for Pi2 and Pi3 are different!
 
-*Note* that if you have a fresh sd card with a new image, *it will format the hard drive* irrespective of what is on it. If you don't want this to happen:
+**Note** that if you have a fresh sd card with a new image, **it will format the hard drive** irrespective of what is on it. If you don't want this to happen:
 
 1. Plug the SD card in a card reader connected to a laptop or desktop computer
 1. Open the SD card's 1st partition
