@@ -17,7 +17,7 @@ On the [Nextcloud Box website](https://nextcloud.com/box) you can find pictures 
 1. Now that everything is connected, close the Box, plug the network cable in your wireless router and connect the USB cable to the charger to turn it all on.
 1. You will see some lights start to blink, red and green. Do not interrupt the first boot!
 
-*Note: The "computer" is the single-board computer that you've purchased to use in the Box. It's typically a Raspberry Pi 2.*
+*Note: The "computer" is the single-board computer that you've purchased to use in the Box. It's typically a Raspberry Pi 2 or Pi 3*
 
 The Box will now need some 8-10 minutes to prepare itself. It will boot up, copy the OS to the hard drive and check for and install updates.
 
