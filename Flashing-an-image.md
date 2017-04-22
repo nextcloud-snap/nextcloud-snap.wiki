@@ -2,9 +2,16 @@ You can make a backup of your SD Card image, [instructions here.](https://github
 
 You can get original SD card images [from our download server.](https://download.nextcloud.com/server/images/)
 
-These are currently Raspberry Pi 2 only, we're working in RPI3 support (hopefully by the end of January 2017).
+*Note* that the images for Pi2 and Pi3 are different!
 
-If you want to play with a Raspberry Pi 3, you could [get Berryboot from WDLabs](http://wdlabs.wd.com/downloads/) and use that to install the Berryboot based Nextcloud image. Note that this is not Snappy Ubuntu Core based and thus does not auto-update or give the other niceties from this wiki. Again, *the documentation here does not apply to the Berryboot image!*
+*Note* that if you have a fresh sd card with a new image, *it will format the hard drive* irrespective of what is on it. If you don't want this to happen:
+
+1. Plug the SD card in a card reader connected to a laptop or desktop computer
+1. Open the SD card's 1st partition
+1. Open the cmdline.txt file
+1. Modify "root=/dev/sda2" to "root=/dev/mmcblk0p2"
+1. Plug the SD card back into the Raspberry Pi 2
+1. Power on
 
 ## Windows
 
