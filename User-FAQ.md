@@ -8,7 +8,7 @@ As an alternative, try connecting the hard drive to another USB port to see if t
 **Q: How to switch Nextcloud Box on/off?**
 There is no button :) Is there a way to switch Nextcloud on/off in a friendly way?
 
-A: You need to connect to the Box using SSH and type the following:
+A: You need to [connect to the Box using SSH](https://github.com/nextcloud/nextcloud-snap/wiki/How-to-connect-to-the-Nextcloud-Box-with-SSH) and type the following:
 
 ```bash
 $ sudo shutdown -h now
