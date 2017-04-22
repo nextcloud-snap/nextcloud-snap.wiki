@@ -23,13 +23,13 @@ A: The hard drive has several sleep modes and spins down automatically after a f
 
 ----
 
-**Q: Can I change the PHP or Apache configuration? **
+**Q: Can I change the PHP or Apache configuration?**
 
 A: Unfortunately, this is not possible at this time
 
 ----
 
-**Q: How can I access other storage locations? **
+**Q: How can I access other storage locations?**
 
 A: This requires some advanced skills. You will need to do the following:
 
