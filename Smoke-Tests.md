@@ -59,14 +59,17 @@ First, install the snap:
 
 ### Send an email
 
+The Nextcloud snap doesn't support using sendmail as Nextcloud has it hard-coded. You can only complete this test if you have an SMTP server you can use.
+
  * Open the admin dropdown from the top-right corner.
  * Select the `Personal` option.
-   + The Personanl page is opened.
+   + The Personal page is opened.
  * Enter your $USER_EMAIL.
  * Open again the admin dropdown.
  * Select the `Admin` option.
    + The Admin page is opened.
  * Go to the Email server section.
+ * Fill out your SMTP information
  * Enter the `From address`.
  * Click the `Send email` button.
  * Go to your email client and check the received email.
