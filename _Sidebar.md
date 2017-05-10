@@ -23,7 +23,7 @@
 	* [Setting up a dev environment](Creating-a-Snappy-development-environment)
 	* [Building your first snap](Building-your-first-snap)
 	* [Building your first Nextcloud snap](Building-your-first-Nextcloud-snap)
-        * [Smoke Tests](Smoke-Tests)
+	* [Smoke Tests](Smoke-Tests)
 	* [Tips and pitfalls](Tips-and-pitfalls)
 	* [Developing using Windows](Developing-using-Windows)
 	* [**Developer FAQ**](Developer-FAQ)
