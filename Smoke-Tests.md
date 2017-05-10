@@ -26,7 +26,7 @@ There are three variants of this: using self-signed certificates, using custom (
 
 1. Enable HTTP requesting self-signed certificates:
 
-    $ sudo nextcloud.enable-https self-signed
+       $ sudo nextcloud.enable-https self-signed
 
 2. Verify that HTTP redirects to HTTPS.
 3. Verify that you get a certificate warning due to the certificate's self-signed nature.
