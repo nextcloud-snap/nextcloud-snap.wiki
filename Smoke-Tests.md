@@ -22,49 +22,54 @@ First, install the snap:
 
 There are three variants of this: using self-signed certificates, using custom (gotten from elsewhere) certificates, and using Let's Encrypt. Test as many as you can, but note that Let's Encrypt requires a service with a public IP, and ports 80 and 443 open with a domain name pointing to it.
 
+Note that these tests should be run in a private browser window, each in its own window, or the browser will cache HTTPS being enabled, which makes it annoying to disable it to test something else.
+
 ### Self-signed
 
-1. Enable HTTP requesting self-signed certificates:
+1. Enable HTTPS requesting self-signed certificates:
 
        $ sudo nextcloud.enable-https self-signed
 
 2. Verify that HTTP redirects to HTTPS.
 3. Verify that you get a certificate warning due to the certificate's self-signed nature.
+4. Verify that HTTPS can be successfully disabled:
 
-To test the https setup with letsencrypt you need a server with a public IP, the ports 80 and 443 open and a domain name.
-If you don't have that, just keep using the self signed certificate and jump to the following test.
+       $ sudo nextcloud.disable-https
 
-Set up https:
-(letsencrypt limits the number of certificates you can get in a week. If that can cause you troubles or you have already hit the limit, run the following command with -t to use the staging server and continue the testing using the untrusted certificate)
 
-    $ sudo nextcloud.enable-https
-    This snap ships Nextcloud already configured with a self-signed
-    certificate. This utility allows you to obtain a certificate via Let's
-    Encrypt.
-    [...]
-    3. Both ports 80 and 443 on the external IP address of this machine must
-       point to this machine (e.g. port forwarding might need to be setup on
-       your router).
+### Custom
 
-    Have you met these requirements? (y/n) y
-    Please enter an email address (for urgent notices or key recovery): $USER_EMAIL
-    Please enter your domain name(s) (space-separated): $USER_DOMAIN
-    Attempting to obtain certificates... done
-    Stopping apache... done
-    Starting apache... done
+1. Generate your own self-signed certificate and key:
 
-Check the letsencrypt certificate:
+       $ openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -days 365 -nodes
 
- * Open http://$USER_DOMAIN in the browser, again.
-   + You are redirected to https://$USERD_DOMAIN.
-   + Check that there is no warning about the site security and you are presented immediately with the page to create an admin account.
+2. Place the key and cert into some place accessible by the snap (e.g. `$SNAP_COMMON` or `$SNAP_DATA`):
 
-Create an admin account:
+       $ sudo mv *.pem /var/snap/nextcloud/common/
 
- * Enter the $ADMIN_USERNAME and $ADMIN_PASSWORD.
- * Click the `Finish setup` button.
-   + The files page is opened, with a dialog to get applications to sync.
- * Close the dialog.
+3. Enable HTTPS in the snap and tell it to use the cert/key you just created:
+
+       $ cd /var/snap/nextcloud/common
+       $ sudo nextcloud.enable-https custom cert.pem key.pem cert.pem
+
+4. Verify that HTTP redirects to HTTPS.
+5. Verify that you get a certificate warning due to the certificate's self-signed nature.
+6. Verify that HTTPS can be successfully disabled:
+
+       $ sudo nextcloud.disable-https
+
+
+### Let's Encrypt
+
+1. Enable HTTPS requesting certificates from Let's Encrypt (note that Let's Encrypt limits the number of real certificates you can obtain in a given week. If you've hit that limit, use the `-t` option to obtain a certificate from their staging server instead):
+
+       $ sudo nextcloud.enable-https lets-encrypt
+
+2. Verify that HTTP redirects to HTTPS.
+3. Verify that you don't get a warning in the browser (unless you used `-t`).
+4. Verify that HTTPS can be successfully disabled:
+
+       $ sudo nextcloud.disable-https
 
 Create a group:
 
