@@ -1,4 +1,4 @@
-# Smoke tests for the Nextcloud snap
+## Setup
 
 First, install the snap:
 
