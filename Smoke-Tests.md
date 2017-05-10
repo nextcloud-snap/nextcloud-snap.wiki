@@ -18,6 +18,127 @@ First, install the snap:
 2. You should see a popup mentioning the sync tools. Close it, and you should see the default file scaffold (user's guide, etc.).
 
 
+### Create a group
+
+ * Open the admin dropdown from the top-right corner.
+ * Select the `Users` option.
+   + The Users page is opened.
+ * Click the `Add Group` button.
+ * Enter the $GROUP_NAME.
+ * Click the `+` button.
+   + The group is added to the list.
+
+
+### Create a user
+
+ * On the users page, enter the $USERNAME and $PASSWORD.
+ * Select the $GROUP_NAME from the group drop down.
+ * Click the `Create` button.
+   + The user is added to the list.
+
+
+### Install an application
+
+ * Open the main dropdown from the top-right corner.
+ * Select the `Apps` option.
+   + The Apps page is opened.
+ * Click the `Not enabled` option.
+ * Click the `Enable` button of the `Default encryption module`.
+   + The text of the button is now `Disable`.
+
+
+### Enable server-side encryption
+
+ * Log out and log in again to initialize the keys.
+ * Open the admin dropdown from the top-right corner.
+ * Select the `Admin` option.
+   + The Admin page is opened.
+ * Go to the `Server-side encryption` section.
+ * Click the `Enable encryption` button.
+   + The option has a check and the defaylt encryption module options are shown.
+
+### Send an email
+
+ * Open the admin dropdown from the top-right corner.
+ * Select the `Personal` option.
+   + The Personanl page is opened.
+ * Enter your $USER_EMAIL.
+ * Open again the admin dropdown.
+ * Select the `Admin` option.
+   + The Admin page is opened.
+ * Go to the Email server section.
+ * Enter the `From address`.
+ * Click the `Send email` button.
+ * Go to your email client and check the received email.
+
+
+### Log in as a user
+
+ * Log out and on the login page, enter the $USERNAME and $PASSWORD.
+ * Click the button with right arrow.
+   + The files page is opened, with a dialog to get applications to sync.
+ * Close the dialog.
+
+
+### Create a text file
+
+ * On the files page, click the `+` button.
+ * Click the `Text file` option.
+ * Enter the $FILE_NAME.
+   + A dialog is opened to edit the file.
+ * Enter some text.
+ * Wait for the file to be saved.
+ * Close the dialog.
+   + The file is added to the list.
+ * Click the created file.
+   + The dialog is open to edit the file. It contains the text written before.
+ * Open a terminal to check that the file is encrypted:
+
+    $ sudo cat /var/snap/nextcloud/common/nextcloud/data/testuser/files/test.txt
+    
+   + The contents displayed are encrypted.
+
+
+### Create a folder
+
+ * On the files page, click the `+` button.
+ * Click the `Folder` option.
+ * Enter the $FOLDER_NAME
+ * Press enter.
+   + The folder is added to the list.
+ * Click the folder.
+   + The folder contents are shown, it's empty.
+
+
+### Upload a file
+
+ * On the files page, click the `+` button.
+ * Click the `Upload` option.
+   + The file selection dialog is opened.
+ * Select a file.
+   + A progress bar is shown during the upload.
+   + The file is added to the list.
+ * Click the file and check that it's the same you uploaded.
+
+
+### Delete a file
+
+ * On the files page, click the `...` button next to a file.
+ * Click the `Delete` option.
+   + The file is removed from the list.
+ * Click the `Deleted files` button on the bottom-left corner.
+   + The deleted file appears in the list.
+
+
+### Restore a file
+
+  * On the deleted files page, click the `Restore` button next to a file.
+    + The file is removed from the list.
+  * Go to `All files`.
+  * Navigate to the folder that used to contain the file.
+    + The restored file appears in the list.
+
+
 ## HTTPS
 
 There are three variants of this: using self-signed certificates, using custom (gotten from elsewhere) certificates, and using Let's Encrypt. Test as many as you can, but note that Let's Encrypt requires a service with a public IP, and ports 80 and 443 open with a domain name pointing to it.
@@ -70,115 +191,3 @@ Note that these tests should be run in a private browser window, each in its own
 4. Verify that HTTPS can be successfully disabled:
 
        $ sudo nextcloud.disable-https
-
-Create a group:
-
- * Open the admin dropdown from the top-right corner.
- * Select the `Users` option.
-   + The Users page is opened.
- * Click the `Add Group` button.
- * Enter the $GROUP_NAME.
- * Click the `+` button.
-   + The group is added to the list.
-
-Create a user:
-
- * On the users page, enter the $USERNAME and $PASSWORD.
- * Select the $GROUP_NAME from the group drop down.
- * Click the `Create` button.
-   + The user is added to the list.
-
-Install an application:
-
- * Open the main dropdown from the top-right corner.
- * Select the `Apps` option.
-   + The Apps page is opened.
- * Click the `Not enabled` option.
- * Click the `Enable` button of the `Default encryption module`.
-   + The text of the button is now `Disable`.
-
-Enable server-side encryption:
-
- * Log out and log in again to initialize the keys.
- * Open the admin dropdown from the top-right corner.
- * Select the `Admin` option.
-   + The Admin page is opened.
- * Go to the `Server-side encryption` section.
- * Click the `Enable encryption` button.
-   + The option has a check and the defaylt encryption module options are shown.
-
-Send an email:
-
- * Open the admin dropdown from the top-right corner.
- * Select the `Personal` option.
-   + The Personanl page is opened.
- * Enter your $USER_EMAIL.
- * Open again the admin dropdown.
- * Select the `Admin` option.
-   + The Admin page is opened.
- * Go to the Email server section.
- * Enter the `From address`.
- * Click the `Send email` button.
- * Go to your email client and check the received email.
-
-Log in as a user:
-
- * Log out and on the login page, enter the $USERNAME and $PASSWORD.
- * Click the button with right arrow.
-   + The files page is opened, with a dialog to get applications to sync.
- * Close the dialog.
-
-Create a text file:
-
- * On the files page, click the `+` button.
- * Click the `Text file` option.
- * Enter the $FILE_NAME.
-   + A dialog is opened to edit the file.
- * Enter some text.
- * Wait for the file to be saved.
- * Close the dialog.
-   + The file is added to the list.
- * Click the created file.
-   + The dialog is open to edit the file. It contains the text written before.
- * Open a terminal to check that the file is encrypted:
-
-    $ sudo cat /var/snap/nextcloud/common/nextcloud/data/testuser/files/test.txt
-    
-   + The contents displayed are encrypted.
-
-
-Create a folder:
-
- * On the files page, click the `+` button.
- * Click the `Folder` option.
- * Enter the $FOLDER_NAME
- * Press enter.
-   + The folder is added to the list.
- * Click the folder.
-   + The folder contents are shown, it's empty.
-
-Upload a file:
-
- * On the files page, click the `+` button.
- * Click the `Upload` option.
-   + The file selection dialog is opened.
- * Select a file.
-   + A progress bar is shown during the upload.
-   + The file is added to the list.
- * Click the file and check that it's the same you uploaded.
-
-Delete a file:
-
- * On the files page, click the `...` button next to a file.
- * Click the `Delete` option.
-   + The file is removed from the list.
- * Click the `Deleted files` button on the bottom-left corner.
-   + The deleted file appears in the list.
-
-Restore a file:
-
-  * On the deleted files page, click the `Restore` button next to a file.
-    + The file is removed from the list.
-  * Go to `All files`.
-  * Navigate to the folder that used to contain the file.
-    + The restored file appears in the list.
