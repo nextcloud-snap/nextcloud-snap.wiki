@@ -2,12 +2,34 @@
 
 First, install the snap:
 
-    $ sudo snap install nextcloud --edge
+    $ sudo snap install --candidate nextcloud
 
-Check that it is running:
+## Basics
 
- * Open http://localhost in the browser.   
-   + Check that the Nextcloud page to create an admin account is opened.
+### Is it running?
+
+1. Open http://localhost in the browser.   
+2. Check that the Nextcloud page to create an admin account is opened.
+
+
+### Can you create an admin account?
+
+1. Enter admin credentials.
+2. You should see a popup mentioning the sync tools. Close it, and you should see the default file scaffold (user's guide, etc.).
+
+
+## HTTPS
+
+There are three variants of this: using self-signed certificates, using custom (gotten from elsewhere) certificates, and using Let's Encrypt. Test as many as you can, but note that Let's Encrypt requires a service with a public IP, and ports 80 and 443 open with a domain name pointing to it.
+
+### Self-signed
+
+1. Enable HTTP requesting self-signed certificates:
+
+    $ sudo nextcloud.enable-https self-signed
+
+2. Verify that HTTP redirects to HTTPS.
+3. Verify that you get a certificate warning due to the certificate's self-signed nature.
 
 To test the https setup with letsencrypt you need a server with a public IP, the ports 80 and 443 open and a domain name.
 If you don't have that, just keep using the self signed certificate and jump to the following test.
