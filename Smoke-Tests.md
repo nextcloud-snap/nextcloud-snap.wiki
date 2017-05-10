@@ -196,6 +196,12 @@ Note that these tests should be run in a private browser window, each in its own
        $ sudo nextcloud.disable-https
 
 
+## Test external storage with Samba
+
+1. Add a [samba share via External Storage](https://docs.nextcloud.com/server/11/admin_manual/configuration_files/external_storage/smb.html).
+2. Verify that files can be downloaded/uploaded from the Samba share.
+
+
 ## Change ports
 
 By default the snap listens on port 80. If you enabled HTTPS, it also listens on port 443, and redirects HTTP traffic to HTTPS.
