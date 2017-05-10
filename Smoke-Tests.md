@@ -194,3 +194,39 @@ Note that these tests should be run in a private browser window, each in its own
 4. Verify that HTTPS can be successfully disabled:
 
        $ sudo nextcloud.disable-https
+
+
+## Change ports
+
+By default the snap listens on port 80. If you enabled HTTPS, it also listens on port 443, and redirects HTTP traffic to HTTPS.
+
+Start these tests with HTTPS disabled.
+
+
+## Get current ports
+
+1. Run `sudo snap get nextcloud ports`
+2. You should see a JSON dump showing ports 80 and 443.
+
+
+### Change HTTP port
+
+1. Change the HTTP port to port 81:
+
+       $ sudo snap set nextcloud ports.http=81
+
+2. Visit http://localhost again, and verify that you get some sort of "unable to connect" error.
+3. Visit http://localhost:81 and verify that you see Nextcloud.
+
+
+### Change HTTPS port
+
+This test should be run in a private browser window, or HTTPS settings will be cached.
+
+1. First, enable HTTPS (doesn't matter how, but [self-signed](#self-signed) is easiest).
+2. Verify that visiting http://localhost:81 redirects to https://localhost
+3. Change the HTTPS port to port 444:
+
+       $ sudo snap set nextcloud ports.https=444
+
+4. Close/reopen the private browser window, and verify that visiting http://localhost:81 redirects to https://localhost:444, and you see Nextcloud.
