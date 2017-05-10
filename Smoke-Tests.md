@@ -230,3 +230,19 @@ This test should be run in a private browser window, or HTTPS settings will be c
        $ sudo snap set nextcloud ports.https=444
 
 4. Close/reopen the private browser window, and verify that visiting http://localhost:81 redirects to https://localhost:444, and you see Nextcloud.
+
+
+## Migration from current release
+
+1. Uninstall the candidate Nextcloud and install the current release:
+
+       $ sudo snap remove nextcloud
+       $ sudo snap install nextcloud
+
+2. Walk through the [basics](#Basics) again, to try and get the previous release looking somewhat used.
+3. Update the snap to the candidate:
+
+       $ sudo snap refresh --candidate nextcloud
+
+4. Verify that you can still visit http://localhost and everything is still the way you made it in the previous version. Note that if you enabled any third-party apps, you may need to re-enabled them, but their data is still there (an upstream Nextcloud issue, to be resolved in v12).
+5. Repeat steps 1-4, but enable HTTPS between steps 2 and 3. Verify that HTTPS is still working correctly after the refresh.
