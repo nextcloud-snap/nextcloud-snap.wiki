@@ -37,3 +37,24 @@ print_info "renew-certs"
 echo "## Nextcloud Cron"
 print_info "nextcloud-cron"
 ```
+
+# Debugging read-only squashfs snaps via overlayfs
+
+Note: This currently only works in ubuntu-core.
+
+To be able to do so, you need to install the overlay snap:
+```
+sudo snap install overlay
+```
+
+The documentation is available in the snap info:
+```
+snap info overlay
+```
+
+Then run (remember to not use the `current` symlink):
+```
+/snap/overlay/current/overlay /snap/nextcloud/<revision>
+```
+
+And now the snap can be edited.
