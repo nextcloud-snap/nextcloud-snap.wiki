@@ -38,7 +38,7 @@ echo "## Nextcloud Cron"
 print_info "nextcloud-cron"
 ```
 
-# Debugging read-only squashfs snaps via overlayfs
+# Modify read-only squashfs snaps via overlayfs
 
 Note: This currently only works in ubuntu-core.
 
