@@ -26,7 +26,7 @@ echo "## MySQL"
 print_info "mysql"
 
 echo "## Redis"
-print_info "redis"
+print_info "redis-server"
 
 echo "## mDNS Publisher"
 print_info "mdns-publisher"
