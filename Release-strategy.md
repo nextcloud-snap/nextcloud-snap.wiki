@@ -1,4 +1,4 @@
-This snap makes the following channels available (install with `sudo snap install nextcloud --channel=<channel>`):
+This snap makes the following channels available:
 
 | Channel | Description|
 |---------|------------|
@@ -8,3 +8,11 @@ This snap makes the following channels available (install with `sudo snap instal
 | edge | Daily build of upstream Nextcloud's master branch |
 | 12/edge | Daily build of upstream Nextcloud's stable12 branch |
 | 11/edge | Daily build of upstream Nextcloud's stable11 branch |
+
+You can install any of these with:
+
+    $ sudo snap install nextcloud --channel=<channel>
+
+Or, if you already have the snap installed, you can switch channels with:
+
+    $ sudo snap refresh nextcloud --channel=<channel>
