@@ -1,17 +1,10 @@
-# Definitions
+This snap makes the following channels available (install with `sudo snap install nextcloud --channel=<channel>`):
 
-*Branches* are Github branches, either in this repository or in the nextcloud/server one.
-
-*Channels* are Ubuntu store channels which can be selected by the user when installing a Snap
-
-# Mapping
-
-We will have the following mapping between branches and channels:
-
-* Branches -> Channels
-* master -> stable
-* develop -> candidate
-* stable11-daily via cronjob -> beta
-* master-daily via cronjob -> edge
-
-So the candidate channel is being used to test new Snap features, while the beta and edge channels can be used to test new Nextcloud features
+| Channel | Description|
+|---------|------------|
+| stable | The latest stable release of Nextcloud |
+| candidate | Release candidates of the snap (not Nextcloud) |
+| beta | trunk of development in the snap |
+| edge | Daily build of upstream Nextcloud's master branch |
+| 12/edge | Daily build of upstream Nextcloud's stable12 branch |
+| 11/edge | Daily build of upstream Nextcloud's stable11 branch |
