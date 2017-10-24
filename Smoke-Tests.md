@@ -238,6 +238,28 @@ This test should be run in a private browser window, or HTTPS settings will be c
 4. Close/reopen the private browser window, and verify that visiting http://localhost:81 redirects to https://localhost:444, and you see Nextcloud.
 
 
+## Change PHP memory limit
+
+By default the snap uses the default 128MB for PHP's memory limit. That may not be enough if you find the gallery is exhausting it trying to create previews for your larger images.
+
+Start these tests with the memory limit set to the default.
+
+
+## Get current settings
+
+1. Run `sudo snap get nextcloud php`
+2. You should see a JSON dump showing a single setting, `memory-limit`, set to `128M`.
+
+
+### Change memory limit
+
+1. Change the memory limit to 256MB:
+
+       $ sudo snap set nextcloud php.memory-limit=256M
+
+2. Visit http://localhost again, and verify that everything still works correctly. Ideally you have an image or set of images whose previews could not be generated without this change. Verify that their previews are generated.
+
+
 ## Migration from current release
 
 1. Uninstall the candidate Nextcloud and install the current release:
