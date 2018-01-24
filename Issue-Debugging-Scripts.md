@@ -16,24 +16,46 @@ print_info()
         echo "\`\`\`"
 }
 
-echo "## Apache"
+start_section()
+{
+        echo "<details>"
+        echo "  <summary>$1</summary>"
+        echo "  <p>"
+        echo ""
+}
+
+end_section()
+{
+        echo "  </p>"
+        echo "</details>"
+        echo ""
+}
+
+start_section "Apache"
 print_info "apache"
+end_section
 
-echo "## PHP"
+start_section "PHP"
 print_info "php-fpm"
+end_section
 
-echo "## MySQL"
+start_section "MySQL"
 print_info "mysql"
+end_section
 
-echo "## Redis"
+start_section "Redis"
 print_info "redis-server"
+end_section
 
-echo "## mDNS Publisher"
+start_section "mDNS Publisher"
 print_info "mdns-publisher"
+end_section
 
-echo "## Certificate Renewer"
+start_section "Certificate Renewer"
 print_info "renew-certs"
+end_section
 
-echo "## Nextcloud Cron"
+start_section "Nextcloud Cron"
 print_info "nextcloud-cron"
+end_section
 ```
