@@ -13,7 +13,51 @@ So let's change the snap ports away from 80 for HTTP and 443 for HTTP, to 81 and
 
 The next step depends on the proxy software you're using.
 
-# haproxy
+# HAProxy
+
+HAProxy is the author's favorite: easy to setup, and doesn't require itself to terminate SSL connections, leaving the snap to function just as well as it does on its own.
+
+First, define a backend for both HTTP and HTTPS connections to the snap:
+
+```
+backend nextcloud-http
+        mode http
+        balance roundrobin
+        option forwardfor
+        option httpchk HEAD / HTTP/1.1\r\nHost:localhost
+        server nextcloud 127.0.0.1:81 check
+
+backend nextcloud-https
+        mode tcp
+        balance roundrobin
+        option forwardfor
+        option httpchk HEAD / HTTP/1.1\r\nHost:localhost
+        option ssl-hello-chk
+        server nextcloud 127.0.0.1:444 check
+```
+
+Now make sure the HTTP and HTTPS frontends forward traffic to the backends accordingly:
+
+```
+frontend http
+        bind *:80
+        mode http
+
+        acl host_nextcloud hdr(host) -i <domain name>
+        use_backend nextcloud-http if host_nextcloud
+
+frontend https
+        bind *:443
+        mode tcp
+
+        tcp-request inspect-delay 5s
+        tcp-request content accept if { req_ssl_hello_type 1 }
+
+        acl host_nextcloud req_ssl_sni -i <domain name>
+        use_backend nextcloud-https if host_nextcloud
+```
+
+That's it. You can continue to use `nextcloud.enable-https` as normal, and it'll still managed your Let's Encrypt certificate for you as always.
 
 # NGINX
 
