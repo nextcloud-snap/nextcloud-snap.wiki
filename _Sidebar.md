@@ -1,5 +1,7 @@
 [[Home]]
 
+* [Putting the snap behind a proxy](Putting-the-snap-behind-a-proxy)
+
 * Nextcloud Box users
 	* [Getting started](Getting-started)
 	* [Problems and their solutions](Problems-and-their-solutions)
