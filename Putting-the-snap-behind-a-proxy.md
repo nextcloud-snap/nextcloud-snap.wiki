@@ -59,7 +59,9 @@ That's it. You can continue to use `nextcloud.enable-https` as normal.
 
 # NGINX
 
-NGINX is a little more difficult to setup as it wants badly to terminate SSL connections for you. If you want the snap to continue managing Let's Encrypt certificates for you, that won't work, so our configuration will look a tad different. The author is using Ubuntu 16.04 here; keep that in mind if you're using something else, your config may differ from the steps given here.
+NGINX is a little more difficult to setup as it wants badly to terminate SSL connections for you. If that works for you, great-- have the proxy machine handle the SSL stuff, and just leave the snap with HTTPS disabled. There are all sorts of docs out there for that, so I won't document it here.
+
+However, if you want the snap to continue managing Let's Encrypt certificates for you, that won't work. There _is_ a way to get NGINX to pass along SSL-encrypted traffic without touching it, but it sort of breaks anything else you have on SSL. We'll cover it anyway. The author is using Ubuntu 16.04 here; keep that in mind if you're using something else, your config may differ from the steps given here.
 
 First, let's create a configuration for HTTP. Create a new site in `/etc/nginx/sites-available/`, perhaps `/etc/nginx/sites-available/nextcloud`. Make it look like this:
 
@@ -122,6 +124,6 @@ stream {
 }
 ```
 
-Now restart NGINX, and you should be up and running. You can continue to use `nextcloud.enable-https` as normal.
+Now restart NGINX, and you should be up and running. You can continue to use `nextcloud.enable-https` as normal. The big problem with this config is that it doesn't support SNI. It looks like you can make it work with the [ngx_stream_ssl_preread](https://nginx.org/en/docs/stream/ngx_stream_ssl_preread_module.html) module, but those docs say the module isn't built by default and frankly the author is already tired of hacking at this thing.
 
 # apache
