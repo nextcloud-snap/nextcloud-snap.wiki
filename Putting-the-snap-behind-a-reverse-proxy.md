@@ -1,4 +1,4 @@
-So: you have several domains names, each of which is pointing to the same machine. TCP ports 80 and 443 are quite the commodity: you only have one of each. The only way to support multiple sites in this situation is to have a web server (or some sort of proxy server) that's responsible for listening on those ports, taking a look at the domain names being visited, and forwarding the traffic accordingly.
+So: you have several domains names, each of which is pointing to the same machine. TCP ports 80 and 443 are quite the commodity: you only have one of each. The only way to support multiple sites in this situation is to have a web server (or some sort of reverse proxy server) that's responsible for listening on those ports, taking a look at the domain names being visited, and forwarding the traffic accordingly.
 
 The snap defaults to using ports 80 and 443, but if you're in the above situation, fear not: you can forward traffic to Nextcloud just like you do for your other sites. The first thing to do is get your snap listening somewhere _other_ than those two ports. There are two ways to do this:
 
@@ -124,6 +124,7 @@ stream {
 }
 ```
 
-Now restart NGINX, and you should be up and running. You can continue to use `nextcloud.enable-https` as normal. The big problem with this config is that it doesn't support SNI. It looks like you can make it work with the [ngx_stream_ssl_preread](https://nginx.org/en/docs/stream/ngx_stream_ssl_preread_module.html) module, but those docs say the module isn't built by default and frankly the author is already tired of hacking at this thing.
+Now restart NGINX, and you should be up and running. You can continue to use `nextcloud.enable-https` as normal. The big problem with this config is that it doesn't support SNI. It looks like you can make it work with the [ngx_stream_ssl_preread](https://nginx.org/en/docs/stream/ngx_stream_ssl_preread_module.html) module, but those docs say the module isn't built by default and now the author is tired. If you figure it out, feel free to update this post.
 
-# apache
+# Apache
+
