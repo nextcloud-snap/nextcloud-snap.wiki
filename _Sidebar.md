@@ -1,6 +1,6 @@
 [[Home]]
 
-* [Putting the snap behind a proxy](Putting-the-snap-behind-a-proxy)
+* [Putting the snap behind a reverse proxy](Putting-the-snap-behind-a-reverse-proxy)
 
 * Nextcloud Box users
 	* [Getting started](Getting-started)
