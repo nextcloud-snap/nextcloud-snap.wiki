@@ -15,9 +15,7 @@ The next step depends on the proxy software you're using.
 
 # HAProxy
 
-HAProxy is the author's favorite: easy to setup, and doesn't require itself to terminate SSL connections, leaving the snap to function just as well as it does on its own.
-
-First, define a backend for both HTTP and HTTPS connections to the snap:
+HAProxy is the author's proxy of choice. It couldn't be simpler to setup. First, define a backend for both HTTP and HTTPS connections to the snap:
 
 ```
 backend nextcloud-http
@@ -57,13 +55,13 @@ frontend https
         use_backend nextcloud-https if host_nextcloud
 ```
 
-That's it. You can continue to use `nextcloud.enable-https` as normal, and it'll still managed your Let's Encrypt certificate for you as always.
+That's it. You can continue to use `nextcloud.enable-https` as normal.
 
 # NGINX
 
-The author is not an NGINX pro and would be happy to be corrected, but it seems that NGINX requires itself to terminate SSL connections. This means that the snap can no longer manage Let's Encrypt certificates for you: you must have the certificates managed by the proxy. So, no need to run `nextcloud.enable-https` at all unless you want the connection from the proxy to the snap to also be encrypted (a valid use-case, but one we won't cover here). This means that the snap will only be listening on port 81.
+NGINX is a little more difficult to setup as it wants badly to terminate SSL connections for you. If you want the snap to continue managing Let's Encrypt certificates for you, that won't work, so our configuration will look a tad different. The author is using Ubuntu 16.04 here; keep that in mind if you're using something else, your config may differ from the steps given here.
 
-Proxying in this situation is pretty easy. For HTTP only, use something like this:
+First, let's create a configuration for HTTP. Create a new site in `/etc/nginx/sites-available/`, perhaps `/etc/nginx/sites-available/nextcloud`. Make it look like this:
 
 ```
 server {
@@ -80,34 +78,50 @@ server {
                 proxy_set_header    X-Real-IP $remote_addr;
                 proxy_set_header    X-Forwarded-For $proxy_add_x_forwarded_for;
                 proxy_set_header    X-Forwarded-Proto $scheme;
-                proxy_pass http://127.0.0.1:81;
+                proxy_pass          http://127.0.0.1:81;
         }
 }
 ```
 
-If you also want SSL support (again, remember that you must manage your own certificates in this situation), include a server definition like the following:
+You can symlink that into `/etc/nginx/sites-enabled/`, restart nginx, and HTTP would start proxying to the snap.
+
+Unfortunately, HTTPS isn't quite that easy, as the only way NGINX supports being an SSL passthrough is if we setup a stream server instead of an HTTP one. We can't do this by putting a new site in `/etc/nginx/sites-available/`, since those are loaded by `/etc/nginx/nginx.conf` into the `http` block. We need to add a `stream` block here. Let's do that by editing `/etc/nginx/nginx.conf` to include another set of files into the root config (rather than into the `http` block), something like this:
 
 ```
-server {
-        listen 443 ssl;
+<snip>
+pid /run/nginx.pid;
 
-        # If you want to also support ipv6
-        listen [::]:443 ssl;
+##
+# This is the only line you need to add. The rest is just context
+# and should already be there.
+##
+include /etc/nginx/tcpconf.d/*;
 
-        server_name <domain name>;
+events {
+        worker_connections 768;
+        # multi_accept on;
+}
 
-        ssl_certificate     /etc/ssl/certs/server.crt;
-        ssl_certificate_key /etc/ssl/certs/server.key;
+http {
+   # <snip>
+```
 
-        location / {
-                proxy_pass_header   Server;
-                proxy_set_header    Host $host;
-                proxy_set_header    X-Real-IP $remote_addr;
-                proxy_set_header    X-Forwarded-For $proxy_add_x_forwarded_for;
-                proxy_set_header    X-Forwarded-Proto $scheme;
-                proxy_pass http://127.0.0.1:81;
+Now create that directory:
+
+    $ sudo mkdir /etc/nginx/tcpconf.d
+
+And add a new configuration file called `/etc/nginx/tcpconf.d/nextcloud` and make it look something like this:
+
+```
+stream {
+        server {
+                listen 443;
+                listen [::]:443;
+                proxy_pass 127.0.0.1:444;
         }
 }
 ```
+
+Now restart NGINX, and you should be up and running. You can continue to use `nextcloud.enable-https` as normal.
 
 # apache
