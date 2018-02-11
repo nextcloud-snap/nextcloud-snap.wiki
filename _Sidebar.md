@@ -1,6 +1,7 @@
 [[Home]]
 
 * [Putting the snap behind a reverse proxy](Putting-the-snap-behind-a-reverse-proxy)
+* [Available channels/Release strategy](Release-strategy)
 
 * Nextcloud Box users
 	* [Getting started](Getting-started)
@@ -20,7 +21,6 @@
 	* [Hardware support](Hardware-support)
 
 * Nextcloud Snap developers
-	* [Release strategy](Release-strategy)
 	* [Contributing](Contributing)
 	* [Setting up a dev environment](Creating-a-Snappy-development-environment)
 	* [Building your first snap](Building-your-first-snap)
