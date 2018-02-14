@@ -1,8 +1,8 @@
 [[Home]]
 
-* [Putting the snap behind a reverse proxy](Putting-the-snap-behind-a-reverse-proxy)
 * Logging an issue? Include the output of [this script](Issue-Debugging-Scripts)
 * [Change data directory to use another disk/partition](Change-data-directory-to-use-another-disk-partition)
+* [Putting the snap behind a reverse proxy](Putting-the-snap-behind-a-reverse-proxy)
 * [Available channels/Release strategy](Release-strategy)
 
 * Nextcloud Box users
