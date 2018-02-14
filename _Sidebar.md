@@ -1,6 +1,7 @@
 [[Home]]
 
 * [Putting the snap behind a reverse proxy](Putting-the-snap-behind-a-reverse-proxy)
+* Logging an issue? Include the output of [this script](Issue-Debugging-Scripts)
 * [Available channels/Release strategy](Release-strategy)
 
 * Nextcloud Box users
