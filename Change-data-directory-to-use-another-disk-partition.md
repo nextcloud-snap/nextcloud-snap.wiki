@@ -5,7 +5,7 @@ The partition you want to use must be mounted _somewhere_ in `/media/`. This is 
 # If you just installed the snap, and haven't created an admin user yet
 
 1. Connect the `removable-media` plug as mentioned in the [README](https://github.com/nextcloud/nextcloud-snap/blob/master/README.md) in order to grant the snap permission to access external drives.
-2. Decide where you want the new data to live. We'll use `/media/my/new/data`. Update the Nextcloud config to use it by editing `/var/snap/nextcloud/current/nextcloud/config/autoconfig.php` and making sure the `datadirectory` setting is pointing to the right place, e.g.:
+2. Decide where you want the new data to live. We'll use `/media/my/new/data`. Update the Nextcloud config to use it by editing `/var/snap/nextcloud/current/nextcloud/config/autoconfig.php` and making sure the `directory` setting is pointing to the right place, e.g.:
 
         // ...
         'directory' => '/media/my/new/data',
