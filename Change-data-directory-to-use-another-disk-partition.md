@@ -7,11 +7,9 @@ The partition you want to use must be mounted _somewhere_ in `/media/`. This is 
 1. Connect the `removable-media` plug as mentioned in the [README](https://github.com/nextcloud/nextcloud-snap/blob/master/README.md) in order to grant the snap permission to access external drives.
 2. Decide where you want the new data to live. We'll use `/media/my/new/data`. Update the Nextcloud config to use it by editing `/var/snap/nextcloud/current/nextcloud/config/autoconfig.php` and making sure the `datadirectory` setting is pointing to the right place, e.g.:
 
-```php
-// ...
-'directory' => '/media/my/new/data',
-// ...
-```
+        // ...
+        'directory' => '/media/my/new/data',
+        // ...
 
 3. Now, and ONLY NOW visit Nextcloud in your browser. If you visited it before changing `autoconfig.php`, refresh to re-evaluate it (otherwise the `directory` won't change from the default).
 4. Make your admin user as usual and carry on, Nextcloud is using the external data.
@@ -22,11 +20,9 @@ The partition you want to use must be mounted _somewhere_ in `/media/`. This is 
 1. Connect the `removable-media` plug as mentioned in the [README](https://github.com/nextcloud/nextcloud-snap/blob/master/README.md) in order to grant the snap permission to access external drives.
 2. Decide where you want the new data to live. We'll use `/media/my/new/data`. Update the Nextcloud config to use it by editing `/var/snap/nextcloud/current/nextcloud/config/config.php` and making sure the `datadirectory` setting is pointing to the right place, e.g.:
 
-```php
-// ...
-'datadirectory' => '/media/my/new/data',
-// ...
-```
+        // ...
+        'datadirectory' => '/media/my/new/data',
+        // ...
 
 3. Stop the snap from running for a moment:
 
