@@ -5,11 +5,11 @@ This snap makes the following channels available:
 | stable | The latest stable release of Nextcloud (**recommended**) |
 | candidate | Release candidates of the snap (not Nextcloud) |
 | beta | Trunk of development in the snap |
-| edge | Daily build of upstream Nextcloud's master branch |
+| edge | Daily build of upstream Nextcloud's master branch (what's coming in the next major release?) |
 | 13/stable | The latest v13 stable release of Nextcloud |
-| 13/edge | Daily build of upstream Nextcloud's stable13 branch |
+| 13/edge | Daily build of upstream Nextcloud's stable13 branch (what's coming in the next v13 release?) |
 | 12/stable | The latest v12 stable release of Nextcloud |
-| 12/edge | Daily build of upstream Nextcloud's stable12 branch |
+| 12/edge | Daily build of upstream Nextcloud's stable12 branch (what's coming in the next v12 release?) |
 
 You can install any of these with:
 
