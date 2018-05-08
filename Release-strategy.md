@@ -2,7 +2,7 @@ This snap makes the following channels available:
 
 | Channel | Description|
 |---------|------------|
-| stable | The latest stable release of Nextcloud |
+| stable | The latest stable release of Nextcloud (**recommended**) |
 | candidate | Release candidates of the snap (not Nextcloud) |
 | beta | Trunk of development in the snap |
 | edge | Daily build of upstream Nextcloud's master branch |
