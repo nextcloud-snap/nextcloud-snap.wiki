@@ -125,3 +125,38 @@ stream {
 ```
 
 Now restart NGINX, and you should be up and running. You can continue to use `nextcloud.enable-https` as normal. The big problem with this config is that it doesn't support SNI. It looks like you can make it work with the [ngx_stream_ssl_preread](https://nginx.org/en/docs/stream/ngx_stream_ssl_preread_module.html) module, but those docs say the module isn't built by default and now the author is tired. If you figure it out, feel free to update this post.
+
+
+## NGINX Optional Custom Path Location For Reverse Proxy
+
+**Why?**
+* One domain, server or IP address for one instance maybe wasteful unless you need the dedicated resources
+* Maybe you like https://mydomain.com/mycustompath/ for accessing your Nextcloud instance(s)
+* Maybe you are a developer
+
+**Here we have made the assumptions that:**
+1. You have already installed Nextcloud using Snap
+2. You have already setup and enabled secure http for Nginx
+3. Now you want to host your Nextcloud instance using a simple path addition to your domain
+
+**Variables**
+* "mydomain.com" gets replaced with your actual domain name (i.e. "nextcloud.com" for exammple)
+* "/mycustompath" gets replaced with your actual custom path name (i.e. "/nextcloud" for example)
+
+```
+$ nextcloud.occ config:system:set overwritehost --value="mydomain.com"
+$ nextcloud.occ config:system:set overwriteprotocol --value="https"
+$ nextcloud.occ config:system:set overwritewebroot --value="/mycustompath"
+$ nextcloud.occ config:system:set overwrite.cli.url --value="https://mydomain.com/mycustompath"
+$ nextcloud.occ config:system:set htaccess.RewriteBase --value="/mycustompath"
+$ nextcloud.occ config:system:set trusted_domains 2 --value="mydomain.com"
+```
+
+Now we must modify our Nginx config to recognize the changes.
+You only need to change the "location" to our "/mycustompath" value and add your localhost ip address.
+
+```
+location /mycustompath/ {
+   proxy_pass http://localhost:81/;
+}
+```
