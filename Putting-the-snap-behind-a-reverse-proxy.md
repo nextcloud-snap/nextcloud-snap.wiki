@@ -147,7 +147,6 @@ Now restart NGINX, and you should be up and running. You can continue to use `ne
 $ nextcloud.occ config:system:set overwritehost --value="mydomain.com"
 $ nextcloud.occ config:system:set overwriteprotocol --value="https"
 $ nextcloud.occ config:system:set overwritewebroot --value="/mycustompath"
-$ nextcloud.occ config:system:set overwrite.cli.url --value="https://mydomain.com/mycustompath"
 ```
 
 Now we must modify our Nginx config to recognize the changes.
