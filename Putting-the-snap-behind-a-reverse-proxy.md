@@ -148,15 +148,14 @@ $ nextcloud.occ config:system:set overwritehost --value="mydomain.com"
 $ nextcloud.occ config:system:set overwriteprotocol --value="https"
 $ nextcloud.occ config:system:set overwritewebroot --value="/mycustompath"
 $ nextcloud.occ config:system:set overwrite.cli.url --value="https://mydomain.com/mycustompath"
-$ nextcloud.occ config:system:set htaccess.RewriteBase --value="/mycustompath"
-$ nextcloud.occ config:system:set trusted_domains 2 --value="mydomain.com"
 ```
 
 Now we must modify our Nginx config to recognize the changes.
 You only need to change the "location" to our "/mycustompath" value and add your localhost ip address.
 
 ```
-location /mycustompath/ {
-   proxy_pass http://localhost:81/;
+location /mycustompath {
+   rewrite ^/mycustompath(.*) $1 break;
+   proxy_pass http://localhost:81;
 }
 ```
