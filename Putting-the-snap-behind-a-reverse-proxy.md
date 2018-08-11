@@ -140,7 +140,7 @@ Now restart NGINX, and you should be up and running. You can continue to use `ne
 3. Now you want to host your Nextcloud instance using a simple path addition to your domain
 
 **Variables**
-* "mydomain.com" gets replaced with your actual domain name (i.e. "nextcloud.com" for exammple)
+* "mydomain.com" gets replaced with your actual domain name (i.e. "nextcloud.com" for example)
 * "/mycustompath" gets replaced with your actual custom path name (i.e. "/nextcloud" for example)
 
 ```
