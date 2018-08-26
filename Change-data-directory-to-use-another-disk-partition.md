@@ -10,7 +10,11 @@ The partition you want to use must be mounted _somewhere_ in `/media/`. This is 
         'directory' => '/media/my/new/data',
         // ...
 
-2. Now, and ONLY NOW visit Nextcloud in your browser. If you visited it before changing `autoconfig.php`, refresh to re-evaluate it (otherwise the `directory` won't change from the default).
+2. Now, restart the PHP service:
+
+        $ sudo snap restart nextcloud.php-fpm
+
+   If you visited Nextcloud before now, refresh to re-evaluate the changed config (otherwise the `directory` won't change from the default).
 3. Make your admin user as usual and carry on, Nextcloud is using the external data.
 
 
