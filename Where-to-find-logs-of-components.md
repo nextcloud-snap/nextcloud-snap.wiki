@@ -14,4 +14,4 @@ Logs for **Certbot** can be found at:
 `/var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.log`
 
 Logs for **MySQL** can be found at:
-/var/snap/nextcloud/current/mysql/localhost.localdomain.err
+`/var/snap/nextcloud/current/mysql/localhost.localdomain.err`
