@@ -1,6 +1,6 @@
 # Migrating from nextcloud-snap to Nextcloud server
 
-If you are using nextcloud-snap and it is not the correct solution for you here are some notes how one user did it:
+I like `nextcloud-snap` but I needed more control over my installation  If you are using `nextcloud-snap` and you want to migrate to Nextcloud server here are some notes how one user did it:
 
 ## Install NextCloud
 
