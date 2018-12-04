@@ -21,7 +21,7 @@
 	* [Snap or VM?](Snap-or-VM%3F)
 	* [**User FAQ**](User-FAQ)
 	* [Hardware support](Hardware-support)
-        * [Migrating from nextcloud-snap to Nextcloud server](Migrating from nextcloud-snap to Nextcloud server)
+        * [Migrating from nextcloud snap to Nextcloud server](Migrating from nextcloudsnap to Nextcloud server)
 
 * Nextcloud Snap developers
 	* [Contributing](Contributing)
