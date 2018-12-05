@@ -16,7 +16,7 @@ https://docs.nextcloud.com/server/14/admin_manual/installation/source_installati
 
 #### To secure the mariaDB installation:
 
-`# mysql_secure_installation`
+Don't.  Wait until you import the old database below.
 
 #### To avoid the /nextcloud folder in your URL
 
@@ -60,6 +60,10 @@ Now create the new database:
 
 `# mysql -u root -p nextcloud < my-old-nextcloud.sql`
 
+
+#### NOW secure the mariaDB install
+
+`# mysql_secure_installation`
 
 ## Move Files to New Server
 
