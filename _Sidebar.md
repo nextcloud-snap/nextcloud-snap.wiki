@@ -5,6 +5,17 @@
 * [Putting the snap behind a reverse proxy](Putting-the-snap-behind-a-reverse-proxy)
 * [Available channels/Release strategy](Release-strategy)
 
+* Nextcloud Snap developers
+	* [Contributing](Contributing)
+	* [Setting up a dev environment](Creating-a-Snappy-development-environment)
+	* [Building your first snap](Building-your-first-snap)
+	* [Building your first Nextcloud snap](Building-your-first-Nextcloud-snap)
+        * [Installing the snap in writable mode](Installing-the-snap-in-writable-mode)
+	* [Smoke Tests](Smoke-Tests)
+	* [Tips and pitfalls](Tips-and-pitfalls)
+	* [Developing using Windows](Developing-using-Windows)
+	* [**Developer FAQ**](Developer-FAQ)
+
 * Nextcloud Box users
 	* [Getting started](Getting-started)
 	* [Problems and their solutions](Problems-and-their-solutions)
@@ -22,13 +33,3 @@
 	* [**User FAQ**](User-FAQ)
 	* [Hardware support](Hardware-support)
 	* [Migrating from nextcloud-snap to Nextcloud server](Migrating-from-nextcloud-snap-to-Nextcloud-server)
-
-* Nextcloud Snap developers
-	* [Contributing](Contributing)
-	* [Setting up a dev environment](Creating-a-Snappy-development-environment)
-	* [Building your first snap](Building-your-first-snap)
-	* [Building your first Nextcloud snap](Building-your-first-Nextcloud-snap)
-	* [Smoke Tests](Smoke-Tests)
-	* [Tips and pitfalls](Tips-and-pitfalls)
-	* [Developing using Windows](Developing-using-Windows)
-	* [**Developer FAQ**](Developer-FAQ)
