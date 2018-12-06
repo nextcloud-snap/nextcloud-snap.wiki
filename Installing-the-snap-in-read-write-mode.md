@@ -22,7 +22,7 @@ We can use `snap try` to install the snap in read/write mode now that we've unpa
 
     $ sudo snap try squashfs-root
 
-### Use nextcloud
+### Use nextcloud and tinker away
 
 The snap will fire up after the `snap try` command and start listening on port 80, so you can just visit `http://localhost` in your browser to create an admin user and get up and running. The Nextcloud sources are in `squashfs-root/htdocs/`, although note that the config being used is not in there, but in `/var/snap/nextcloud/current/nextcloud/config/`.
 
