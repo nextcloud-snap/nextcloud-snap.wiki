@@ -10,7 +10,7 @@
 	* [Setting up a dev environment](Creating-a-Snappy-development-environment)
 	* [Building your first snap](Building-your-first-snap)
 	* [Building your first Nextcloud snap](Building-your-first-Nextcloud-snap)
-        * [Installing the snap in writable mode](Installing-the-snap-in-writable-mode)
+	* [Installing the snap in writable mode](Installing-the-snap-in-writable-mode)
 	* [Smoke Tests](Smoke-Tests)
 	* [Tips and pitfalls](Tips-and-pitfalls)
 	* [Developing using Windows](Developing-using-Windows)
