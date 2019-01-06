@@ -13,7 +13,6 @@ This snap makes the following channels available:
 | 13/stable | The latest v13 stable release of Nextcloud |
 | 13/edge | Daily build of upstream Nextcloud's stable13 branch<br />(what's coming in the next v13 release?) |
 | 12/stable | The latest v12 stable release of Nextcloud |
-| 12/edge | Daily build of upstream Nextcloud's stable12 branch<br />(what's coming in the next v12 release?) |
 
 You can install any of these with:
 
