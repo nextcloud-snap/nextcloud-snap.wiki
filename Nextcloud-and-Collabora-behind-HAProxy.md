@@ -1,12 +1,10 @@
-# Nextcloud + Collabora behind HAProxy
-
 This guide explains how to get Nextcloud working with Collabora using HAProxy as a reverse proxy.
 This specific setup assumes that both run on the same host as HAProxy.
 **If that is not the case please take care securing your connections.**
 
 **NOTE:** This is not a perfect solution since the reverse proxy configuration additionally exposes port 81 and 444. I do not consider this to be a clean setup but, at the moment, the snap does not allow listening only on localhost.
 
-## Prerequisites
+# Prerequisites
 
 * A domain for Nextcloud (e.g. nextcloud.domain.com) and Collabora (e.g. office.domain.com)
 * Nextcloud snap installed
@@ -17,13 +15,13 @@ This specific setup assumes that both run on the same host as HAProxy.
 * `systemctl stop haproxy`
 
 
-## Change Nextcloud's ports
+# Change Nextcloud's ports
 
 ```
 # snap set nextcloud ports.http=81 ports.https=444
 ```
 
-## Configure HAProxy
+# Configure HAProxy
 
 This configuration establishes a mixed SSL/TLS setup where Nextcloud's traffic is passed through in `tcp mode`
 and Collabora's SSL/TLS is terminated by HAproxy.
@@ -119,7 +117,7 @@ backend collabora
 
 Do not reload HAProxy, yet. You need 
 
-## Collabora/Code container
+# Collabora/Code container
 
 From [Collabora Online Office -- Nextcloud](https://nextcloud.com/collaboraonline/):
 ```
@@ -129,7 +127,7 @@ From [Collabora Online Office -- Nextcloud](https://nextcloud.com/collaboraonlin
 
 **NOTE:** It is important to use your Nextcloud domain as `domain`. Collabora will match against it when your Nextcloud instance tries to connect.
 
-## Certbot configuration
+# Certbot configuration
 
 HAProxy needs the certificate chain and the domain's certificate to be in one file so we have to 
 
@@ -166,12 +164,12 @@ Test if everything works, set up the deploy- and post-hook and change the port c
 # certbot renew --force-renewal --preferred-challenges http --deploy-hook /usr/local/bin/renew.sh --post-hook "systemctl reload haproxy" --http-01-port 10500
 ```
 
-## Install and configure the Collabora plugin
+# Install and configure the Collabora plugin
 
 * Install the Collabora plugin in your Nextcloud instance ([Collabora Online App](https://apps.nextcloud.com/apps/richdocuments))
 * Go into Nextcloud's settings and select "Collabora Online", enter https://office.domain.com, Hit "Save"
 
-## Notes
+# Notes
 
 * The Collabora container sometimes hung up on me on boot so I had to manually restart it again
 * You will probably get these warnings in your NC's self test which you can safely ignore:
