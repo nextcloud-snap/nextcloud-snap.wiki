@@ -1,14 +1,10 @@
-# **WIP** Nextcloud + Collabora behind HAProxy
-
-**THIS IS A WORK IN PROGRESS ARTICLE AND THUS MAY BE INCOMPLETE.**
+# Nextcloud + Collabora behind HAProxy
 
 This guide explains how to get Nextcloud working with Collabora using HAProxy as a reverse proxy.
 This specific setup assumes that both run on the same host as HAProxy.
 **If that is not the case please take care securing your connections.**
 
 **NOTE:** This is not a perfect solution since the reverse proxy configuration additionally exposes port 81 and 444. I do not consider this to be a clean setup but, at the moment, the snap does not allow listening only on localhost.
-
-**TODO**: DAV auto discovery
 
 ## Prerequisites
 
@@ -175,4 +171,11 @@ Test if everything works, set up the deploy- and post-hook and change the port c
 * Install the Collabora plugin in your Nextcloud instance ([Collabora Online App](https://apps.nextcloud.com/apps/richdocuments))
 * Go into Nextcloud's settings and select "Collabora Online", enter https://office.domain.com, Hit "Save"
 
-**NOTE:** The Collabora container sometimes hung up on me on boot so I had to manually restart it again
+## Notes
+
+* The Collabora container sometimes hung up on me on boot so I had to manually restart it again
+* You will probably get these warnings in your NC's self test which you can safely ignore:
+  ```
+  Your web server is not properly set up to resolve “/.well-known/caldav”.
+  Your web server is not properly set up to resolve “/.well-known/carddav”.
+  ```
