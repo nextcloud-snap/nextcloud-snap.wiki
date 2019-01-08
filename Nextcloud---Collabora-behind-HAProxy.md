@@ -84,6 +84,7 @@ frontend https-term
 
 # This sends the request over to the https-term frontend
 backend https-term
+    mode tcp
     server terminator 127.0.0.1:9443
 
 
