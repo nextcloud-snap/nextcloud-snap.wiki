@@ -26,3 +26,7 @@ So continuing with the previous example, these two commands would need to be exe
 
 # Selective backup
 Note that you can limit what is exported (and what is imported) with arguments that are documented if you run `nextcloud.export -h` or `nextcloud.import -h`.
+
+# Tips & tricks
+Q. Can exporting specify the data directory?
+A. Not directly, but you should be able to use a symlink. For example, creating a symlink from the data directory to `/var/snap/nextcloud/common/nextcloud/data`
