@@ -1,0 +1,28 @@
+The nextcloud snap includes an utility to backup and restore your instance.
+
+# Export
+Run sudo `nextcloud.export` and it'll turn on maintenance mode and dump a backup of your entire instance into a timestamped folder, something like `20190121-153921`, inside `/var/snap/nextcloud/common/backups/`.
+
+After the export is complete the snap will forget about it, so feel free to do whatever you like with it; one option could be to tar it, with a command like this:
+
+`sudo tar -cvf 20190121-153921_nextcloud-backup.tar /var/snap/nextcloud/common/backups/20190121-153921`
+
+# Import
+You can import an exported backup by running `sudo nextcloud.import path/to/backup/dir`.
+
+**Important!**
+Importing a backup will completely blow away the current instance: it'll drop the database, delete the installed apps, and delete all raw data, replacing each with that from the backup.
+
+
+The only constraints are that:
+* This path needs to be available from confinement, so put it in `/var/snap/nextcloud/common` or `/var/snap/nextcloud/current/` somewhere.
+* User `root` needs to be the owner.
+
+So continuing with the previous example, these two commands would need to be executed before importing:
+
+`sudo mv 20190121-153921_nextcloud-backup.tar /var/snap/nextcloud/current/`
+
+`sudo chown -R root:root /var/snap/nextcloud/current/20190121-153921/`
+
+# Selective backup
+Note that you can limit what is exported (and what is imported) with arguments that are documented if you run `nextcloud.export -h` or `nextcloud.import -h`.
