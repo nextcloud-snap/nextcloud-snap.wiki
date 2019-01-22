@@ -1,4 +1,10 @@
-The nextcloud snap includes an utility to backup and restore your instance.
+The nextcloud snap includes an utility to backup and restore your instance. Right now it exports:
+* The apps
+* The database
+* The config
+* The raw data
+
+But note that this does not cover exporting other settings, like HTTPS certificates.
 
 # Export
 Run sudo `nextcloud.export` and it'll turn on maintenance mode and dump a backup of your entire instance into a timestamped folder, something like `20190121-153921`, inside `/var/snap/nextcloud/common/backups/`.
