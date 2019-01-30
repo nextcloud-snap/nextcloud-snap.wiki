@@ -58,4 +58,8 @@ end_section
 start_section "Nextcloud Cron"
 print_info "nextcloud-cron"
 end_section
+
+start_section "Nextcloud Fixer"
+print_info "nextcloud-fixer"
+end_section
 ```
