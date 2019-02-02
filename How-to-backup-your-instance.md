@@ -1,4 +1,4 @@
-The nextcloud snap includes an utility to backup and restore your instance. Right now it exports:
+The nextcloud snap includes an utility to backup and restore your instance. Right now it can export:
 * The apps
 * The database
 * The config
@@ -6,14 +6,14 @@ The nextcloud snap includes an utility to backup and restore your instance. Righ
 
 But note that this does not cover exporting other settings, like HTTPS certificates.
 
-# Export
+# Export everything
 Run sudo `nextcloud.export` and it'll turn on maintenance mode and dump a backup of your entire instance into a timestamped folder, something like `20190121-153921`, inside `/var/snap/nextcloud/common/backups/`.
 
 After the export is complete the snap will forget about it, so feel free to do whatever you like with it; one option could be to tar it, with a command like this:
 
 `sudo tar -cvf 20190121-153921_nextcloud-backup.tar /var/snap/nextcloud/common/backups/20190121-153921`
 
-# Import
+# Import everythin
 You can import an exported backup by running `sudo nextcloud.import path/to/backup/dir`.
 
 **Important!**
@@ -33,9 +33,26 @@ So continuing with the previous example, these two commands would need to be exe
 # Selective backup
 Note that you can limit what is exported (and what is imported) with arguments that are documented if you run `nextcloud.export -h` or `nextcloud.import -h`.
 
+## Example
+
+```
+Usage:
+    nextcloud.export [OPTIONS]
+    Export data suitable for migrating servers. By default this
+    includes the Nextcloud database, configuration, and data
+    (equivalent to running nextcloud.export -abcd).
+
+Available options:
+    -h: Display this help message
+    -a: Include the (non-default) apps
+    -b: Include the database
+    -c: Include the config
+    -d: Include the data (can be quite large)
+```
+
 # Tips & tricks
 Q. Can exporting specify the data directory?  
 A. Not directly, but you should be able to use a symlink. For example, creating a symlink from the data directory to `/var/snap/nextcloud/common/nextcloud/data`
 
-Q. Can I export/import my HTTPS certs?  
-A. Yes, everything related to them is stored in the `/var/snap/nextcloud/current/certs` directory.
+Q. Can I somehow export/import my HTTPS certs?  
+A. Yes, everything related to them is stored in the `/var/snap/nextcloud/current/certs` directory, so copying it and preserving it's permissions and owner works.
