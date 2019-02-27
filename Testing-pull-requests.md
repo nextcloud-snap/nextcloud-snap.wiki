@@ -6,14 +6,22 @@ Whenever someone creates (or pushes an update to) a pull request, a snap is auto
 
 [[images/pr-snap-builder.png]]
 
+## Fresh installs
+
 You can test out the changes you see in the pull request by installing the snap from that channel:
 
     $ sudo snap install nextcloud --channel=beta/pr-<number>
 
-Or, if you already have it installed:
+Once you're done testing, simply remove the snap:
+
+    $ sudo snap remove nextcloud
+
+## Existing installs
+
+It's **not recommended** to test out half-baked pull requests on running instances. If you wish to disregard this warning, you can update an existing instance with:
 
     $ sudo snap refresh nextcloud --channel=beta/pr-<number>
 
-It's **not recommended** to test out half-baked pull requests on running instances. If you disregard this warning, at least make sure to revert back to where you were once you've completed your testing:
+Make sure to revert back to where you were once you've completed your testing:
 
     $ sudo snap revert nextcloud
