@@ -1,6 +1,6 @@
 **Q: Why aren't you using MariaDB?**
 
-A: MariaDB is unsupported on ARM
+A: MariaDB was historically unsupported on ARM, and at this point migrating all users from MySQL to MariaDB seems to be more work than it's worth.
 
 ----
 
