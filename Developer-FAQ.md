@@ -10,9 +10,9 @@ A: You can build on-device if you have enough memory (e.g. stick a USB drive in 
 
 ----
 
-**Q: Why are you using a fork of MySQL?**
+**Q: Why are you patching MySQL?**
 
-A: Because upstream MySQL uses `setpriority`, which is only covered by `process-control`, a privileged (i.e. not automatically connected) interface. We maintain a MySQL fork that disables the `setpriority` call instead of shipping a snap that doesn't work out of the box. More information is available in [this blog post](https://kyrofa.com/posts/snapping-nextcloud-mysql).
+A: Because MySQL uses `setpriority`, which is only covered by `process-control`, a privileged (i.e. not automatically connected) interface. We use a patch that disables the `setpriority` call instead of shipping a snap that doesn't work out of the box. More information is available in [this blog post](https://kyrofa.com/posts/snapping-nextcloud-mysql).
 
 ----
 
