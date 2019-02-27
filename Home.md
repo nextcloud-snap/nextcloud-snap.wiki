@@ -6,13 +6,9 @@ A snap is a package which contains a confined application running on the snapd p
 
 If you want to discuss the Box or ask questions, [see this forum topic](https://help.nextcloud.com/t/the-great-nextcloud-box-topic/3510).
 
-## Current issues
-
-We keep a list of problems and solution [in this wiki post](https://github.com/nextcloud/nextcloud-snap/wiki/Problems-and-their-solutions).
-
 ## Users
 
-The official Nextcloud snap is designed to offer a fully working instance of Nextcloud which only requires a minimum amount of configuration via the Nextcloud Web user interface before it's ready to use. Do no expect to be able to tweak it like you would a Nextcloud instance set up via shared hosting, a VM or your own server.
+The official Nextcloud snap is designed to offer a fully working instance of Nextcloud which only requires a minimum amount of configuration via the Nextcloud Web user interface before it's ready to use. Do not expect to be able to tweak it like you would a Nextcloud instance set up via shared hosting, a VM or your own server.
 
 It comes with [some tools](https://github.com/nextcloud/nextcloud-snap/wiki/Included-CLI-utilities) which require the use of the command line to enable SSL per example, but that's the exception.
 
