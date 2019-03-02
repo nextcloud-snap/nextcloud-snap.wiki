@@ -2,7 +2,7 @@
 
 You want to help evaluate a pull request? That's awesome, we'd love your help!
 
-Whenever someone creates (or pushes an update to) a pull request, a snap is automatically built and released into an ephemeral channel unique to that pull request. You can see that happening as part of the status checks for that pull request.
+Whenever someone creates (or pushes an update to) a pull request, a snap is automatically built and released into an ephemeral channel unique to that pull request. You can see that happening as part of the status checks for that pull request. **Note:** This is done for amd64 only. If you would like to test another architecture that's fine, it's just not automated-- please simply ask in the PR and one will be built for you.
 
 [[images/pr-snap-builder.png]]
 
