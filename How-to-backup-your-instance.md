@@ -13,7 +13,7 @@ After the export is complete the snap will forget about it, so feel free to do w
 
 `sudo tar -cvf 20190121-153921_nextcloud-backup.tar /var/snap/nextcloud/common/backups/20190121-153921`
 
-# Import everythin
+# Import everything
 You can import an exported backup by running `sudo nextcloud.import path/to/backup/dir`.
 
 **Important!**
