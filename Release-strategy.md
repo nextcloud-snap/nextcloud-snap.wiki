@@ -7,6 +7,7 @@ This snap makes the following channels available:
 | beta | Trunk of development in the snap |
 | edge | Daily build of upstream Nextcloud's master branch<br />(what's coming in the next major release?) |
 | 16/candidate | Release candidates of upstream Nextcloud v16 |
+| 16/edge | Daily build of upstream Nextcloud's stable16 branch<br />(what's coming in the next v16 release?) |
 | 15/stable | The latest v15 stable release of Nextcloud |
 | 15/edge | Daily build of upstream Nextcloud's stable15 branch<br />(what's coming in the next v15 release?) |
 | 14/stable | The latest v14 stable release of Nextcloud |
