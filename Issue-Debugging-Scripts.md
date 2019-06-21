@@ -7,12 +7,12 @@ print_info()
 {
         echo "### Status"
         echo "\`\`\`"
-        systemctl status --no-pager "snap.nextcloud.$1.service"
+        sudo systemctl status --no-pager "snap.nextcloud.$1.service"
         echo "\`\`\`"
 
         echo "### Journal"
         echo "\`\`\`"
-        journalctl --no-pager -n100 -u "snap.nextcloud.$1.service"
+        sudo journalctl --no-pager -n100 -u "snap.nextcloud.$1.service"
         echo "\`\`\`"
 }
 
