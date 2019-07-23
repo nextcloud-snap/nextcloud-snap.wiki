@@ -13,6 +13,8 @@ This snap makes the following channels available:
 | 14/stable | The latest v14 stable release of Nextcloud |
 | 14/edge | Daily build of upstream Nextcloud's stable14 branch<br />(what's coming in the next v14 release?) |
 
+Note that the only channels that receive significant testing and support are the ones that contain "stable" in their name.
+
 You can install any of these with:
 
     $ sudo snap install nextcloud --channel=<channel>
