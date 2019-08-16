@@ -10,8 +10,6 @@ This snap makes the following channels available:
 | 16/edge | Daily build of upstream Nextcloud's stable16 branch<br />(what's coming in the next v16 release?) |
 | 15/stable | The latest v15 stable release of Nextcloud |
 | 15/edge | Daily build of upstream Nextcloud's stable15 branch<br />(what's coming in the next v15 release?) |
-| 14/stable | The latest v14 stable release of Nextcloud |
-| 14/edge | Daily build of upstream Nextcloud's stable14 branch<br />(what's coming in the next v14 release?) |
 
 Note that the only channels that receive significant testing and support are the ones that contain "stable" in their name.
 
