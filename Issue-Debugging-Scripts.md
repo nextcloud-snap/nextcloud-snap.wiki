@@ -63,3 +63,17 @@ start_section "Nextcloud Fixer"
 print_info "nextcloud-fixer"
 end_section
 ```
+
+## Eh? How do I do that?
+
+Create a new file:
+
+    $ touch script
+
+Open that file in a text editor and paste in the above. Now make the file executable:
+
+    $ chmod a+x script
+
+Finally, run it (it may prompt for your password so it can obtain the logs):
+
+    $ ./script
