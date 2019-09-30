@@ -62,6 +62,10 @@ end_section
 start_section "Nextcloud Fixer"
 print_info "nextcloud-fixer"
 end_section
+
+start_section "Nextcloud configuration"
+sudo nextcloud.occ config:list
+end_section
 ```
 
 ## Eh? How do I do that?
