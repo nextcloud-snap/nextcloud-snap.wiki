@@ -64,7 +64,9 @@ print_info "nextcloud-fixer"
 end_section
 
 start_section "Nextcloud configuration"
+echo "\`\`\`"
 sudo nextcloud.occ config:list
+echo "\`\`\`"
 end_section
 ```
 
