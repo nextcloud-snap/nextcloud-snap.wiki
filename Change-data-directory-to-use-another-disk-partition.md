@@ -1,6 +1,6 @@
 # Prerequisites
 
-The partition you want to use must be mounted _somewhere_ in `/media/`. This is the only location the snap can access under confinement with the `removable-media` plug. Connect the `removable-media` plug as mentioned in the [README](https://github.com/nextcloud/nextcloud-snap/blob/master/README.md) in order to grant the snap permission to access external drives.
+The partition you want to use must be mounted _somewhere_ in `/media/` or `/mnt/`. These are the only locations the snap can access under confinement with the `removable-media` plug. Connect the `removable-media` plug as mentioned in the [README](https://github.com/nextcloud/nextcloud-snap/blob/master/README.md) in order to grant the snap permission to access external drives.
 
 # If you just installed the snap, and haven't created an admin user yet
 
