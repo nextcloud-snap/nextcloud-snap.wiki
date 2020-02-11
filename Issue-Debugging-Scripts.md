@@ -1,4 +1,4 @@
-# Paste in the output of the following script to the issue (it's pre-formatted):
+# Paste in the output of the following script to the issue (it's pre-formatted, please don't make them attachments):
 
 ```
 #!/bin/sh
