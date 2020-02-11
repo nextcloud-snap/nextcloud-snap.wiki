@@ -68,6 +68,18 @@ echo "\`\`\`"
 sudo nextcloud.occ config:list
 echo "\`\`\`"
 end_section
+
+start_section "snap version"
+echo "\`\`\`"
+snap version
+echo "\`\`\`"
+end_section
+
+start_section "nextcloud version"
+echo "\`\`\`"
+snap list nextcloud --all
+echo "\`\`\`"
+end_section
 ```
 
 ## Eh? How do I do that?
