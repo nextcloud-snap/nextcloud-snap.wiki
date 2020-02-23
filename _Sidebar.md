@@ -7,6 +7,5 @@
 * [Available channels/Release strategy](Release-strategy)
 
 * Nextcloud Snap developers
-	* [Contributing](Contributing)
 	* [Installing the snap in writable mode](Installing-the-snap-in-writable-mode)
 	* [Smoke Tests](Smoke-Tests)
