@@ -20,7 +20,7 @@ Once you're done testing, simply remove the snap:
 
 It's **not recommended** to test out half-baked pull requests on running instances. If you wish to disregard this warning, you can update an existing instance with:
 
-    $ sudo snap refresh nextcloud --channel=beta/pr-<number>
+    $ sudo snap refresh nextcloud --channel=latest/beta/pr-<number>
 
 Make sure to revert back to where you were once you've completed your testing:
 
