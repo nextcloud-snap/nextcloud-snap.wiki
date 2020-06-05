@@ -28,7 +28,6 @@ backend nextcloud-http
 backend nextcloud-https
         mode tcp
         balance roundrobin
-        option forwardfor
         option httpchk HEAD / HTTP/1.1\r\nHost:localhost
         option ssl-hello-chk
         server nextcloud 127.0.0.1:444 check
