@@ -6,4 +6,4 @@ Snaps were designed to have a robust upgrade story. In the case of the Nextcloud
 
     $ sudo snap revert nextcloud
 
-With that command, you should be back up and running right at the moment _before_ you tried to refresh in the first place.
+With that command, you should be back up and running right at the moment _before_ the refresh happened.
