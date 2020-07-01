@@ -20,7 +20,12 @@ Again, make sure you log an issue. Now that you've reverted, though, you should 
 
 ### I didn't realize that I couldn't skip major versions when refreshing, and now my Nextcloud is broken
 
-Sorry about that, we haven't done the best job of making that clear. For the sake of example, let's say you're on v16, and you tried to upgrade to v19. That didn't work, so you revert after reading above: great. In order to properly update, we just need to walk through the major releases one by one, which is easy. Before we do that though, let's completely remove the v19 snap to which you upgraded, so that once we get to it after doing things in the proper order the data migrations can run afresh. To do that, you need to figure out the revision number for v19 like so:
+Sorry about that, we haven't done the best job of making that clear. For the sake of example, let's say you're on v16, and you tried to upgrade to v19. You saw this plastered all over your logs:
+
+> Exception: Updates between multiple major versions and downgrades are unsupported.
+> Update failed
+
+Right, so it's broken, and you revert after reading above: great In order to properly update, we just need to walk through the major releases one by one, which is easy. Before we do that though, let's completely remove the v19 snap to which you upgraded, so that once we get to it after doing things in the proper order the data migrations can run afresh. To do that, you need to figure out the revision number for v19 like so:
 
     $ snap list nextcloud --all
     Name       Version       Rev    Tracking   Publisher   Notes
