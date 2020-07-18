@@ -125,6 +125,10 @@ stream {
 
 Now restart NGINX, and you should be up and running. You can continue to use `nextcloud.enable-https` as normal. The big problem with this config is that it doesn't support SNI. It looks like you can make it work with the [ngx_stream_ssl_preread](https://nginx.org/en/docs/stream/ngx_stream_ssl_preread_module.html) module, but those docs say the module isn't built by default and now the author is tired. If you figure it out, feel free to update this post.
 
+**Note: Nextcloud's automatic hostname detection can fail when behind a proxy; you might notice it redirecting incorrectly. If this happens, override the automatic detection (including the port if necessary), e.g.:
+
+    $ sudo nextcloud.occ config:system:set overwritehost --value="example.com:81"
+
 
 ## NGINX Optional Custom Path Location For Reverse Proxy
 
