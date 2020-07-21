@@ -4,15 +4,16 @@ The partition you want to use must be mounted _somewhere_ in `/media/` or `/mnt/
 
 # If you just installed the snap, and haven't created an admin user yet
 
-1. Decide where you want the new data to live. We'll use `/media/my/new/data`. Make sure `root` has write access, but it's not accessible by others, for example:
+1. Decide where you want the new data to live. We'll use `/media/nextcloud/data`. Make sure `root` has write access, but it's not accessible by others, for example:
 
-        $ sudo chown -R root:root /media/my/new/data
-        $ sudo chmod 0770 /media/my/new/data
+        $ sudo mkdir -p /media/nextcloud/data
+        $ sudo chown -R root:root /media/nextcloud/data
+        $ sudo chmod 0770 /media/nextcloud/data
 
 2. Update the Nextcloud config to use the new data directory by editing `/var/snap/nextcloud/current/nextcloud/config/autoconfig.php` and making sure the `directory` setting is pointing to the right place, e.g.:
 
         // ...
-        'directory' => '/media/my/new/data',
+        'directory' => '/media/nextcloud/data',
         // ...
 
 3. Now, restart the PHP service:
@@ -26,15 +27,14 @@ The partition you want to use must be mounted _somewhere_ in `/media/` or `/mnt/
 
 # If you have already created an admin user
 
-1. Decide where you want the new data to live. We'll use `/media/my/new/data`. Make sure `root` has write access, but it's not accessible by others, for example:
+1. Decide where you want the new data to live. We'll use `/media/nextcloud/data`, but the `data` directory will be created by moving the existing data into the place, so we only need to setup `/media/nextcloud` right now:
 
-        $ sudo chown -R root:root /media/my/new/data
-        $ sudo chmod 0770 /media/my/new/data
+        $ sudo mkdir -p /media/nextcloud
 
 2. Update the Nextcloud config to use the new data directory by editing `/var/snap/nextcloud/current/nextcloud/config/config.php` and making sure the `datadirectory` setting is pointing to the right place, e.g.:
 
         // ...
-        'datadirectory' => '/media/my/new/data',
+        'datadirectory' => '/media/nextcloud/data',
         // ...
 
 3. Stop the snap from running for a moment:
@@ -43,7 +43,7 @@ The partition you want to use must be mounted _somewhere_ in `/media/` or `/mnt/
 
 4. Move (or copy) the current data directory to the new place:
 
-        $ sudo mv /var/snap/nextcloud/common/nextcloud/data /media/my/new/data
+        $ sudo mv /var/snap/nextcloud/common/nextcloud/data /media/nextcloud/
 
 5. Re-enable the snap:
 
