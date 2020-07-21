@@ -4,9 +4,10 @@ The partition you want to use must be mounted _somewhere_ in `/media/` or `/mnt/
 
 # If you just installed the snap, and haven't created an admin user yet
 
-1. Decide where you want the new data to live. We'll use `/media/my/new/data`. Make sure `root` has write access, for example:
+1. Decide where you want the new data to live. We'll use `/media/my/new/data`. Make sure `root` has write access, but it's not accessible by others, for example:
 
         $ sudo chown -R root:root /media/my/new/data
+        $ sudo chmod 0770 /media/my/new/data
 
 2. Update the Nextcloud config to use the new data directory by editing `/var/snap/nextcloud/current/nextcloud/config/autoconfig.php` and making sure the `directory` setting is pointing to the right place, e.g.:
 
@@ -25,9 +26,10 @@ The partition you want to use must be mounted _somewhere_ in `/media/` or `/mnt/
 
 # If you have already created an admin user
 
-1. Decide where you want the new data to live. We'll use `/media/my/new/data`. Make sure `root` has write access, for example:
+1. Decide where you want the new data to live. We'll use `/media/my/new/data`. Make sure `root` has write access, but it's not accessible by others, for example:
 
         $ sudo chown -R root:root /media/my/new/data
+        $ sudo chmod 0770 /media/my/new/data
 
 2. Update the Nextcloud config to use the new data directory by editing `/var/snap/nextcloud/current/nextcloud/config/config.php` and making sure the `datadirectory` setting is pointing to the right place, e.g.:
 
