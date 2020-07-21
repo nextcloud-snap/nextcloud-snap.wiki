@@ -27,7 +27,7 @@ The partition you want to use must be mounted _somewhere_ in `/media/` or `/mnt/
 
 # If you have already created an admin user
 
-1. Decide where you want the new data to live. We'll use `/media/nextcloud/data`, but the `data` directory will be created by moving the existing data into the place, so we only need to setup `/media/nextcloud` right now:
+1. Decide where you want the new data to live. We'll use `/media/nextcloud/data`, but the `data` directory will be created by moving the existing data into place, so we only need to setup `/media/nextcloud` right now:
 
         $ sudo mkdir -p /media/nextcloud
 
