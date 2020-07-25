@@ -41,6 +41,10 @@ end_section
 
 start_section "MySQL"
 print_info "mysql"
+echo "### Error log"
+echo "\`\`\`"
+sudo cat /var/snap/nextcloud/current/mysql/error.log
+echo "\`\`\`"
 end_section
 
 start_section "Redis"
