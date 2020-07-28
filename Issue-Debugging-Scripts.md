@@ -92,6 +92,12 @@ echo "\`\`\`"
 snap list nextcloud --all
 echo "\`\`\`"
 end_section
+
+start_section "nextcloud interfaces"
+echo "\`\`\`"
+snap connections nextcloud
+echo "\`\`\`"
+end_section
 ```
 
 ## Eh? How do I do that?
