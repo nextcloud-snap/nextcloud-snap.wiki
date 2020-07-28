@@ -33,10 +33,18 @@ end_section()
 
 start_section "Apache"
 print_info "apache"
+echo "### Error log"
+echo "\`\`\`"
+sudo cat /var/snap/nextcloud/current/apache/logs/error_log
+echo "\`\`\`"
 end_section
 
 start_section "PHP"
 print_info "php-fpm"
+echo "### Error log"
+echo "\`\`\`"
+sudo cat /var/snap/nextcloud/current/apache/logs/php_errors.log
+echo "\`\`\`"
 end_section
 
 start_section "MySQL"
