@@ -35,7 +35,7 @@ start_section "Apache"
 print_info "apache"
 echo "### Error log"
 echo "\`\`\`"
-sudo cat /var/snap/nextcloud/current/apache/logs/error_log
+sudo cat /var/snap/nextcloud/current/logs/apache_errors.log
 echo "\`\`\`"
 end_section
 
@@ -43,7 +43,7 @@ start_section "PHP"
 print_info "php-fpm"
 echo "### Error log"
 echo "\`\`\`"
-sudo cat /var/snap/nextcloud/current/apache/logs/php_errors.log
+sudo cat /var/snap/nextcloud/current/logs/php-fpm_errors.log
 echo "\`\`\`"
 end_section
 
@@ -51,7 +51,7 @@ start_section "MySQL"
 print_info "mysql"
 echo "### Error log"
 echo "\`\`\`"
-sudo cat /var/snap/nextcloud/current/mysql/error.log
+sudo cat /var/snap/nextcloud/current/logs/mysql_errors.log
 echo "\`\`\`"
 end_section
 
