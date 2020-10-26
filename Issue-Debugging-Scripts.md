@@ -1,8 +1,9 @@
-# Paste in the output of the following script to the issue (it's pre-formatted, please don't make them attachments):
+# Debugging script
+
+Run the following command (copy and paste the entire thing into your terminal and press enter). Paste the output into the issue/PR; it's pre-formatted, **please don't make it an attachment**.
 
 ```
-#!/bin/sh
-
+/bin/sh <<"EOF"
 print_info()
 {
         echo "### Status"
@@ -12,7 +13,7 @@ print_info()
 
         echo "### Journal"
         echo "\`\`\`"
-        sudo journalctl --no-pager -n100 -u "snap.nextcloud.$1.service"
+        sudo journalctl --no-pager -n200 -u "snap.nextcloud.$1.service"
         echo "\`\`\`"
 }
 
@@ -35,7 +36,7 @@ start_section "Apache"
 print_info "apache"
 echo "### Error log"
 echo "\`\`\`"
-sudo cat /var/snap/nextcloud/current/logs/apache_errors.log
+sudo tail -n 200 /var/snap/nextcloud/current/logs/apache_errors.log
 echo "\`\`\`"
 end_section
 
@@ -43,7 +44,7 @@ start_section "PHP"
 print_info "php-fpm"
 echo "### Error log"
 echo "\`\`\`"
-sudo cat /var/snap/nextcloud/current/logs/php-fpm_errors.log
+sudo tail -n 200 /var/snap/nextcloud/current/logs/php-fpm_errors.log
 echo "\`\`\`"
 end_section
 
@@ -51,7 +52,7 @@ start_section "MySQL"
 print_info "mysql"
 echo "### Error log"
 echo "\`\`\`"
-sudo cat /var/snap/nextcloud/current/logs/mysql_errors.log
+sudo tail -n 200 /var/snap/nextcloud/current/logs/mysql_errors.log
 echo "\`\`\`"
 end_section
 
@@ -98,18 +99,5 @@ echo "\`\`\`"
 snap connections nextcloud
 echo "\`\`\`"
 end_section
+EOF
 ```
-
-## Eh? How do I do that?
-
-Create a new file:
-
-    $ touch script
-
-Open that file in a text editor and paste in the above. Now make the file executable:
-
-    $ chmod a+x script
-
-Finally, run it (it may prompt for your password so it can obtain the logs):
-
-    $ ./script
