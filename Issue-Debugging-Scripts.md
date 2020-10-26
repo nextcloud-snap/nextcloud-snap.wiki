@@ -82,7 +82,7 @@ end_section
 
 start_section "Nextcloud configuration"
 echo "\`\`\`"
-sudo nextcloud.occ config:list
+sudo /snap/bin/nextcloud.occ config:list
 echo "\`\`\`"
 end_section
 
