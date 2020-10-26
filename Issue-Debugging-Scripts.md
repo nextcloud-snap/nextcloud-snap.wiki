@@ -58,6 +58,10 @@ end_section
 
 start_section "Redis"
 print_info "redis-server"
+echo "### Error log"
+echo "\`\`\`"
+sudo tail -n 200 /var/snap/nextcloud/current/logs/redis.log
+echo "\`\`\`"
 end_section
 
 start_section "mDNS Publisher"
@@ -79,6 +83,12 @@ end_section
 start_section "Nextcloud configuration"
 echo "\`\`\`"
 sudo nextcloud.occ config:list
+echo "\`\`\`"
+end_section
+
+start_section "Nextcloud logs"
+echo "\`\`\`"
+sudo tail -n 200 /var/snap/nextcloud/current/logs/nextcloud.log
 echo "\`\`\`"
 end_section
 
