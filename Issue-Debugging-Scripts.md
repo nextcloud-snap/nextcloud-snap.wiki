@@ -1,6 +1,6 @@
 # Debugging script
 
-Run the following command (copy and paste the entire thing into your terminal and press enter). Paste the output into the issue/PR; it's pre-formatted, **please don't make it an attachment**.
+Run the following command (copy and paste the entire thing into your terminal and press enter). Paste the output into the issue/PR; it's pre-formatted to be a nice comment, so **only make it an attachment if it's too long to be a comment**.
 
 ```
 /bin/sh <<"EOF"
