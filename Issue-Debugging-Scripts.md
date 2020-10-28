@@ -72,6 +72,10 @@ start_section "Certificate Renewer"
 print_info "renew-certs"
 end_section
 
+start_section "Logrotate"
+print_info "logrotate"
+end_section
+
 start_section "Nextcloud Cron"
 print_info "nextcloud-cron"
 end_section
