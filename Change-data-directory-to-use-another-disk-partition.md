@@ -31,22 +31,22 @@ The partition you want to use must be mounted _somewhere_ in `/media/` or `/mnt/
 
         $ sudo mkdir -p /media/nextcloud
 
+2. Stop the snap from running for a moment:
+
+        $ sudo snap stop nextcloud
+
 2. Update the Nextcloud config to use the new data directory by editing `/var/snap/nextcloud/current/nextcloud/config/config.php` and making sure the `datadirectory` setting is pointing to the right place, e.g.:
 
         // ...
         'datadirectory' => '/media/nextcloud/data',
         // ...
 
-3. Stop the snap from running for a moment:
-
-        $ sudo snap disable nextcloud
-
 4. Move (or copy) the current data directory to the new place:
 
         $ sudo mv /var/snap/nextcloud/common/nextcloud/data /media/nextcloud/
 
-5. Re-enable the snap:
+5. Restart the snap:
 
-        $ sudo snap enable nextcloud
+        $ sudo snap start nextcloud
 
 And you should be up and running using external storage for Nextcloud's data.
