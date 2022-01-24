@@ -10,6 +10,8 @@ The partition you want to use must be mounted _somewhere_ in `/media/` or `/mnt/
         $ sudo chown -R root:root /media/nextcloud/data
         $ sudo chmod 0770 /media/nextcloud/data
 
+    **Important:** Posix permissions take the _entire_ path into account. Even if the `data` directory above is writable by root, if any part of the path above it (e.g. `/media`, or `/media/nextcloud`) is not accessible by root, it will not be able to access `data` either.
+
 2. Update the Nextcloud config to use the new data directory by editing `/var/snap/nextcloud/current/nextcloud/config/autoconfig.php` and making sure the `directory` setting is pointing to the right place, e.g.:
 
         // ...
