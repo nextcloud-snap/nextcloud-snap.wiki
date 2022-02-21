@@ -20,7 +20,7 @@ Again, make sure you log an issue. Now that you've reverted, though, you should 
 
 ### I didn't realize that I couldn't skip major versions when refreshing, and now my Nextcloud is broken
 
-Sorry about that, we haven't done the best job of making that clear. For the sake of example, let's say you're on v16, and you tried to upgrade to v19. You see this plastered all over your logs (e.g. `journalctl -u snap.nextcloud.apache.service`):
+This shouldn't be possible these days due to some upgrade hooks we have in place, but we haven't always had that. For the sake of example, let's say you're on v16, and you tried to upgrade to v19. You see this plastered all over your logs (e.g. `journalctl -u snap.nextcloud.apache.service`):
 
 > Exception: Updates between multiple major versions and downgrades are unsupported.
 > Update failed
