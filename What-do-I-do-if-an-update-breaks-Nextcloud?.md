@@ -25,7 +25,7 @@ This shouldn't be possible these days due to some upgrade hooks we have in place
 > Exception: Updates between multiple major versions and downgrades are unsupported.
 > Update failed
 
-Right, so it's broken, and you revert after reading above: great In order to properly update, we just need to walk through the major releases one by one, which is easy. Before we do that though, let's completely remove the v19 snap to which you upgraded, so that once we get to it after doing things in the proper order the data migrations can run afresh. To do that, you need to figure out the revision number for v19 like so:
+Right, so it's broken, and you revert after reading above: great. In order to properly update, we just need to walk through the major releases one by one, which is easy. Before we do that though, let's completely remove the v19 snap to which you upgraded, so that once we get to it after doing things in the proper order the data migrations can run afresh. To do that, you need to figure out the revision number for v19 like so:
 
     $ snap list nextcloud --all
     Name       Version       Rev    Tracking   Publisher   Notes
