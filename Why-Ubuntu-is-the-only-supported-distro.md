@@ -1,3 +1,5 @@
+First of all, we think the snap technology is amazing-- in fact, we helped create it. We maintain (and ourselves use) this snap because of it. But we don't care how cool technology is if it puts you, our dear users, at risk.
+
 Canonical has done the world a disservice by spreading snapd as far and wide as they have. It's of course in their best interest to try and get snaps everywhere, but the technology underlying how snaps work either isn't present everywhere, or doesn't work the same way. As a result, despite what Canonical claims, _snaps don't run the same way everywhere_. And us snap maintainers and you users are the ones left holding the bag. Let me explain.
 
 Some of these issues are silly little things, like [snapd making assumptions about how distros are configured](https://bugs.launchpad.net/snapd/+bug/1881189) that aren't always true, and cause snaps to break. Those are certainly annoyances, but there is an entirely different class of issue that makes this whole cross-distro story tremendously dishonest and dangerous.
