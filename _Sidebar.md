@@ -1,14 +1,38 @@
-[[Home]]
 
-* Logging an issue? Include the output of [this script](Issue-Debugging-Scripts)
-* Interested in helping us [evaluate a pull request](Testing-pull-requests)?
-* [Change data directory to use another disk/partition](Change-data-directory-to-use-another-disk-partition)
-* [Putting the snap behind a reverse proxy](Putting-the-snap-behind-a-reverse-proxy)
-* [Monitor the progress of an upgrade](Monitor-an-upgrade)
-* [What to do if an update breaks Nextcloud](What-do-I-do-if-an-update-breaks-Nextcloud%3F)
-* [Why is Ubuntu the only supported distro?](Why-Ubuntu-is-the-only-supported-distro)
-* [Available channels/Release strategy](Release-strategy)
+# [Nextcloud-snap wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Nextcloud-snap-wiki)
 
-* Nextcloud Snap developers
-	* [Installing the snap in writable mode](Installing-the-snap-in-writable-mode)
-	* [Smoke Tests](Smoke-Tests)
+## Nextcloud-snap
+
+* [**Hardware requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hardware-requirements)
+
+* [**OS requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OS-requirements)
+
+* [**Install Nextcloud-snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
+
+* [**Configure Nextcloud-snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap)
+
+## Manage Nextcloud-snap
+
+* [**Managing Nextcloud-snap with Snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap)
+
+* [**Managing logs**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs)
+
+* [**Managing services**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-services)
+
+* [**Managing cron**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
+
+* [**Managing Lets Encrypt**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt)
+
+* [**Management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
+
+* [**Export & import / Backup & restore**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Export,-Import..Backup,-Restore)
+
+----
+
+## [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's)
+
+## [Getting help](https://github.com/nextcloud-snap/nextcloud-snap/issues)
+
+
+
+

@@ -1,3 +1,38 @@
-# Welcome
 
-The official Nextcloud snap is designed to offer a fully production-ready instance of Nextcloud with minimal setup and maintenance (it updates automatically). If you aren't a web developer and don't need to tweak Nextcloud like one, the snap will probably work perfectly for you. The only thing we recommend you do up front is enable HTTPS. Run `nextcloud.enable-https -h` for more information.
+# [Nextcloud-snap wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Nextcloud-snap-wiki)
+
+## Nextcloud-snap
+
+* [**Hardware requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hardware-requirements)
+
+* [**OS requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OS-requirements)
+
+* [**Install Nextcloud-snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
+
+* [**Configure Nextcloud-snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap)
+
+## Manage Nextcloud-snap
+
+* [**Managing Nextcloud-snap with Snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap)
+
+* [**Managing logs**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs)
+
+* [**Managing services**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-services)
+
+* [**Managing cron**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
+
+* [**Managing Lets Encrypt**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt)
+
+* [**Management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
+
+* [**Export & import / Backup & restore**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Export,-Import..Backup,-Restore)
+
+----
+
+## [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's)
+
+## [Getting help](https://github.com/nextcloud-snap/nextcloud-snap/issues)
+
+
+
+

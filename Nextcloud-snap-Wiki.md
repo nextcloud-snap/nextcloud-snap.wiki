@@ -1,0 +1,34 @@
+# Welcome to the Nextcloud-snap Wiki
+
+## Nextcloud-snap
+
+* [**Hardware requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hardware-requirements)
+
+* [**OS requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OS-requirements)
+
+* [**Install Nextcloud-snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
+
+* [**Configure Nextcloud-snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap)
+
+## Manage Nextcloud-snap
+
+* [**Managing Nextcloud-snap with Snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap)
+
+* [**Managing logs**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs)
+
+* [**Managing services**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-services)
+
+* [**Managing cron**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
+
+* [**Managing Lets Encrypt**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt)
+
+* [**Management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
+
+* [**Export & import / Backup & restore**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Export,-Import..Backup,-Restore)
+
+----
+
+### [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's)
+
+### [Getting help](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Getting-help)
+
