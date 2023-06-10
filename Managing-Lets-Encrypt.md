@@ -6,7 +6,8 @@ Enable LetsEncrypt for Nextcloud-snap:
 sudo nextcloud.enable-https lets-encrypt
 ```
 
-Enter email address and domain/subdomain
+Enter email address and domain/subdomain.
+If you need to setup multiple domains then seperate them with a comma.
 
 # Disable LetsEncrypt in Nextcloud-snap
 

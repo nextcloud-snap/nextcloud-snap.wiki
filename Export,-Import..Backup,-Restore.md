@@ -6,7 +6,8 @@
 * move/copy compressed export from backup directory: `/var/snap/nextcloud/common/backups` to wherever
 * remove old exports from directory
 
-This works fine as weekly automatic cronjob (as root) and for random backups. Compressed backup may be moved wherever. 0 downtime.
+This works fine as weekly automatic cronjob (as root) and for random backups. Compressed backup may be moved wherever.
+Basically there is no downtime. But it's recommended to enable maintencance mode while the export to freeze the state of your data and prevent to break it. Then the downtime depents on your resources and data.
 
 [rotating Nextcloud-snap export script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_nextcloud-export.md)
 
@@ -36,7 +37,7 @@ This works fine as weekly automatic cronjob (as root) and has the added convenie
 
 [rotating Nextcloud-snap Snap snapshot script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_snap-snapshot.md)
 
-### Restore Nextcloud-snap with Snap restore 
+### Restore Nextcloud-snap with Snap restore
 
 * when moving to new device, be sure to install nextcloud-snap first
 * snap restore replaces previous installation incl. certs, DB and data
