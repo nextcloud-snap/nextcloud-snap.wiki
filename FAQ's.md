@@ -44,7 +44,7 @@ The Nextcloud-snap does not ship the Imagick PHP module as imagick is a security
 **NB.**
 > Any of: KVM | Qemu | Boch, VMWare ESXi, LXD | LXC, Xen, Hyper-V (WSL, Multipass), VirtualBox, z/VM, Docker. All Nodes in the cluster have to be subscribed to the service in order to benefit from the unlimited VM support
 
-## Alternative
+#### Alternative option
 
 [**Unattended upgrades**](https://help.ubuntu.com/community/AutomaticSecurityUpdates)
 
