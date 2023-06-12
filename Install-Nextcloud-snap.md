@@ -14,4 +14,4 @@ sudo snap install nextcloud
 
 **That's it, you're done!**
 
-[Configure](https://github.com/scubamuc/scubamuc.github.io/wiki/configure-Nextcloud-snap) Nextcloud and regain control over your data.
+[Configure](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap) Nextcloud and regain control over your data.
