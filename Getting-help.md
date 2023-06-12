@@ -12,5 +12,5 @@ if you've come this far, then you're on the right track!
   * check the [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's)
   * check if similar [issues](https://github.com/nextcloud-snap/nextcloud-snap/issues) have been reported already
 * formulate clear concise questions 
-* [**get your logs**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script)
+* [**run the debugging script**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script)
 * [**create an issue**](https://github.com/nextcloud-snap/nextcloud-snap/issues) 
