@@ -9,8 +9,6 @@
 This works fine as weekly automatic cronjob (as root) and for random backups. Compressed backup may be moved wherever.
 Basically there is no downtime. But it's recommended to enable maintencance mode while the export to freeze the state of your data and prevent to break it. Then the downtime depents on your resources and data.
 
-[rotating Nextcloud-snap export script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_nextcloud-export.md)
-
 ### Restore Nextcloud-snap with nextcloud.import
 
 * when moving to new device, be sure to install nextcloud-snap first
@@ -35,8 +33,6 @@ Basically there is no downtime. But it's recommended to enable maintencance mode
 
 This works fine as weekly automatic cronjob (as root) and has the added convenience of easy snap transfer to different server when needed. Thus always 4 weeks of snap-snapshots on backup media. Downtime depends on resources and data.
 
-[rotating Nextcloud-snap Snap snapshot script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_snap-snapshot.md)
-
 ### Restore Nextcloud-snap with Snap restore
 
 * when moving to new device, be sure to install nextcloud-snap first
@@ -48,26 +44,3 @@ This works fine as weekly automatic cronjob (as root) and has the added convenie
 2\. discover snapshot-ID using `snap saved`
 
 3\. issue command `sudo snap restore "snapshot-ID"` 
-
-----
-## 3.3 LXC container snapshot / backup & restore
-
-#### Backup LXC container with snapshot/image & restore in shell [scripted](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/bash-scripts/LXC-ContainerBackup.sh) or GUI [LXDMosaic](https://github.com/turtle0x1/LxdMosaic#-lxdmosaic)
-
-![grafik](https://user-images.githubusercontent.com/54933878/216815478-9a58192c-b769-487d-b781-09593a4ec2c9.png)
-
-* LXC container snapshot [scripted](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/bash-scripts/LXC-ContainerBackup.sh) or GUI [LXDMosaic](https://github.com/turtle0x1/LxdMosaic#-lxdmosaic)
-* LXC container image from snapshot [scripted](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/bash-scripts/LXC-ContainerBackup.sh) or GUI [LXDMosaic](https://github.com/turtle0x1/LxdMosaic#-lxdmosaic)
-* LXC image copy/move to wherever
-* LXC image rotate [scripted](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/bash-scripts/LXC-ContainerBackup.sh) or GUI [LXDMosaic](https://github.com/turtle0x1/LxdMosaic#-lxdmosaic)
-
-This works fine as [scripted](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/bash-scripts/LXC-ContainerBackup.sh) cronjob or [LXDMosaic](https://github.com/turtle0x1/LxdMosaic#-lxdmosaic) schedule. 0 downtime.
-
-[rotating LXC container snapshot script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/bash-scripts/LXC-ContainerBackup.sh)
-
-#### Restore LXC container in shell or GUI [LXDMosaic](https://github.com/turtle0x1/LxdMosaic#-lxdmosaic)
-
-* `lxc image import $PATH/to/$IMAGENAME.tar.gz --alias $IMAGENAME`
-* `lxc launch $IMAGENAME $CONTAINERNAME`
-
-----
