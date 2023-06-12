@@ -2,7 +2,7 @@
 
 > **Tip:** from @scubamuc
 > 
-> Viewing logs:
+> Apps for viewing logs:
 > `less` is `more`, from `head` to `tail` with `cat` or `bat` but `lnav` is the way to go!
 >
 > ```
@@ -23,12 +23,12 @@ Logs for MySQL:     `/var/snap/nextcloud/current/mysql/localhost.sexy.domain`
 
 [@Kyrofa's blog](https://kyrofa.com/posts/monitoring-a-nextcloud-snap-upgrade/)
 
-The Nextcloud-snap has several services contained within it. There are four that are most important for upgrade purposes:
-
-  +  MySQL (nextcloud.mysql)
-  +  PHP (nextcloud.php-fpm)
-  +  Apache (nextcloud.apache)
-  +  Nextcloud Fixer (nextcloud.nextcloud-fixer)
+> Nextcloud-snap has several services contained within it. There are four that are most important for upgrade purposes:
+> 
+>  +  MySQL (nextcloud.mysql)
+>  +  PHP (nextcloud.php-fpm)
+>  +  Apache (nextcloud.apache)
+>  +  Nextcloud Fixer (nextcloud.nextcloud-fixer)
 
 ### MySQL
 ```
