@@ -18,7 +18,7 @@ sudo nextcloud.disable-https lets-encrypt
 ```
 
 ## Disable renew service in Nextcloud-snap
-Due to a sanpd [issue](https://forum.snapcraft.io/t/cant-mask-or-disable-snap-services-why-etc-systemd-instead-of-lib-systemd/33385) it may be necessary to disable the renewal-service manually.
+Due to a snapd [issue](https://forum.snapcraft.io/t/cant-mask-or-disable-snap-services-why-etc-systemd-instead-of-lib-systemd/33385) it may be necessary to disable the renewal-service manually.
 
 `sudo snap stop --disable $SERVICE`
 
