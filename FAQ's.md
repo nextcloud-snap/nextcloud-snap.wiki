@@ -1,5 +1,9 @@
 # FAQ's
 
+## [What to do if an update breaks my Nextcloud](https://github.com/nextcloud-snap/nextcloud-snap/wiki/What-do-I-do-if-an-update-breaks-Nextcloud%3F)
+
+----
+
 ## Nextcloud-snap security & setup warning
 
 ### Imagick PHP module not enabled
