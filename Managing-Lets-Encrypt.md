@@ -1,6 +1,6 @@
-# Enable LetsEncrypt in Nextcloud-snap
+# Managing Lets Encrypt
 
-Enable LetsEncrypt for Nextcloud-snap:
+## Enable Lets Encrypt in Nextcloud-snap
 
 ```
 sudo nextcloud.enable-https lets-encrypt
@@ -9,9 +9,7 @@ sudo nextcloud.enable-https lets-encrypt
 Enter email address and domain/subdomain.
 If you need to setup multiple domains then seperate them with a comma.
 
-# Disable LetsEncrypt in Nextcloud-snap
-
-Disable LetsEncrypt for Nextcloud-snap:
+## Disable Lets Encrypt in Nextcloud-snap
 
 ```
 sudo nextcloud.disable-https lets-encrypt
@@ -26,7 +24,7 @@ Example:
 
 `sudo snap stop --disable nextcloud.renew-certs`
 
-## Check renew service in Nextcloud-snap
+### Check renew service in Nextcloud-snap
 
 Renew service `renew-certs.service` is automated in Nextcloud-snap.
 
@@ -36,7 +34,7 @@ Check renewal by issuing:
 sudo journalctl -u snap.nextcloud.renew-certs.service
 ```
 
-# Self signed certificate in Nextcloud-snap
+## Self signed certificate in Nextcloud-snap
 
 Enable self signed certificate:
 
@@ -44,7 +42,7 @@ Enable self signed certificate:
 sudo /snap/bin/nextcloud.enable-https self-signed
 ```
 
-# Change Nextcloud Lets Encrypt Domain
+## Change Nextcloud Lets Encrypt Domain
 
 1. Disable Lets Encrypt
 2. Remove all current Certificates
@@ -68,7 +66,7 @@ $ sudo rm -rf /var/snap/nextcloud/current/certs
 $ sudo nextcloud.enable-https lets-encrypt
 ```
 
-# LetsEncrypt Log
+## LetsEncrypt Log
 
 View letsencrypt log in Netxtcloud-snap:
 
@@ -76,5 +74,7 @@ View letsencrypt log in Netxtcloud-snap:
 sudo cat /var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.log
 ```
 
-# Reverse proxy for LetsEncrypt 
-Handle certificates with [reverse Proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) or [NGINX-Proxy-Manager](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--NGINX_Proxy_Settings.md#nginx-proxy-manager)
+## Reverse proxy and Lets Encrypt 
+
+[Putting Nextcloud-snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) 
+
