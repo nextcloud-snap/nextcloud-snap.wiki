@@ -51,7 +51,7 @@ Example: `/var/snap/nextcloud/current/nextcloud/config/autoconfig.php`
  ```
  >**Tipp**: Ensure installation is completed and **admin-user** is created before rebooting
 
-## Path to data directory
+# Path to data directory
 
 By default, the data directory in Nextcloud-snap is
 ````
