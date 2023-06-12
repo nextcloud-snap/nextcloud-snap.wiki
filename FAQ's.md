@@ -46,6 +46,6 @@ The Nextcloud-snap does not ship the Imagick PHP module as imagick is a security
 
 ## Alternative
 
-**Unattended upgrades**
+[**Unattended upgrades**](https://help.ubuntu.com/community/AutomaticSecurityUpdates)
 
 ----
