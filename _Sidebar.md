@@ -23,9 +23,11 @@
 
 * [**Managing Lets Encrypt**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt)
 
-* [**Management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
+* [**OCC Management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
 
 * [**Export & import / Backup & restore**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Export,-Import..Backup,-Restore)
+
+* [**Change data directory**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
 
 ----
 
