@@ -1,5 +1,5 @@
 
-# [Nextcloud-snap wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Nextcloud-snap-wiki)
+# Welcome to the Nextcloud-snap Wiki
 
 ## Nextcloud-snap
 
