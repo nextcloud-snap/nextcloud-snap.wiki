@@ -33,7 +33,7 @@
 
 ## [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's)
 
-## [Getting help](https://github.com/nextcloud-snap/nextcloud-snap/issues)
+## [Getting help](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Getting-help)
 
 
 
