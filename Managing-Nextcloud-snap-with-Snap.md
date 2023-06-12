@@ -22,7 +22,7 @@ snap <command> <option> --help
 
 **Documentation and further reading:**
 
-+ [Introduction to snaps](https://ubuntu.com/core/services/guide/snaps-intro)
++ [Introduction to Snap](https://ubuntu.com/core/services/guide/snaps-intro)
 
 + [Snap Documentation](https://snapcraft.io/docs)
 
@@ -36,7 +36,7 @@ sudo snap list
 ![grafik](https://user-images.githubusercontent.com/54933878/235135007-1a0b8e50-1718-4c71-a243-f7994bff86f4.png)
 
 ## View all Snaps on host
-List **all** snaps and revisions on host
+List **all** Snaps and revisions on host
 ```
 sudo snap list --all
 ```
@@ -147,13 +147,13 @@ sudo snap set system refresh.retain=2
 ----
 
 # Remove Nextcloud-snap from host
-This will remove Nextcloud-snap from your system but creates a revision 
+This will remove Nextcloud-snap from your system but will create a revision 
 ```
 sudo snap remove nextcloud
 ```
 
 # Remove Nextcloud-snap completely from host
-This will completely remove Nextcloud-snap and all revisions from your system
+This will completely remove Nextcloud-snap including revisions
 ```
 sudo snap remove --purge nextcloud
 ```
@@ -164,9 +164,9 @@ sudo snap remove --purge nextcloud
 
 Be sure you want to remove Snap
 
-**This is final! All snaps, revisions, backups and settings will be removed** 
+**This is final! All Snaps, revisions, backups and settings will be removed** 
 
-This will completely remove Snap including all installed enabled/disabled snaps and all revisions from your system 
+This will completely remove Snap including all installed enabled/disabled Snaps and all revisions from your system 
 ```
 sudo apt remove snapd
 ```
