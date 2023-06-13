@@ -1,28 +1,28 @@
 # Managing `cron` in Nextcloud-snap
 
-## Get cron configuration
+## View `cron` configuration with "get":
 
 `sudo snap get nextcloud nextcloud.cron-interval`
 
-## Set cron configuration
+## Set `cron` configuration with "set":
 
 value =10 in minutes
 
 `sudo snap set nextcloud nextcloud.cron-interval=10`
 
-## Restart cron
+## Restart `cron` manually 
 
 `sudo snap restart nextcloud.nextcloud-cron`
 
-## Cron fails after update
+## If `cron` fails after update
 
 `sudo nextcloud.occ background:cron`
 
-## Disable cron
+## Disable `cron`
 
 `sudo snap set nextcloud nextcloud.cron-interval=-1`
 
-## Enable cron
+## Enable `cron`
 
 value =10 in minutes
 
