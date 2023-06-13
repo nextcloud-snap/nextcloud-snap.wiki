@@ -1,14 +1,14 @@
-# Managing Nextcloud-snap services
+# Managing Nextcloud snap services
 
 [Snapcraft documentation](https://snapcraft.io/docs/service-management)
 
 ---
 
-## View Nextcloud-snap processes in htop
+## View Nextcloud snap processes in htop
 
 `htop -F nextcloud`
 
-## View Snap services for Nextcloud-snap
+## View Snap services for Nextcloud snap
 
 `sudo snap services $SNAPNAME`
 
@@ -16,7 +16,7 @@ Example:
 
 `sudo snap services nextcloud`
 
-## View service-logs for Nextcloud-snap
+## View service-logs for Nextcloud snap
 
 `sudo snap logs $SNAPNAME.$SERVICE`
 
@@ -32,7 +32,7 @@ Logs for Apache service: 'journalctl -u snap.nextcloud.apache.service'
 Logs for Mysql service:  'journalctl -u snap.nextcloud.mysql.service'
 ```
 
-## Manage Nextcloud-snap service using "get" and "set" 
+## Manage Nextcloud snap service using "get" and "set" 
 
 **View configuration with "get":**
 
@@ -52,7 +52,7 @@ Example:
 
 ----
 
-## Start Nextcloud-snap service
+## Start Nextcloud snap service
 
 `sudo snap start $SNAPNAME.$SERVICE`
 
@@ -60,7 +60,7 @@ Example:
 
 `sudo snap start nextcloud.nextcloud-cron`
 
-## Restart Nextcloud-snap service
+## Restart Nextcloud snap service
 
 `sudo snap restart $SNAPNAME.$SERVICE`
 
@@ -68,7 +68,7 @@ Example:
 
 `sudo snap restart nextcloud.nextcloud-cron`
 
-## Stop Nextcloud-snap service
+## Stop Nextcloud snap service
 
 `sudo snap stop $SNAPNAME.$SERVICE`
 
@@ -76,7 +76,7 @@ Example:
 
 `sudo snap stop nextcloud.nextcloud-cron`
 
-## Disable Nextcloud-snap service
+## Disable Nextcloud snap service
 
 `sudo snap stop --disable $SNAPNAME.$SERVICE`
 
@@ -84,7 +84,7 @@ Example:
 
 `sudo snap stop --disable nextcloud.renew-certs`
 
-## Enable Nextcloud-snap service
+## Enable Nextcloud snap service
 
 `sudo snap start --enable $SNAPNAME.$SERVICE`
 
