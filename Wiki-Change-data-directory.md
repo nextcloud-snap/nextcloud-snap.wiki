@@ -9,7 +9,7 @@ The device should be available at system boot and mounted by `/etc/fstab`.
 >
 >**Tipp**: Its **not** recommended to use the "automount" directory `/media/$USER/`. Prefer creating a dedicated directory `/media/nextcloud/`
 
-### [Connect removable media](https://github.com/nextcloud-snap/nextcloud-snap/blob/master/README.md#removable-media)
+### [Connect removable media](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#removable-media)
 
 Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap, also see [Snap confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap)
 
