@@ -35,6 +35,8 @@
 
 ## [Getting help](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Getting-help)
 
+## [Develop and contribute](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Develop-and-contribute)
+
 
 
 
