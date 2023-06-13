@@ -4,7 +4,7 @@ After install, assuming you and the device on which it was installed are on the 
 
 Upon visiting the Nextcloud installation for the first time, you'll be prompted for an admin _username_ and _password_. After you provide that information you'll be logged in and able to create users, install apps, and upload files.
 
-The official Nextcloud-snap is designed to offer a fully production-ready instance of Nextcloud with minimal setup and maintenance (it updates automatically). If you aren't a web developer and don't need to tweak Nextcloud like one, the snap will probably work perfectly for you. The only thing we recommend you do up front is [enable HTTPS](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap#lets-encrypt). Run `nextcloud.enable-https -h` for more information.
+The official Nextcloud-snap is designed to offer a fully production-ready instance of Nextcloud with minimal setup and maintenance (it updates automatically). If you aren't a web developer and don't need to tweak Nextcloud like one, the snap will probably work perfectly for you. The only thing we recommend you do up front is [enable HTTPS](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt#enable-lets-encrypt-in-nextcloud-snap). Run `nextcloud.enable-https -h` for more information.
 
 Note that this snap includes a service that runs cron.php every 15 minutes, which will automatically change the cron admin setting to Cron for you.
 
