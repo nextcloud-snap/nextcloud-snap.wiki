@@ -1,4 +1,4 @@
-# Managing Nextcloud-snap logs
+# Managing Nextcloud snap logs
 
 > **Tip:** from @scubamuc
 > 
@@ -9,7 +9,7 @@
 > sudo lnav /var/snap/nextcloud/common/nextcloud/data/nextcloud.log
 > ```
 
-## Nextcloud-snap log locations:
+## Nextcloud snap log locations:
 ```
 Logs for Nextcloud: `/var/snap/nextcloud/common/nextcloud/data/nextcloud.log`
 Logs for Apache2:   `/var/snap/nextcloud/current/apache/logs/`
@@ -19,11 +19,11 @@ Logs for Certbot:   `/var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.
 Logs for MySQL:     `/var/snap/nextcloud/current/mysql/localhost.sexy.domain`
 ```
 
-## Nextcloud-snap services
+## Nextcloud snap services
 
 [@Kyrofa's blog](https://kyrofa.com/posts/monitoring-a-nextcloud-snap-upgrade/)
 
-> Nextcloud-snap has several services contained within it. There are four that are most important for upgrade purposes:
+> Nextcloud snap has several services contained within it. There are four that are most important for upgrade purposes:
 > 
 >  +  MySQL (nextcloud.mysql)
 >  +  PHP (nextcloud.php-fpm)
