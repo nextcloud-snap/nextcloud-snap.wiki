@@ -2,7 +2,7 @@
 
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/nextcloud)
 
-You'll find instructions on how to install Snap and Nextcloud snap in the [Snapstore](https://snapcraft.io/nextcloud). 
+You'll find instructions on how to install Nextcloud snap in the [Snapstore](https://snapcraft.io/nextcloud). 
 
 ### Installation procedure
 
