@@ -28,4 +28,6 @@ Enable LetsEncrypt for Nextcloud-snap:
 
 Enter email address and domain/subdomain to get your SSL certificate
 
+[Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
+
 [Managing Lets Encrypt](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt)
