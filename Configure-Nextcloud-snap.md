@@ -31,3 +31,42 @@ Enter email address and domain/subdomain to get your SSL certificate
 [Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
 
 [Managing Lets Encrypt](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt)
+
+## PHP Memory limit configuration
+
+By default, PHP will use 128M as the memory limit. If you notice images not
+getting previews generated, or errors about memory exhaustion in your Nextcloud
+log, you may need to set this to a higher value.
+
+If you'd like to set the memory limit to a higher value (say, 512M), run:
+
+    $ sudo snap set nextcloud php.memory-limit=512M
+
+To set it to be unlimited (not recommended), use -1:
+
+    $ sudo snap set nextcloud php.memory-limit=-1
+
+
+## Cronjob interval configuration
+
+By default the cronjob interval is 15 minutes.
+
+To adjust it (say, 10 minutes) simply run:
+
+    $ sudo snap set nextcloud nextcloud.cron-interval=10m
+
+If you want to disable the cronjob completely, run:
+
+    $ sudo snap set nextcloud nextcloud.cron-interval=-1
+
+To reenable it again simply set the `nextcloud.cron-interval` snap variable to a value that isn't `-1`
+
+## HTTP compression configuration
+
+By default, the snap does not enable HTTP compression. To enable it, run:
+
+    $ sudo snap set nextcloud http.compression=true
+
+To disable it, run:
+
+    $ sudo snap set nextcloud http.compression=false
