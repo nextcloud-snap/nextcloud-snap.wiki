@@ -1,6 +1,6 @@
-## 3.1 Nextcloud-snap export & import
+## 3.1 Nextcloud snap export & import
 
-### Export Nextcloud-snap with nextcloud.export
+### Export Nextcloud snap with nextcloud.export
 * nextcloud.export
 * compress export
 * move/copy compressed export from backup directory: `/var/snap/nextcloud/common/backups` to wherever
@@ -9,9 +9,9 @@
 This works fine as weekly automatic cronjob (as root) and for random backups. Compressed backup may be moved wherever.
 Basically there is no downtime. But it's recommended to enable maintencance mode while the export to freeze the state of your data and prevent to break it. Then the downtime depents on your resources and data.
 
-### Restore Nextcloud-snap with nextcloud.import
+### Restore Nextcloud snap with nextcloud.import
 
-* when moving to new device, be sure to install nextcloud-snap first
+* when moving to new device, be sure to install Nextcloud snap first
 * nextcloud.import replaces previous installation incl. DB and data
 
 1\. copy/move compressed export file to restore directory: `/var/snap/nextcloud/common`
@@ -21,9 +21,9 @@ Basically there is no downtime. But it's recommended to enable maintencance mode
 3\. issue command `$ sudo nextcloud.import /var/snap/nextcloud/common/...`
 
 ----
-## 3.2 Nextcloud-snap snapshot & restore
+## 3.2 Nextcloud snap snapshot & restore
 
-### Backup Nextcloud-snap with Snap snapshot
+### Backup Nextcloud snap with Snap snapshot
 
 [snapshot documentation](https://snapcraft.io/docs/snapshots)
 * snap stop nextcloud 
@@ -33,9 +33,9 @@ Basically there is no downtime. But it's recommended to enable maintencance mode
 
 This works fine as weekly automatic cronjob (as root) and has the added convenience of easy snap transfer to different server when needed. Thus always 4 weeks of snap-snapshots on backup media. Downtime depends on resources and data.
 
-### Restore Nextcloud-snap with Snap restore
+### Restore Nextcloud snap with Snap restore
 
-* when moving to new device, be sure to install nextcloud-snap first
+* when moving to new device, be sure to install Nextcloud snap first
 * snap restore replaces previous installation incl. certs, DB and data
 * see documentation in `man snap` and [snapcraft](https://snapcraft.io/docs/snapshots#heading--restoring)
 
