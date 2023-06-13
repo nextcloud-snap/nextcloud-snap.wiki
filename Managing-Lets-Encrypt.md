@@ -31,7 +31,7 @@ the automatic detection (including the port if necessary), e.g.:
 
     $ sudo nextcloud.occ config:system:set overwritehost --value="example.com:81"
 
-## Enable Lets Encrypt in Nextcloud-snap
+## Enable Lets Encrypt in Nextcloud snap
 
 ```
 sudo nextcloud.enable-https lets-encrypt
@@ -40,13 +40,13 @@ sudo nextcloud.enable-https lets-encrypt
 Enter email address and domain/subdomain.
 If you need to setup multiple domains then seperate them with a comma.
 
-## Disable Lets Encrypt in Nextcloud-snap
+## Disable Lets Encrypt in Nextcloud snap
 
 ```
 sudo nextcloud.disable-https lets-encrypt
 ```
 
-## Disable renew service in Nextcloud-snap
+## Disable renew service in Nextcloud snap
 Due to a snapd [issue](https://forum.snapcraft.io/t/cant-mask-or-disable-snap-services-why-etc-systemd-instead-of-lib-systemd/33385) it may be necessary to disable the renewal-service manually.
 
 `sudo snap stop --disable $SERVICE`
@@ -55,7 +55,7 @@ Example:
 
 `sudo snap stop --disable nextcloud.renew-certs`
 
-### Check renew service in Nextcloud-snap
+### Check renew service in Nextcloud snap
 
 Renew service `renew-certs.service` is automated in Nextcloud-snap.
 
@@ -65,7 +65,7 @@ Check renewal by issuing:
 sudo journalctl -u snap.nextcloud.renew-certs.service
 ```
 
-## Self signed certificate in Nextcloud-snap
+## Self signed certificate in Nextcloud snap
 
 Enable self signed certificate:
 
