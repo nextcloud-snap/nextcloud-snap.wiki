@@ -1,19 +1,19 @@
 
-# [Nextcloud-snap wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Nextcloud-snap-wiki)
+# [Nextcloud snap wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Nextcloud-snap-wiki)
 
-## Nextcloud-snap
+## Nextcloud snap
 
 * [**Hardware requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hardware-requirements)
 
 * [**OS requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OS-requirements)
 
-* [**Install Nextcloud-snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
+* [**Install Nextcloud snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
 
-* [**Configure Nextcloud-snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap)
+* [**Configure Nextcloud snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap)
 
-## Manage Nextcloud-snap
+## Manage Nextcloud snap
 
-* [**Managing Nextcloud-snap with Snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap)
+* [**Managing Nextcloud snap with Snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap)
 
 * [**Managing logs**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs)
 
