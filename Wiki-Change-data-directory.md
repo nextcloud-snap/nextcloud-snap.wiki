@@ -1,4 +1,4 @@
-# Nextcloud-snap, change data directory
+# Nextcloud snap, change data directory
 
 ### [Official Documentation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition)
 
