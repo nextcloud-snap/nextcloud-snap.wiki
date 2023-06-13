@@ -1,5 +1,15 @@
 # Hacking Nextcloud snap
 
+## Debug mode
+
+By default, the snap installs itself in production mode, which prevents Apache
+and PHP from providing any detailed version or library information in the HTTP
+headers and error pages. Debug mode can be enabled with:
+
+    $ sudo snap set nextcloud mode=debug
+
+"debug" and "production" are the only valid modes.
+
 ## Hacking
 
 If you change something in the snap, build it, install it, and you can run a
