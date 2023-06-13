@@ -1,4 +1,4 @@
-# Managing Nextcloud-snap with Snap
+# Managing Nextcloud snap with Snap
 
 ## Snap manual pages
 ```
@@ -26,7 +26,7 @@ snap <command> <option> --help
 
 + [Snap Documentation](https://snapcraft.io/docs)
 
-+ [Nextcloud-snap on Ubuntu](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro)
++ [Nextcloud snap on Ubuntu](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro)
 
 ## View installed enabled Snaps on host
 List enabled snaps on host
@@ -42,50 +42,50 @@ sudo snap list --all
 ```
 ![grafik](https://user-images.githubusercontent.com/54933878/235135305-75853fd3-dc2c-4439-bb74-81cd01dfa1ae.png)
 
-## Enable Nextcloud-snap
-Enable Nextcloud-snap to start automatically
+## Enable Nextcloud snap
+Enable Nextcloud snap to start automatically
 ```
 sudo snap enable nextcloud
 ```
 
-## Disable Nextcloud-snap
-Disable Nextcloud-snap from starting automatically
+## Disable Nextcloud snap
+Disable Nextcloud snap from starting automatically
 ```
 sudo snap disable nextcloud
 ```
 
-## Start Nextcloud-snap
-Start Nextcloud-snap manually
+## Start Nextcloud snap
+Start Nextcloud snap manually
 ```
 sudo snap start nextcloud
 ```
 
-## Stop Nextcloud-snap
-Stop Nextcloud-snap manually
+## Stop Nextcloud snap
+Stop Nextcloud snap manually
 ```
 sudo snap stop nextcloud
 ```
 
-## Restart Nextcloud-snap
-Restart Nextcloud-snap manually
+## Restart Nextcloud snap
+Restart Nextcloud snap manually
 ```
 sudo snap restart nextcloud
 ```
 
-## Update Nextcloud-snap
-Update Nextcloud-snap manually
+## Update Nextcloud snap
+Update Nextcloud snap manually
 ```
 sudo snap refresh nextcloud
 ```
 
-## Revert Nextcloud-snap 
-Revert Nextcloud-snap to **last** retained revision
+## Revert Nextcloud snap 
+Revert Nextcloud snap to **last** retained revision
 ```
 sudo snap revert nextcloud
 ```
 
-## Revert Nextcloud-snap revision
-Revert Nextcloud-snap to **defined** revision
+## Revert Nextcloud snap revision
+Revert Nextcloud snap to **defined** revision
 ```
 sudo snap revert nextcloud --revision=xxxxx
 ```
@@ -112,15 +112,15 @@ or defined [channel](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Relea
 ![grafik](https://user-images.githubusercontent.com/54933878/235142637-6aecf2d1-52eb-44b8-a934-797f59a1231e.png)
 
 
-## Backup Nextcloud-snap using Snap snapshots
+## Backup Nextcloud snap using Snap snapshots
 
 * `sudo snap stop nextcloud`
 * `sudo snap save nextcloud`
 * find snapshot (`*.zip`) in `/var/lib/snapd/snapshots` and copy/move to backup media
 
-## Restore Nextcloud-snap using Snap snapshots 
+## Restore Nextcloud snap using Snap snapshots 
 
-* when moving to new device, be sure to install nextcloud-snap first
+* when moving to new device, be sure to install Nextcloud snap first
 * snap restore replaces previous installation incl. certs, DB and data
 * see documentation in `snap restore --help` and [snapcraft](https://snapcraft.io/docs/snapshots#heading--restoring)
 
@@ -138,7 +138,7 @@ sudo snap forget "snapshot-ID"
 
 ## Snap retention
 
-Use Snap-option `refresh.retain` to set the maximum number of a Snap revisions stored by the system **after** the next refresh:
+Use Snap option `refresh.retain` to set the maximum number of a Snap revisions stored by the system **after** the next refresh:
 
 Value = Number of revesions retained
 ```
@@ -146,14 +146,14 @@ sudo snap set system refresh.retain=2
 ```
 ----
 
-# Remove Nextcloud-snap from host
+# Remove Nextcloud snap from host
 This will remove Nextcloud-snap from your system but will create a revision 
 ```
 sudo snap remove nextcloud
 ```
 
-# Remove Nextcloud-snap completely from host
-This will completely remove Nextcloud-snap including revisions
+# Remove Nextcloud snap completely from host
+This will completely remove Nextcloud snap including revisions
 ```
 sudo snap remove --purge nextcloud
 ```
