@@ -20,6 +20,11 @@ Basically there is no downtime. But it's recommended to enable maintencance mode
 
 3\. issue command `$ sudo nextcloud.import /var/snap/nextcloud/common/...`
 
+Make sure the path is within Snap confinement,
+
+The path needs to be available from confinement, so put it in `/var/snap/nextcloud/common` or `/var/snap/nextcloud/current/` somewhere.
+User root needs to be the owner.
+
 ----
 # Nextcloud snap snapshot & restore
 
