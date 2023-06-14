@@ -31,7 +31,7 @@ Basically there is no downtime. But it's recommended to enable maintencance mode
 * snap start nextcloud 
 * find snapshot in `/var/lib/snapd/snapshots` and copy/move to wherever
 
-This works fine as weekly automatic cronjob (as root) and has the added convenience of easy snap transfer to different server when needed. Thus always 4 weeks of snap-snapshots on backup media. Downtime depends on resources and data.
+This works fine as weekly automatic cronjob (as root) and has the added convenience of easy snap transfer to different server when needed. Downtime depends on resources and data.
 
 ## Restore Nextcloud snap with Snap restore
 
