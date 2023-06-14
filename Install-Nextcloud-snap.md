@@ -11,4 +11,4 @@ sudo snap install nextcloud
 ```
 By default you'll get the latest stable release, and it will automatically update to subsequent stable releases, but there are [other releases available as well](https://github.com/nextcloud/nextcloud-snap/wiki/Release-strategy).
 
-[Configure](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap) Nextcloud and regain control over your data.
+See [Configure](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap) Nextcloud and regain control over your data.
