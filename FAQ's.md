@@ -61,7 +61,7 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 ----
 ## Connect removable media
 
-Also note that the interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in /media or /mnt for data), you need to give the snap permission to access removable media by connecting that interface:
+The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in /media or /mnt for data), you need to give the snap permission to access removable media by connecting that interface:
 
 ```
 $ sudo snap connect nextcloud:removable-media
@@ -69,7 +69,7 @@ $ sudo snap connect nextcloud:removable-media
 ```
 Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap!
 
-**common error message** when media is not connected to Snap
+**Common error message** when media is not connected to Snap
 ```
 Internal Server Error
 
