@@ -19,7 +19,7 @@ Logs for Certbot:   `/var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.
 Logs for MySQL:     `/var/snap/nextcloud/current/mysql/localhost.sexy.domain`
 ```
 
-## Nextcloud snap services
+## Nextcloud snap service logs
 
 [@Kyrofa's blog](https://kyrofa.com/posts/monitoring-a-nextcloud-snap-upgrade/)
 
