@@ -7,7 +7,7 @@
 * remove old exports from directory
 
 This works fine as weekly automatic cronjob (as root) and for random backups. Compressed backup may be moved wherever.
-Basically there is no downtime. But it's recommended to enable maintencance mode while the export to freeze the state of your data and prevent to break it. Then the downtime depents on your resources and data.
+Basically there is no downtime. But it's recommended to enable maintencance mode while exporting to freeze the state of your data and prevent breaking it. Then the downtime depents on your resources and data.
 
 ## Restore Nextcloud snap with nextcloud.import
 
