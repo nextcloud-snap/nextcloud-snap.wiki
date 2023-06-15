@@ -8,7 +8,7 @@
 ```
 $ sudo nextcloud.occ
 ```
-> **Tip:** from @kyrofa 
+> **Tip:**
 >
 > Some systems don't add /snap/bin to the PATH. Try 
 >
