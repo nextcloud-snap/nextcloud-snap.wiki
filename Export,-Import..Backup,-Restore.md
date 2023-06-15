@@ -2,7 +2,7 @@
 
 ## Export Nextcloud snap with nextcloud.export
 
-### View Options
+### View export options
 ```
 sudo nextcloud.export -h
 ```
@@ -26,11 +26,11 @@ Available options:
 
 2\. Move/copy export from backup directory: `/var/snap/nextcloud/common/backups` to wherever
 
-> This works as an automatic cronjob (as root) or for random backups. The backup may be moved/copied wherever. Basically there is no downtime. But it is recommended to enable maintenance mode while exporting to freeze the state of your data. Downtime will depend on your resources and data.
+> This works as an automatic cronjob (as root) or for random backups. The backup may be moved/copied from `/var/snap/nextcloud/common/backups` to wherever. Basically there is no downtime. But it is recommended to enable maintenance mode while exporting to freeze the state of your data. Downtime will depend on your system resources and data volume.
 
 ## Restore Nextcloud snap with nextcloud.import
 
-### View Options
+### View import options
 ```
 sudo nextcloud.import -h
 ```
@@ -48,41 +48,40 @@ Available options:
     -c: Include the config
     -d: Include the data (can be quite large)
 ```
-The path needs to be available from within confinement, so copy/move the export in `/var/snap/nextcloud/common` or `/var/snap/nextcloud/current/` somewhere. User **root** needs to be the owner.
-
 ### Procedure
 
-* when moving to new device, be sure to install Nextcloud snap first
-* nextcloud.import replaces previous installation incl. DB and data
+* **When moving to new device, be sure to [install Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap) first**
+* **`nextcloud.import` replaces previous installation including apps, config, database and data depending on export/import options**
 
 1\. Copy/move export to restore directory: `/var/snap/nextcloud/common/` or `/var/snap/nextcloud/current/` somewhere
 
 2\. Issue command including path to restore directory: `$ sudo nextcloud.import /var/snap/nextcloud/common/...`
 
+> The path needs to be available from within [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap), so copy/move the export into `/var/snap/nextcloud/common` or `/var/snap/nextcloud/current/` somewhere. User **root** needs to be the owner.
+
 **Make sure the path is within Snap [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap):**
 
-
 ----
-# Nextcloud snap snapshot & restore
+# Snap snapshot & restore
 
 ## Backup Nextcloud snap with Snap snapshot
 
 [snapshot documentation](https://snapcraft.io/docs/snapshots)
-* snap stop nextcloud 
-* snap save nextcloud 
-* snap start nextcloud 
+* snap stop nextcloud  `sudo snap stop nextcloud`
+* snap save nextcloud  `sudo snap save nextcloud`
+* snap start nextcloud `sudo snap start nextcloud`
 * find snapshot in `/var/lib/snapd/snapshots` and copy/move to wherever
 
-This works fine as weekly automatic cronjob (as root) and has the added convenience of easy snap transfer to different server when needed. Downtime depends on resources and data.
+>This works as an automatic cronjob (as root) or for random snapshots and has the added convenience of easy snap transfer to different server when needed. Downtime depends on resources and data.
 
 ## Restore Nextcloud snap with Snap restore
 
-* when moving to new device, be sure to install Nextcloud snap first
-* snap restore replaces previous installation incl. certs, DB and data
-* see documentation in `man snap` and [snapcraft](https://snapcraft.io/docs/snapshots#heading--restoring)
+* When moving to new device, be sure that Snap is installed
+* Snap restore restores certificates, database and data
+* See documentation in `man snap` and [snapcraft](https://snapcraft.io/docs/snapshots#heading--restoring)
 
-1\. copy compressed file (\*.zip) from backup media to `/var/lib/snapd/snapshots`
+1\. Copy compressed file (\*.zip) from backup media to `/var/lib/snapd/snapshots`
 
-2\. discover snapshot-ID using `snap saved`
+2\. Discover snapshot-ID using `snap saved`
 
-3\. issue command `sudo snap restore "snapshot-ID"` 
+3\. Issue command `sudo snap restore "snapshot-ID"` 
