@@ -2,7 +2,7 @@
 
 ## Export Nextcloud snap with nextcloud.export
 
-**View Options:** 
+### View Options
 ```
 sudo nextcloud.export -h
 ```
@@ -20,7 +20,7 @@ Available options:
     -c: Include the config
     -d: Include the data (can be quite large)
 ```
-**Procedure**
+### Procedure
 
 1\. Create an export with `sudo nextcloud.export`. The export is created in the backup directory `/var/snap/nextcloud/common/backups`
 
@@ -30,7 +30,7 @@ Available options:
 
 ## Restore Nextcloud snap with nextcloud.import
 
-**View Options:** 
+### View Options
 ```
 sudo nextcloud.import -h
 ```
@@ -50,7 +50,7 @@ Available options:
 ```
 The path needs to be available from within confinement, so copy/move the export in `/var/snap/nextcloud/common` or `/var/snap/nextcloud/current/` somewhere. User **root** needs to be the owner.
 
-**Procedure**
+### Procedure
 
 * when moving to new device, be sure to install Nextcloud snap first
 * nextcloud.import replaces previous installation incl. DB and data
