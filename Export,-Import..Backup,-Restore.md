@@ -1,29 +1,67 @@
 # Nextcloud snap export & import
 
 ## Export Nextcloud snap with nextcloud.export
-* nextcloud.export
-* compress export
-* move/copy compressed export from backup directory: `/var/snap/nextcloud/common/backups` to wherever
-* remove old exports from directory
 
-This works fine as weekly automatic cronjob (as root) and for random backups. Compressed backup may be moved wherever.
-Basically there is no downtime. But it's recommended to enable maintencance mode while exporting to freeze the state of your data and prevent breaking it. Then the downtime depents on your resources and data.
+**View Options:** 
+```
+sudo nextcloud.export -h
+```
+```
+Usage:
+    nextcloud.export [OPTIONS]
+    Export data suitable for migrating servers. By default this
+    includes the Nextcloud database, configuration, and data
+    (equivalent to running nextcloud.export -abcd).
+
+Available options:
+    -h: Display this help message
+    -a: Include the (non-default) apps
+    -b: Include the database
+    -c: Include the config
+    -d: Include the data (can be quite large)
+```
+**Procedure**
+
+1\. create an export with `nextcloud.export`. The export is created in the backup directory `/var/snap/nextcloud/common/backups`
+
+2\. move/copy export from backup directory: `/var/snap/nextcloud/common/backups` to wherever
+
+> This works as an automatic cronjob (as root) or for random backups. The backup may be moved/copied wherever. Basically there is no downtime. But it is recommended to enable maintenance mode while exporting to freeze the state of your data. Downtime will depend on your resources and data.
 
 ## Restore Nextcloud snap with nextcloud.import
+
+**View Options:** 
+```
+sudo nextcloud.import -h
+```
+```
+Usage:
+    nextcloud.import [OPTIONS] <backup dir>
+    Import data exported from another Nextcloud snap instance.
+    By default this imports the database, config, and data
+    (equivalent to running nextcloud.import -abcd).
+
+Available options:
+    -h: Display this help message
+    -a: Include the (non-default) apps
+    -b: Include the database
+    -c: Include the config
+    -d: Include the data (can be quite large)
+```
+The path needs to be available from within confinement, so put it in `/var/snap/nextcloud/common` or `/var/snap/nextcloud/current/` somewhere.
+User **root** needs to be the owner.
+
+**Procedure**
 
 * when moving to new device, be sure to install Nextcloud snap first
 * nextcloud.import replaces previous installation incl. DB and data
 
-1\. copy/move compressed export file to restore directory: `/var/snap/nextcloud/common`
+1\. copy/move export to restore directory: `/var/snap/nextcloud/common/` or `/var/snap/nextcloud/current/` somewhere
 
-2\. uncompress export file in restore directory: `/var/snap/nextcloud/common`
-
-3\. issue command `$ sudo nextcloud.import /var/snap/nextcloud/common/...`
+2\. issue command `$ sudo nextcloud.import /var/snap/nextcloud/common/...`
 
 **Make sure the path is within Snap [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap):**
 
-The path needs to be available from within confinement, so put it in `/var/snap/nextcloud/common` or `/var/snap/nextcloud/current/` somewhere.
-User root needs to be the owner.
 
 ----
 # Nextcloud snap snapshot & restore
