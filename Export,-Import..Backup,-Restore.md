@@ -63,7 +63,7 @@ Available options:
 **Make sure the path is within Snap [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap):**
 
 ----
-# Snap snapshot & restore
+# Snap snapshot backup & restore
 
 ## Backup Nextcloud snap with Snap snapshot
 
@@ -73,7 +73,7 @@ Available options:
 * snap start nextcloud `sudo snap start nextcloud`
 * find snapshot in `/var/lib/snapd/snapshots` and copy/move to wherever
 
->This works as an automatic cronjob (as root) or for random snapshots and has the added convenience of easy snap transfer to different server when needed. Downtime depends on resources and data.
+>This works as an automatic cronjob (as root) or for random snapshots and has the added convenience of easy snap transfer to different server when needed. 
 
 ## Restore Nextcloud snap with Snap restore
 
