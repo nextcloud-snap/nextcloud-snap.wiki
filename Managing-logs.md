@@ -1,6 +1,6 @@
 # Managing Nextcloud snap logs
 
-> **Tip:** from @scubamuc
+> **Tip:**
 > 
 > Apps for viewing logs:
 > `less` is `more`, from `head` to `tail` with `cat` or `bat` but `lnav` is the way to go!
