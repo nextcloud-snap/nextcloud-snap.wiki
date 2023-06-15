@@ -22,9 +22,9 @@ Available options:
 ```
 **Procedure**
 
-1\. create an export with `nextcloud.export`. The export is created in the backup directory `/var/snap/nextcloud/common/backups`
+1\. Create an export with `sudo nextcloud.export`. The export is created in the backup directory `/var/snap/nextcloud/common/backups`
 
-2\. move/copy export from backup directory: `/var/snap/nextcloud/common/backups` to wherever
+2\. Move/copy export from backup directory: `/var/snap/nextcloud/common/backups` to wherever
 
 > This works as an automatic cronjob (as root) or for random backups. The backup may be moved/copied wherever. Basically there is no downtime. But it is recommended to enable maintenance mode while exporting to freeze the state of your data. Downtime will depend on your resources and data.
 
@@ -48,17 +48,16 @@ Available options:
     -c: Include the config
     -d: Include the data (can be quite large)
 ```
-The path needs to be available from within confinement, so put it in `/var/snap/nextcloud/common` or `/var/snap/nextcloud/current/` somewhere.
-User **root** needs to be the owner.
+The path needs to be available from within confinement, so copy/move the export in `/var/snap/nextcloud/common` or `/var/snap/nextcloud/current/` somewhere. User **root** needs to be the owner.
 
 **Procedure**
 
 * when moving to new device, be sure to install Nextcloud snap first
 * nextcloud.import replaces previous installation incl. DB and data
 
-1\. copy/move export to restore directory: `/var/snap/nextcloud/common/` or `/var/snap/nextcloud/current/` somewhere
+1\. Copy/move export to restore directory: `/var/snap/nextcloud/common/` or `/var/snap/nextcloud/current/` somewhere
 
-2\. issue command `$ sudo nextcloud.import /var/snap/nextcloud/common/...`
+2\. Issue command including path to restore directory: `$ sudo nextcloud.import /var/snap/nextcloud/common/...`
 
 **Make sure the path is within Snap [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap):**
 
