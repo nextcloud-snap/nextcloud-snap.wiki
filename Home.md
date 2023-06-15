@@ -29,6 +29,10 @@
 
 * [**Change data directory**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
 
+* [**Hacking Nextcloud snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hacking-Nextcloud-snap)
+
+* [**Where is my stuff**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Where-is-my-stuff)
+
 ----
 
 ## [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's)
