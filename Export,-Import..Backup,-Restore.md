@@ -22,7 +22,8 @@ Available options:
 ```
 ### Procedure
 
-1\. Create an export with `sudo nextcloud.export`. The export is created in the backup directory `/var/snap/nextcloud/common/backups`
+1\. Create an export with `sudo nextcloud.export`. 
+The export is created in the backup directory `/var/snap/nextcloud/common/backups`
 
 2\. Move/copy export from backup directory: `/var/snap/nextcloud/common/backups` to wherever
 
