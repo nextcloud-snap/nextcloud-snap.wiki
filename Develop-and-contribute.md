@@ -1,6 +1,70 @@
 # Develop and contribute
 
+## Installing Nextcloud snap in writable mode
 
+The snap is by definition read-only, but some times it's useful to poke at the contents of it to see what's going on. If we want to do that, there are some hoops we can jump through to get there. **Note that this is not recommended for production use.** The snap won't be as secure and will no longer update if you do this. This is handy for development/experimentation, nothing more.
+
+I'm runnning these commands on a fully up-to-date Ubuntu 18.04, they are untested elsewhere. I know from experience that this does not work with home disk encryption (ecryptfs), but full disk encryption is fine.
+
+### Download the snap in question
+
+This will download both the snap and the store assertion (store signature for the snap). You can optionally specify the channel, it will default to using stable:
+
+    $ snap download nextcloud [--channel=14/candidate]
+
+### Unpack the snap
+
+We're doing this so that we can modify it (otherwise we wouldn't be able to write to the squashfs image):
+
+    $ unsquashfs nextcloud_10079.snap
+
+That unpacks by default to a directory named "squashfs-root".
+
+### Install the snap in read/write mode
+
+We can use `snap try` to install the snap in read/write mode now that we've unpacked it:
+
+    $ sudo snap try squashfs-root
+
+### Use nextcloud and tinker away
+
+The snap will fire up after the `snap try` command and start listening on port 80, so you can just visit `http://localhost` in your browser to create an admin user and get up and running. The Nextcloud sources are in `squashfs-root/htdocs/`, although note that the config being used is not in there, but in `/var/snap/nextcloud/current/nextcloud/config/`.
+
+### Remove nextcloud when done
+
+When you're satisfied with your tinkering, you can uninstall the Nextcloud snap like normal, getting rid of the config and all data:
+
+    $ sudo snap remove nextcloud
+
+## Testing pull requests
+
+:warning: **Anyone can create a pull request**. Make sure you trust the author and/or the changes made by the author before installing a snap automatically built from the pull request. :warning:
+
+You want to help evaluate a pull request? That's awesome, we'd love your help!
+
+Whenever someone creates (or pushes an update to) a pull request, a snap is automatically built and released into an ephemeral channel unique to that pull request. You can see that happening as part of the status checks for that pull request. **Note: This is done for amd64 only**. If you would like to test another architecture that's excellent, it's just not automated-- please simply ask in the PR and one will be built for you.
+
+[[images/pr-snap-builder.png]]
+
+## Fresh installs
+
+You can test out the changes you see in the pull request by installing the snap from that channel:
+
+    $ sudo snap install nextcloud --channel=beta/pr-<number>
+
+Once you're done testing, simply remove the snap:
+
+    $ sudo snap remove nextcloud
+
+## Existing installs
+
+It's **not recommended** to test out half-baked pull requests on running instances. If you wish to disregard this warning, you can update an existing instance with:
+
+    $ sudo snap refresh nextcloud --channel=latest/beta/pr-<number>
+
+Make sure to revert back to where you were once you've completed your testing:
+
+    $ sudo snap revert nextcloud
 
 ----
 * [Hacking Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hacking-Nextcloud-snap)
