@@ -1,6 +1,6 @@
 # Snap confinement in Nextcloud-snap 
 
-[Snap confinement](https://snapcraft.io/docs/snap-confinement) is an **Ubuntu security feature**. This is the reason [Nextcloud-snap is not supported on non-**Ubuntu** distributions](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro). So unless you allow the Nextcloud snap to **access** [**removable media**](https://github.com/nextcloud-snap/nextcloud-snap#removable-media) in `/mnt` or `/media` you will not be able to access any other directory outside of the confinement on **Ubuntu**. 
+[**Snap confinement**](https://snapcraft.io/docs/snap-confinement) is an **Ubuntu security feature**. This is the reason [Nextcloud-snap is not supported on non-**Ubuntu** distributions](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro). So unless you allow the Snap to [connect removable media](https://github.com/nextcloud-snap/nextcloud-snap#removable-media) in `/mnt` or `/media` you will not be able to access any other directory or device outside of confinement. 
 
 > @kyrofa
 > INFO: 
@@ -9,8 +9,6 @@
 >
 
 Snap confinement is a great security feature on **Ubuntu**, but what can you do to access your home directory from within your self-hosted instance?
-
-**Access home directory from Nextcloud snap with SSH**
 
 In a self-hosted environment on **Ubuntu** where SSH is available on the `local network` yet blocked externally by (firewall/router), local servers can be connected via SFTP using [external storage app](https://docs.nextcloud.com/server/25/admin_manual/configuration_files/external_storage_configuration_gui.html#enabling-external-storage-support) to access any **local non-root** directory, such as your home directory.
 
