@@ -30,6 +30,8 @@ Enter email address and domain/subdomain to get your SSL certificate
 
 [Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
 
+[Putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
+
 [Managing Lets Encrypt](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt)
 
 ## PHP Memory limit configuration
