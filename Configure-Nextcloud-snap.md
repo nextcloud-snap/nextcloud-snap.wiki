@@ -8,19 +8,19 @@ Note that this snap includes a service that runs cron.php every 15 minutes, whic
 
 The only thing we recommend you do up front is [enable HTTPS](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt#enable-lets-encrypt-in-nextcloud-snap). Run `nextcloud.enable-https -h` for more information.
 
+[Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
+
+[Putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
+
 ## Lets Encrypt 
 
-Enable LetsEncrypt for Nextcloud-snap:
+Enable LetsEncrypt in Nextcloud-snap:
 
 `$ sudo nextcloud.enable-https lets-encrypt`
 
 Enter email address and domain/subdomain to get your SSL certificate
 
-[**Port configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
-
-[**Managing Lets Encrypt**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt)
-
-[**Putting Nextcloud snap behind a reverse proxy**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
+[Managing Lets Encrypt](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt)
 
 ## Removable media
 
@@ -61,6 +61,8 @@ If you want to disable the cronjob completely, run:
     $ sudo snap set nextcloud nextcloud.cron-interval=-1
 
 To reenable it again simply set the `nextcloud.cron-interval` snap variable to a value that isn't `-1`
+
+[Managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
 
 ## HTTP compression configuration
 
