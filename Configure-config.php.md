@@ -1,17 +1,19 @@
 # Nextcloud snap `config.php` configuration
 
-Some Nextcloud snap settings need to be done directly in the `config.php` configuration file. Whilst the default configurations are mostly fine, it may be necessary to fine tune Nextcloud snap.
+Some Nextcloud snap settings may need to be done directly in the `config.php` configuration file. Whilst the default configurations are mostly fine, it may be necessary to fine tune Nextcloud snap.
+
 [Nextcloud configuration parameters](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#configuration-parameters)
 
 ## Nextcloud snap, editing configuration file
 
 The configuration file can be edited manually. Take good care to distinguish special characters, as a misplaced character may render your Nextcloud unusable. So be sure to backup the original `config.php` file before editing.
 
-backup `config.php`
+* **Backup** `config.php`
 ```
 sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php config.php.bak
 ``` 
-edit `config.php` 
+
+* **Edit** `config.php` 
 ```
 sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php 
 ```
