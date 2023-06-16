@@ -77,3 +77,11 @@ The server encountered an internal error and was unable to complete your request
 Please contact the server administrator if this error reappears multiple times, please include the technical details below in your report.
 More details can be found in the server log.
 ```
+----
+## How can I set default phone region
+
+[Setting default phone region](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-default_phone_region)
+
+----
+
+
