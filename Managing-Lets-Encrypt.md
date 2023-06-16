@@ -4,7 +4,7 @@
 
 By default, the snap will listen on port 80. If you enable HTTPS, it will listen
 on both 80 and 443, and HTTP traffic will be redirected to HTTPS. But perhaps
-you're [putting the snap behind a proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) of some kind, in which case you probably
+you're [putting the snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) of some kind, in which case you probably
 want to change those ports.
 
 If you'd like to change the HTTP port (say, to port 81), run:
