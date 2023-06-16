@@ -1,8 +1,8 @@
 # OS requirements
 
-Since Snap is Ubuntu-centric, its no secret that Nextcloud snap was designed to run on Ubuntu. This being the reason why [Ubuntu is the only supported distribution](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro) for Nextcloud snap.
+Since Snap is Ubuntu-centric, its no surprise that Nextcloud snap was designed to run on Ubuntu. This being the reason why [Ubuntu is the only supported distribution](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro) for Nextcloud snap.
 
-Ubuntu's [Snap](https://snapcraft.io/about) is designed for [IoT](https://ubuntu.com/download/iot). Once its up and running Ubuntu and Snap will take care of your device.
+The Nextcloud snap is designed to offer a fully production-ready instance of Nextcloud with minimal setup and maintenance (it updates automatically). If you aren't a web developer and don't need to tweak Nextcloud like one, the snap will probably work perfectly for you.
 
 * [Ubuntu Server](https://ubuntu.com/download/server) for most hardware
 * [Ubuntu IoT](https://ubuntu.com/download/iot) for Raspberry Pi
