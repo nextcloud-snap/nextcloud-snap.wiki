@@ -3,6 +3,7 @@
 * [Hacking Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hacking-Nextcloud-snap)
 * [Included CLI utilities](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Included-CLI-utilities)
 * [Developer FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Developer-FAQ)
+* [Nextcloud snap confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Nextcloud-snap_Snap-confinement)
 
 ## Installing Nextcloud snap in writable mode
 
