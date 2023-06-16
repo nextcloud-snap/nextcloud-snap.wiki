@@ -1,6 +1,6 @@
 # Nextcloud snap export & import
 
-## Export Nextcloud snap with nextcloud.export
+## Export Nextcloud snap with `nextcloud.export`
 
 ### View export options
 ```
@@ -29,7 +29,7 @@ The export is created in the backup directory `/var/snap/nextcloud/common/backup
 
 > This works as an automatic cronjob (as root) or for random backups. The backup may be moved/copied from `/var/snap/nextcloud/common/backups` to wherever. Basically there is no downtime. But it is recommended to enable maintenance mode while exporting to freeze the state of your data. Downtime will depend on your system resources and data volume.
 
-## Restore Nextcloud snap with nextcloud.import
+## Restore Nextcloud snap with `nextcloud.import`
 
 ### View import options
 ```
