@@ -5,7 +5,7 @@
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/nextcloud)
 
 #### 1. Install Nextcloud snap
-type the following in your terminal:
+Type the following in your terminal:
 ```
 sudo snap install nextcloud
 ```
