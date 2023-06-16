@@ -18,9 +18,9 @@ Enter email address and domain/subdomain to get your SSL certificate
 
 [**Port configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
 
-[**Putting Nextcloud snap behind a reverse proxy**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
-
 [**Managing Lets Encrypt**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt)
+
+[**Putting Nextcloud snap behind a reverse proxy**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
 
 ## Removable media
 
@@ -47,7 +47,6 @@ If you'd like to set the memory limit to a higher value (say, 512M), run:
 To set it to be unlimited (not recommended), use -1:
 
     $ sudo snap set nextcloud php.memory-limit=-1
-
 
 ## Cronjob interval configuration
 
