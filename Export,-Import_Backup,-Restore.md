@@ -72,6 +72,8 @@ Available options:
 
 ## Backup Nextcloud snap with Snap snapshot
 
+* Snap snapshot will backup the entire Snap incl. configuration, apps, certificates, database and data
+
 [snapshot documentation](https://snapcraft.io/docs/snapshots)
 * snap stop nextcloud  `sudo snap stop nextcloud`
 * snap save nextcloud  `sudo snap save nextcloud`
@@ -83,7 +85,7 @@ Available options:
 ## Restore Nextcloud snap with Snap restore
 
 * When moving to new device, be sure that Snap is installed
-* Snap restore restores certificates, database and data
+* Snap restore restores the entire Snap incl. configuration, apps, certificates, database and data
 * See documentation in `man snap` and [snapcraft](https://snapcraft.io/docs/snapshots#heading--restoring)
 
 1\. Copy compressed file (\*.zip) from backup media to `/var/lib/snapd/snapshots`
