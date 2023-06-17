@@ -15,6 +15,6 @@ The Nextcloud snap is designed to offer a fully production-ready instance of Nex
 * [Ubuntu Server](https://ubuntu.com/download/server) for most hardware
 * [Ubuntu IoT](https://ubuntu.com/download/iot) for Raspberry Pi
 
-See [Install Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
+See [Installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
 
 
