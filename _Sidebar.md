@@ -27,7 +27,7 @@
 
 * [**Change data directory**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
 
-* [**Where is my stuff**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Where-is-my-stuff)
+* [**Default path**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Where-is-my-stuff)
 
 ----
 
