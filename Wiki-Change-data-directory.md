@@ -26,7 +26,7 @@ Please contact the server administrator if this error reappears multiple times, 
 More details can be found in the server log.
 ```
 
-## Change Data directory
+## Change data directory
 
 The procedure to [**move**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-have-already-created-an-admin-user) or [**define**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-just-installed-the-snap-and-havent-created-an-admin-user-yet) the data directory in Nextcloud-snap is different when an **admin-user** exists or an **admin-user** still needs to be created:
 
