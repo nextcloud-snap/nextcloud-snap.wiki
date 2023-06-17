@@ -32,9 +32,9 @@ Logs for Apache service: 'journalctl -u snap.nextcloud.apache.service'
 Logs for Mysql service:  'journalctl -u snap.nextcloud.mysql.service'
 ```
 
-## Manage Nextcloud snap service using "get" and "set" 
+## Manage Nextcloud snap service using `get` and `set` 
 
-**View configuration with "get":**
+**View configuration with `get`:**
 
 `sudo snap get $SNAPNAME.$SERVICE-$SETTING`
 
@@ -42,7 +42,7 @@ Example:
 
 `sudo snap get nextcloud.nextcloud.cron-interval`
 
-**Configure service with "set":**
+**Configure service with `set`:**
 
 `sudo snap set $SNAPNAME.$SERVICE.$SETTING=xxx`
 
