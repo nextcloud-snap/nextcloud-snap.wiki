@@ -22,7 +22,7 @@ Available options:
 ```
 ### Procedure
 
-* **`nextcloud.export` will backup of your entire instance into a timestamped folder, something like `20190121-153921`, inside `/var/snap/nextcloud/common/backups/`**
+* **`nextcloud.export` will backup the entire instance into a timestamped folder E.g. `20230101-153921`, inside `/var/snap/nextcloud/common/backups/`**
 
 1\. Create an export with `sudo nextcloud.export`. 
 The export is created in the backup directory `/var/snap/nextcloud/common/backups`
@@ -31,7 +31,7 @@ The export is created in the backup directory `/var/snap/nextcloud/common/backup
 
 > This works as an automatic cronjob (as root) or for random backups. The backup may be moved/copied from `/var/snap/nextcloud/common/backups` to wherever. Basically there is no downtime. But it is recommended to enable maintenance mode while exporting to freeze the state of your data. Downtime will depend on your system resources and data volume.
 
-> After the export is complete the snap will forget about it, so feel free to do whatever you like with it; one option could be to tar it, with a command like this:
+> After the export is complete the Snap will forget about it, so feel free to do whatever you like with it; one option could be to `tar` it, with a command like this:
 `sudo tar -cvf 20230101-153921_nextcloud-backup.tar /var/snap/nextcloud/common/backups/20230101-153921`**
 
 ## Restore Nextcloud snap with `nextcloud.import`
