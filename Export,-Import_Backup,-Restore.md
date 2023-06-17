@@ -34,7 +34,7 @@ The export is created in the backup directory `/var/snap/nextcloud/common/backup
 > After the export is complete the Snap will forget about it, so feel free to do whatever you like with it; one option could be to `tar` it, with a command like this:
 `sudo tar -cvf 20230101-153921_nextcloud-backup.tar /var/snap/nextcloud/common/backups/20230101-153921`**
 
-## Restore Nextcloud snap with `nextcloud.import`
+## Import Nextcloud snap with `nextcloud.import`
 
 ### View import options
 ```
