@@ -24,7 +24,7 @@
 
 * [**Export & import / Backup & restore**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Export,-Import_Backup,-Restore)
 
-* [**Default path**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Where-is-my-stuff)
+* [**Default path**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Default-path)
 
 * [**Change data directory**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
 
