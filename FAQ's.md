@@ -78,7 +78,7 @@ Please contact the server administrator if this error reappears multiple times, 
 More details can be found in the server log.
 ```
 ----
-## How can I set default phone region
+## How to set default phone region
 
 [Setting default phone region](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-default_phone_region)
 
