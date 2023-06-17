@@ -2,7 +2,7 @@
 
 ## Nextcloud snap
 
-* [**Installation requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements)
+* [**Requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements)
 
 * [**Install Nextcloud snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
 
