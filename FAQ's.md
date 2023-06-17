@@ -1,12 +1,12 @@
 # FAQ's
 
-## **Q: My Nextcloud snap stopped working after an update. What can I do?**
+## **Q: Nextcloud snap stopped working after an update. What can I do?**
 
 [What to do if an update breaks my Nextcloud](https://github.com/nextcloud-snap/nextcloud-snap/wiki/What-do-I-do-if-an-update-breaks-Nextcloud%3F)
 
 ----
 
-## **Q: My Nextcloud snap shows security & setup warnings. What can I do?**
+## **Q: Nextcloud snap shows security & setup warnings. What can I do?**
 
 ### Imagick PHP module not enabled
 
@@ -20,7 +20,7 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 > Imagick is a security concern, and as such isn't enabled on purpose. You see this warning if you enable the theming app, because the theming app uses it to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
 ----
 
-## **Q: My Nextcloud snap `cron` fails after update. What can I do?**
+## **Q: Nextcloud snap `cron` fails after update. What can I do?**
 
 `sudo nextcloud.occ background:cron`
 
