@@ -4,9 +4,9 @@
 
 * [**Requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements)
 
-* [**Install Nextcloud snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
+* [**Installation**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
 
-* [**Configure Nextcloud snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap)
+* [**Configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap)
 
 ## Manage Nextcloud snap
 
