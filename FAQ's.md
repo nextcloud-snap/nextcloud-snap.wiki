@@ -35,30 +35,6 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 
 ----
 
-## Ubuntu Pro
-
-[**Ubuntu Pro**](https://ubuntu.com/pricing/pro) is a great service if you have an [Ubuntu One](https://login.ubuntu.com) account already anyway.
-
-![grafik](https://user-images.githubusercontent.com/54933878/226614459-a7c86f96-56dc-4143-8f53-8da933db4adc.png)
-
-
-### advantages and opinions:
-
- * 5 free subscriptions for private use --> (*included in [Ubuntu One](https://login.ubuntu.com)*)
- * 10 years support instead of 5 for 'Universe' and 'Main' --> (*personally I'd upgrade LTS nonetheless*)
- * peace of mind
- * easy to set up and manage
- * "Kernel Livepatch" - not required! --> *(sic. @kyrofa: some knowledgable people don't agree that this is an advantage!)*
-
-> INFO:
->
-> Any of: KVM | Qemu | Boch, VMWare ESXi, LXD | LXC, Xen, Hyper-V (WSL, Multipass), VirtualBox, z/VM, Docker. All Nodes in the cluster have to be subscribed to the service in order to benefit from the unlimited VM support
-
-#### Alternative option
-
-[**Unattended upgrades**](https://help.ubuntu.com/community/AutomaticSecurityUpdates)
-
-----
 ## Connect removable media
 
 The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in /media or /mnt for data), you need to give the snap permission to access removable media by connecting that interface:
