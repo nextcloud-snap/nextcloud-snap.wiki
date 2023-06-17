@@ -2,9 +2,7 @@
 
 ## Nextcloud snap
 
-* [**Hardware requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hardware-requirements)
-
-* [**OS requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OS-requirements)
+* [**Installation requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hardware-requirements)
 
 * [**Install Nextcloud snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
 
