@@ -59,7 +59,7 @@ Removable media **must** be mounted to either `/media` or `/mnt` as **root** wit
 ----
 ## **Q: How can I connect my home directory in Nextcloud snap?**
 
-See [snap confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ%27s/_edit#snap-confinement-in-nextcloud-snap)
+See [snap confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap)
 
 In a self-hosted environment on **Ubuntu** where **SSH** is available on the local network, yet blocked externally (firewall/router), you can access any **local non-root** directory, such as your home directory by connecting to local server via SFTP using the [external storage app](https://docs.nextcloud.com/server/25/admin_manual/configuration_files/external_storage_configuration_gui.html#enabling-external-storage-support).
 
