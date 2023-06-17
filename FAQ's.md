@@ -39,9 +39,7 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 >This has nothing to do with permissions. It's not a permissions issue, it's a *confinement* issue. The Linux kernel won't allow the snap to touch your home directory or any other directory outside of the confinement
 >
 
-----
-
-## Connect removable media
+### Connect removable media
 
 The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in /media or /mnt for data), you need to give the snap permission to access removable media by connecting that interface:
 
@@ -51,14 +49,6 @@ $ sudo snap connect nextcloud:removable-media
 ```
 Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap!
 
-**Common error message** when media is not connected to Snap
-```
-Internal Server Error
-
-The server encountered an internal error and was unable to complete your request.
-Please contact the server administrator if this error reappears multiple times, please include the technical details below in your report.
-More details can be found in the server log.
-```
 ----
 
 ## **Q: How can I set default phone region in Nextcloud snap?**
@@ -68,6 +58,8 @@ More details can be found in the server log.
 
 ----
 ## **Q: How can I connect my home directory in Nextcloud snap?**
+
+See [snap confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ%27s/_edit#snap-confinement-in-nextcloud-snap)
 
 In a self-hosted environment on **Ubuntu** where **SSH** is available on the local network, yet blocked externally (firewall/router), you can access any **local non-root** directory, such as your home directory by connecting to local server via SFTP using the [external storage app](https://docs.nextcloud.com/server/25/admin_manual/configuration_files/external_storage_configuration_gui.html#enabling-external-storage-support).
 
