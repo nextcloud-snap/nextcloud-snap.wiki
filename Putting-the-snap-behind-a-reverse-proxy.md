@@ -184,4 +184,21 @@ copy & paste in advanced settings
 location = /.well-known/carddav {return 301 $scheme://$host:$server_port/remote.php/dav;}
 location = /.well-known/caldav {return 301 $scheme://$host:$server_port/remote.php/dav;}
 ```
+### Configure Nextcloud-snap for reverse proxy
+
+edit the config.php by hand:
+
+```
+sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php. 
+```
+add the following lines:
+
+```
+  'trusted_proxies' => 
+  array (
+    0 => 'your.nginx.proxy.ip',
+   ),
+  
+```
+
 ----
