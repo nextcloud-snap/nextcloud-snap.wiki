@@ -18,40 +18,48 @@ The next step depends on the proxy software you're using.
 HAProxy is the author's proxy of choice. It couldn't be simpler to setup. First, define a backend for both HTTP and HTTPS connections to the snap:
 
 ```
-backend nextcloud-http
-        mode http
+backend nextcloud-http                                                                                                                                                                                                                        
+        mode http                                                                                                      
+        balance roundrobin                                                                                                                                                                                                                    
+        option forwardfor                                  
+        option httpchk HEAD /
+        http-check send ver HTTP/1.1 hdr Host localhost
+        server nextcloud 127.0.0.1:81 check                                                                            
+        timeout connect 4s                                 
+        timeout server 4s                 
+                                                           
+backend nextcloud-https                                    
+        mode tcp                                                                                                       
         balance roundrobin
-        option forwardfor
-        option httpchk HEAD / HTTP/1.1\r\nHost:localhost
-        server nextcloud 127.0.0.1:81 check
-
-backend nextcloud-https
-        mode tcp
-        balance roundrobin
-        option httpchk HEAD / HTTP/1.1\r\nHost:localhost
-        option ssl-hello-chk
-        server nextcloud 127.0.0.1:444 check
+        option httpchk HEAD /                                                                                                                                                                                                                 
+        http-check send ver HTTP/1.1 hdr Host localhost                                                                                                                                                                                       
+        option ssl-hello-chk                   
+        server nextcloud 127.0.0.1:444 check                                                                                                                                                                                                  
+        timeout connect 4s                                                                                             
+        timeout server 4s      
 ```
 
 Now make sure the HTTP and HTTPS frontends forward traffic to the backends accordingly:
 
 ```
-frontend http
-        bind *:80
-        mode http
-
-        acl host_nextcloud hdr(host) -i <domain name>
-        use_backend nextcloud-http if host_nextcloud
-
-frontend https
-        bind *:443
-        mode tcp
-
-        tcp-request inspect-delay 5s
+frontend http                                                                                                          
+        bind *:80                                                                                                      
+        mode http                                                                                                                                                                                                                             
+                                                                                                                                                                                                                                              
+        acl host_nextcloud hdr(host) -i <domain name>                                                                  
+        use_backend nextcloud-http if host_nextcloud       
+        timeout client 4s                                                                                              
+                                                                                                                       
+frontend https                                             
+        bind *:443                                         
+        mode tcp                                                                                                       
+                                                                                                                       
+        tcp-request inspect-delay 5s                       
         tcp-request content accept if { req_ssl_hello_type 1 }
-
-        acl host_nextcloud req_ssl_sni -i <domain name>
-        use_backend nextcloud-https if host_nextcloud
+                                                                                                                       
+        acl host_nextcloud req_ssl_sni -i <domain name>                                                                
+        use_backend nextcloud-https if host_nextcloud                                                                  
+        timeout client 4s    
 ```
 
 That's it. You can continue to use `nextcloud.enable-https` as normal.
