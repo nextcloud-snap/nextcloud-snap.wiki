@@ -173,7 +173,7 @@ location /mycustompath {
 
 ## NGINX Proxy Manager configuration for Nextcloud snap
 
-**This setup will assume that SSL encryption will be handled by NGINX proxy manager.** Thus Nextcloud snap service for HTTPS encryption may be [disabled](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-services#disable-nextcloud-snap-service). 
+**This setup will assume that SSL termination and certificate management is handled by NGINX proxy manager.** Thus Nextcloud snap service for HTTPS encryption may be [disabled](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-services#disable-nextcloud-snap-service). 
 
 #### Add a new *Proxy Host* 
 
