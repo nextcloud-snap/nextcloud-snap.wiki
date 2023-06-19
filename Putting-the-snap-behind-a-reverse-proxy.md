@@ -175,6 +175,11 @@ location /mycustompath {
 
 **This setup will assume that SSL termination and certificate management is handled by NGINX proxy manager.** Thus Nextcloud snap service for HTTPS encryption may be [disabled](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-services#disable-nextcloud-snap-service). 
 
+##### Disable certificate renewal service
+`sudo snap stop --disable nextcloud.renew-certs`
+
+### NGINX proxy manager settings
+
 #### Add a new *Proxy Host* 
 
 ![grafik](https://user-images.githubusercontent.com/54933878/219947858-9756dc45-1c29-4145-b8c4-cc080b4147d1.png)
