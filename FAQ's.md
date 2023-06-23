@@ -4,6 +4,12 @@
 
 [What to do if an update breaks my Nextcloud](https://github.com/nextcloud-snap/nextcloud-snap/wiki/What-do-I-do-if-an-update-breaks-Nextcloud%3F)
 
+> First of all, let's get you back up and running. Snaps were designed to have a robust upgrade story. In the case of the Nextcloud snap, every time it refreshes (updates), it takes a snapshot of the database and other version-specific things (not the raw data though, e.g. pictures and documents) and holds them alongside the old revision of the snap.
+
+    $ sudo snap revert nextcloud
+
+> With that command, you should be back up and running right at the moment before the refresh happened.
+
 ----
 
 ## **Q: Nextcloud snap shows security & setup warnings. What can I do?**
