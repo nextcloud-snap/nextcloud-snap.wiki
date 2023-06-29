@@ -68,7 +68,7 @@ That's it. You can continue to use `nextcloud.enable-https` as normal.
 
 # NGINX
 
-NGINX is a little more difficult to setup as it wants badly to terminate SSL connections for you. If that works for you, great-- have the [proxy machine handle the SSL stuff](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy#nginx-proxy-manager-configuration-for-nextcloud-snap), and just leave the snap with HTTPS disabled. There are all sorts of docs out there for that, so I won't document it here.
+NGINX is a little more difficult to setup as it wants badly to terminate SSL connections for you. If that works for you, great-- have the [proxy machine handle the SSL stuff](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager), and just leave the snap with HTTPS disabled. There are all sorts of docs out there for that, so I won't document it here.
 
 However, if you want the snap to continue managing Let's Encrypt certificates for you, that won't work. There _is_ a way to get NGINX to pass along SSL-encrypted traffic without touching it, but it sort of breaks anything else you have on SSL. We'll cover it anyway. The author is using Ubuntu 16.04 here; keep that in mind if you're using something else, your config may differ from the steps given here.
 
