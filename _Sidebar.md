@@ -19,7 +19,7 @@
 
 * [**Managing cron**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
 
-* [**Managing encryption**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt)
+* [**Managing encryption**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-encryption)
 
 * [**OCC Management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
 
