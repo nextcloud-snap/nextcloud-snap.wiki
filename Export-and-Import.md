@@ -1,6 +1,6 @@
 # Nextcloud snap export & import
 
-Nextcloud snap includes a CLI utility for exporting and importing data, apps, configuration and database.
+Nextcloud snap includes a CLI utility for exporting and importing data, apps, configuration and database. Issuing the command as root `nextcloud.export` will backup the entire instance into a timestamped folder e.g. `20230101-153921`, inside `/var/snap/nextcloud/common/backups/`
 
 ## Export Nextcloud snap with `nextcloud.export`
 
@@ -23,8 +23,6 @@ Available options:
     -d: Include the data (can be quite large)
 ```
 ### Procedure
-
-`nextcloud.export` will backup the entire instance into a timestamped folder E.g. `20230101-153921`, inside `/var/snap/nextcloud/common/backups/`
 
 1\. Issue command: `sudo nextcloud.export`. 
 The export is created in the backup directory `/var/snap/nextcloud/common/backups`
