@@ -25,7 +25,9 @@
 
 * [**OCC Management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
 
-* [**Export & import / Backup & restore**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Export,-Import_Backup,-Restore)
+* [**Export & import**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Export-and-Import)
+
+* [**Backup and restore**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
 
 * [**Default path**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Default-path)
 
