@@ -24,7 +24,7 @@ Available options:
 ```
 ### Procedure
 
-* **`nextcloud.export` will backup the entire instance into a timestamped folder E.g. `20230101-153921`, inside `/var/snap/nextcloud/common/backups/`**
+`nextcloud.export` will backup the entire instance into a timestamped folder E.g. `20230101-153921`, inside `/var/snap/nextcloud/common/backups/`
 
 1\. Issue command: `sudo nextcloud.export`. 
 The export is created in the backup directory `/var/snap/nextcloud/common/backups`
