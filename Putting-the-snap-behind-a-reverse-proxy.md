@@ -11,6 +11,8 @@ So let's change the snap ports away from 80 for HTTP and 443 for HTTP, to 81 and
 
     $ sudo snap set nextcloud ports.http=81 ports.https=444
 
+See [port cofiguration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration) for more details.
+
 The next step depends on the proxy software you're using.
 
 # HAProxy
