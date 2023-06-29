@@ -12,6 +12,8 @@ The only thing we recommend you do up front is [enable HTTPS](https://github.com
 
 [Putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
 
+[Let NGINX proxy manager handle encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
+
 ## Lets Encrypt 
 
 Enable LetsEncrypt in Nextcloud-snap:
@@ -20,7 +22,7 @@ Enable LetsEncrypt in Nextcloud-snap:
 
 Enter email address and domain/subdomain to get your SSL certificate
 
-[Managing Lets Encrypt](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt)
+[Managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-encryption)
 
 ## Removable media
 
