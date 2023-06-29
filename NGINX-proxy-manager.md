@@ -3,12 +3,13 @@
 Let NGINX proxy manager handĺe encryption and certificate management for Nextcloud snap.
 This setup will assume that SSL termination and certificate management is handled by NGINX proxy manager.
 
-## NGINX Proxy Manager configuration for Nextcloud snap
-
 Nextcloud snap service for HTTPS encryption may be [disabled](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-services#disable-nextcloud-snap-service). 
 
-##### Disable certificate renewal service
+Disable certificate renewal service
+
 `sudo snap stop --disable nextcloud.renew-certs`
+
+----
 
 ### NGINX proxy manager settings
 
