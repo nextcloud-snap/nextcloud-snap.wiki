@@ -1,8 +1,8 @@
-# 1. Nextcloud snap export & import
+# Nextcloud snap export & import
 
 Nextcloud snap includes a CLI utility for exporting and importing data, apps, configuration and database.
 
-## 1.1 Export Nextcloud snap with `nextcloud.export`
+## Export Nextcloud snap with `nextcloud.export`
 
 ### View export options
 ```
@@ -36,7 +36,7 @@ The export is created in the backup directory `/var/snap/nextcloud/common/backup
 
 > This works as an automatic cronjob (as root) or for random backups. The backup may be moved/copied from `/var/snap/nextcloud/common/backups` to wherever. Basically there is no downtime. But it is recommended to enable maintenance mode while exporting to freeze the state of your data. Downtime will depend on your system resources and data volume.
 
-## 1.2 Import Nextcloud snap with `nextcloud.import`
+## Import Nextcloud snap with `nextcloud.import`
 
 ### View import options
 ```
@@ -70,30 +70,4 @@ Available options:
 **Make sure the path is within Snap [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap):**
 
 ----
-# 2. Snap snapshot backup & restore
 
-Snapshots of Nextcloud snap are created with the Snap snapshot utility.
-
-## 2.1 Backup Nextcloud snap with Snap snapshot
-
-* Snap snapshot will backup the entire Snap incl. configuration, apps, certificates, database and data
-
-[snapshot documentation](https://snapcraft.io/docs/snapshots)
-* snap stop nextcloud  `sudo snap stop nextcloud`
-* snap save nextcloud  `sudo snap save nextcloud`
-* snap start nextcloud `sudo snap start nextcloud`
-* find snapshot in `/var/lib/snapd/snapshots` and copy/move to wherever
-
->This works as an automatic cronjob (as root) or for random snapshots and has the added convenience of easy snap transfer to different server when needed. 
-
-## 2.2 Restore Nextcloud snap with Snap restore
-
-* When moving to new device, be sure that Snap is installed
-* Snap restore restores the entire Snap incl. configuration, apps, certificates, database and data
-* See documentation in `man snap` and [snapcraft](https://snapcraft.io/docs/snapshots#heading--restoring)
-
-1\. Copy compressed file (\*.zip) from backup media to `/var/lib/snapd/snapshots`
-
-2\. Discover snapshot-ID using `snap saved`
-
-3\. Issue command `sudo snap restore "snapshot-ID"` 
