@@ -116,6 +116,7 @@ or defined [channel](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Relea
 
 * `sudo snap stop nextcloud`
 * `sudo snap save nextcloud`
+* `sudo snap start nextcloud`
 * find snapshot (`*.zip`) in `/var/lib/snapd/snapshots` and copy/move to backup media
 
 ## Restore Nextcloud snap using Snap snapshots 
