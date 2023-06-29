@@ -4,6 +4,7 @@ Enable HTTPS via self-signed certificates, Let's Encrypt, or custom certificates
 
 ### [HTTP/HTTPS port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
 ### [Putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
+## [Let NGINX proxy manager handle encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
 
 ## Enable Lets Encrypt in Nextcloud snap
 
