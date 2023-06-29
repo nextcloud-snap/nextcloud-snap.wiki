@@ -1,5 +1,7 @@
 # 1. Nextcloud snap export & import
 
+Nextcloud snap includes a CLI utility for exporting and importing data, apps, configuration and database.
+
 ## 1.1 Export Nextcloud snap with `nextcloud.export`
 
 ### View export options
@@ -69,6 +71,8 @@ Available options:
 
 ----
 # 2. Snap snapshot backup & restore
+
+Snapshots of Nextcloud snap are created with the Snap snapshot utility.
 
 ## 2.1 Backup Nextcloud snap with Snap snapshot
 
