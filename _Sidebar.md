@@ -21,7 +21,7 @@
 
 * [**Managing encryption**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-encryption)
 
-* [**Port Configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
+* [**HTTP/HTTPS Port Configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
 
 * [**OCC Management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
 
