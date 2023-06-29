@@ -1,6 +1,6 @@
-# Nextcloud snap export & import
+# 1. Nextcloud snap export & import
 
-## Export Nextcloud snap with `nextcloud.export`
+## 1.1 Export Nextcloud snap with `nextcloud.export`
 
 ### View export options
 ```
@@ -34,7 +34,7 @@ The export is created in the backup directory `/var/snap/nextcloud/common/backup
 
 > This works as an automatic cronjob (as root) or for random backups. The backup may be moved/copied from `/var/snap/nextcloud/common/backups` to wherever. Basically there is no downtime. But it is recommended to enable maintenance mode while exporting to freeze the state of your data. Downtime will depend on your system resources and data volume.
 
-## Import Nextcloud snap with `nextcloud.import`
+## 1.2 Import Nextcloud snap with `nextcloud.import`
 
 ### View import options
 ```
@@ -68,9 +68,9 @@ Available options:
 **Make sure the path is within Snap [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap):**
 
 ----
-# Snap snapshot backup & restore
+# 2. Snap snapshot backup & restore
 
-## Backup Nextcloud snap with Snap snapshot
+## 2.1 Backup Nextcloud snap with Snap snapshot
 
 * Snap snapshot will backup the entire Snap incl. configuration, apps, certificates, database and data
 
@@ -82,7 +82,7 @@ Available options:
 
 >This works as an automatic cronjob (as root) or for random snapshots and has the added convenience of easy snap transfer to different server when needed. 
 
-## Restore Nextcloud snap with Snap restore
+## 2.2 Restore Nextcloud snap with Snap restore
 
 * When moving to new device, be sure that Snap is installed
 * Snap restore restores the entire Snap incl. configuration, apps, certificates, database and data
