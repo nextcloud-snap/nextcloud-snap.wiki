@@ -2,11 +2,11 @@
 
 Snapshots of Nextcloud snap are created with the Snap snapshot utility.
 
+[Snap snapshot documentation](https://snapcraft.io/docs/snapshots)
+
 ## Backup Nextcloud snap with Snap snapshot
 
 Snap snapshot will backup the entire Snap including configuration, apps, certificates, database and data
-
-[snapshot documentation](https://snapcraft.io/docs/snapshots)
 
 * snap stop nextcloud  `sudo snap stop nextcloud`
 * snap save nextcloud  `sudo snap save nextcloud`
