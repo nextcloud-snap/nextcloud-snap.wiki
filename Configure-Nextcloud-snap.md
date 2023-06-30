@@ -87,6 +87,7 @@ Set trusted domains:
 
     $ sudo snap run nextcloud.occ config:system:set trusted_domains 0 --value=cloud.sexy.domain
 
+See [multiple trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-domains) for configuration options
 
 ----
 
