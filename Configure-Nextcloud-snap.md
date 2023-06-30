@@ -4,25 +4,26 @@ After install, assuming you and the device on which it was installed are on the 
 
 Upon visiting the Nextcloud installation for the first time, you'll be prompted for an admin _username_ and _password_. After you provide that information you'll be logged in and able to create users, install apps, and upload files.
 
-Note that this snap includes a service that runs cron.php every 15 minutes, which will automatically change the cron admin setting to Cron for you.
+Note that Nextcloud snap includes a service that runs cron.php every 15 minutes, which will automatically change the cron admin setting to Cron for you.
 
-The only thing we recommend you do up front is [enable HTTPS](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-encryption#enable-lets-encrypt-in-nextcloud-snap). Nextcloud snap includes a service for automated HTTPS encryption using Lets Encrypt, or self-signed certificates. Run `nextcloud.enable-https -h` for more information.
+The only thing we recommend you do up front is enable HTTPS. Nextcloud snap **includes** a **service** for **automated HTTPS encryption** using Lets Encrypt, or self-signed certificates. Run `nextcloud.enable-https -h` for more information.
 
-[Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
+* [Managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-encryption) 
 
-[Putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
+* [Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
 
-[Let NGINX proxy manager handle encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
+* [Putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
 
-## Lets Encrypt 
+* [Let NGINX proxy manager handle encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
+----
 
-Enable LetsEncrypt in Nextcloud-snap:
+## Enable HTTPS with Lets Encrypt 
+
+Enable Lets Encrypt in Nextcloud snap:
 
 `$ sudo nextcloud.enable-https lets-encrypt`
 
 Enter email address and domain/subdomain to get your SSL certificate
-
-[Managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-encryption)
 
 ## Removable media
 
@@ -50,15 +51,15 @@ To set it to be unlimited (not recommended), use -1:
 
     $ sudo snap set nextcloud php.memory-limit=-1
 
-## Cronjob interval configuration
+## Cron interval configuration
 
-By default the cronjob interval is 15 minutes.
+By default the cron interval is 15 minutes.
 
 To adjust it (say, 10 minutes) simply run:
 
     $ sudo snap set nextcloud nextcloud.cron-interval=10m
 
-If you want to disable the cronjob completely, run:
+If you want to disable the cron completely, run:
 
     $ sudo snap set nextcloud nextcloud.cron-interval=-1
 
