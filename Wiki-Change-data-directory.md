@@ -25,8 +25,9 @@ The server encountered an internal error and was unable to complete your request
 Please contact the server administrator if this error reappears multiple times, please include the technical details below in your report.
 More details can be found in the server log.
 ```
-## Editing configuration file
-[**edit** `config.php`](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#nextcloud-snap-editing-configuration-file)
+## Editing configuration file `config.php`
+
+See [editing configuration file `config.php`](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#nextcloud-snap-editing-configuration-file)
 
 ## Change data directory
 
