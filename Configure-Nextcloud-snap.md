@@ -75,8 +75,19 @@ By default, the snap does not enable HTTP compression. To enable it, run:
 To disable it, run:
 
     $ sudo snap set nextcloud http.compression=false
+
+
+## Adding trusted domains
+
+View trusted domains:
+
+    $ sudo snap run nextcloud.occ config:system:get trusted_domains 0
+
+Set trusted domains:
+
+    $ sudo snap run nextcloud.occ config:system:set trusted_domains 0 --value=cloud.sexy.domain
+
+
 ----
 
 ### [Nextcloud-snap `config.php` configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) 
-
-
