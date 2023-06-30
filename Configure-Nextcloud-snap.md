@@ -6,7 +6,7 @@ Upon visiting the Nextcloud installation for the first time, you'll be prompted 
 
 Note that this snap includes a service that runs cron.php every 15 minutes, which will automatically change the cron admin setting to Cron for you.
 
-The only thing we recommend you do up front is [enable HTTPS](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Lets-Encrypt#enable-lets-encrypt-in-nextcloud-snap). Nextcloud snap includes a service for automated HTTPS encryption using Lets Encrypt, or self-signed certificates. Run `nextcloud.enable-https -h` for more information.
+The only thing we recommend you do up front is [enable HTTPS](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-encryption#enable-lets-encrypt-in-nextcloud-snap). Nextcloud snap includes a service for automated HTTPS encryption using Lets Encrypt, or self-signed certificates. Run `nextcloud.enable-https -h` for more information.
 
 [Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
 
