@@ -63,6 +63,8 @@ Create a skeleton directory ` /var/snap/nextcloud/common/skeleton `
 ```
 sudo mkdir /var/snap/nextcloud/common/skeleton
 ```
+Add your default files folders here. You may also add group folders here. See [Group folders app](https://apps.nextcloud.com/apps/groupfolders)
+
 edit `config.php` and add skeleton directory path in `config.php`
 ```
 'skeletondirectory' => '/var/snap/nextcloud/common/skeleton',
@@ -73,7 +75,7 @@ edit `config.php` and add skeleton directory path in `config.php`
 
 edit `config.php` and add line in `config.php`
 ```
-'default_phone_region' => 'DE',
+'default_phone_region' => 'US',
 ```
 
 ## Setting default language for new users
@@ -81,7 +83,7 @@ edit `config.php` and add line in `config.php`
 
 edit `config.php` and add line in `config.php`
 ```
-'default_language' => 'de',
+'default_language' => 'en',
 ```
 
 ## Setting default locale
@@ -89,7 +91,7 @@ edit `config.php` and add line in `config.php`
 
 edit `config.php` and add line in `config.php`
 ```
-'default_locale' => 'de_DE',
+'default_locale' => 'en_US',
 ```
 
 ## Setting default folder for shares
