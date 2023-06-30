@@ -61,9 +61,9 @@ Available options:
 
 1\. Copy/move export to restore directory: `/var/snap/nextcloud/common/` or `/var/snap/nextcloud/current/` somewhere. **Make sure the path is within Snap [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap):**
 
-2\. Issue command including path to restore directory: `sudo nextcloud.import /var/snap/nextcloud/current/202x0x0x-235959`
+2\. Issue command including path to restore directory: `sudo nextcloud.import /var/snap/nextcloud/common/202x0x0x-235959`
 
-> The path needs to be available from within [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap), so copy/move the export into `/var/snap/nextcloud/common` or `/var/snap/nextcloud/current/` somewhere. User **root** needs to be the owner.
+> The path needs to be available from within [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap), so copy/move the export into `/var/snap/nextcloud/common/` or `/var/snap/nextcloud/current/` somewhere. User **root** needs to be the owner.
 
 ----
 
