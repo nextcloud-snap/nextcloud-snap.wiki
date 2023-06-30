@@ -18,6 +18,44 @@ sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php config.php.bak
 sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php 
 ```
 
+## Setting **trusted domains**
+
+View trusted domains:
+
+    $ sudo snap run nextcloud.occ config:system:get trusted_domains 0
+
+Set trusted domains:
+
+    $ sudo snap run nextcloud.occ config:system:set trusted_domains 0 --value=cloud.sexy.domain
+
+Adding multiple trusted domains manually:
+
+    $ sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php 
+
+```
+ 'trusted_domains' =>
+  array (
+    0 => 'cloud.sexydomain.com',
+    1 => 'another.sexydomain.io',
+    2 => 'localhost',
+    3 => 'nextcloud.local',
+  ),
+```
+
+## Setting trusted proxies
+
+Adding multiple trusted proxies manually:
+
+    $ sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php 
+
+```
+  'trusted_proxies' => 
+  array (
+    0 => 'your.nginx.proxy.ip',
+    1 => 'your.other.proxy.ip',
+   ),
+```  
+
 ## **Skeleton** for default Nextcloud documents, files and folders etc.
 
 Default documents, files and folders for new users may be placed in a "skeleton" directory. Thus new users will find documents files an folders in their Nextcloud upon first login.
