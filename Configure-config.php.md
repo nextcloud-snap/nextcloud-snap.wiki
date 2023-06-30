@@ -44,7 +44,7 @@ Adding multiple trusted domains manually:
 
 ## Setting trusted proxies
 
-Adding multiple trusted proxies manually:
+Adding trusted proxies manually:
 
     $ sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php 
 
