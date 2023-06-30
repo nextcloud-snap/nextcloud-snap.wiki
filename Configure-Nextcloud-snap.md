@@ -90,4 +90,4 @@ Set trusted domains:
 
 ----
 
-### [Nextcloud-snap `config.php` configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) 
+### [Nextcloud snap `config.php` configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) 
