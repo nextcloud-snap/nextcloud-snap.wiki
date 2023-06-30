@@ -4,7 +4,7 @@ If you've come this far, then you're on the right track!
 
 * Recollect and list steps taken 
 * Ensure nothing was missed:
-  * Consult [Wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Nextcloud-snap-wiki)
+  * Consult [Wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki)
   * Check [configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap)
   * Check [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's)
   * Check for similar [issues](https://github.com/nextcloud-snap/nextcloud-snap/issues) have been reported already
