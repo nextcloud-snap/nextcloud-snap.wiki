@@ -20,11 +20,11 @@ sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php
 
 ## Setting **trusted domains**
 
-View trusted domains:
+View trusted domains (iterating values 0, 1, 2...):
 
     $ sudo snap run nextcloud.occ config:system:get trusted_domains 0
 
-Set trusted domains:
+Set trusted domains (iterating values 0, 1, 2...):
 
     $ sudo snap run nextcloud.occ config:system:set trusted_domains 0 --value=cloud.sexy.domain
 
@@ -35,8 +35,8 @@ Adding multiple trusted domains manually:
 ```
  'trusted_domains' =>
   array (
-    0 => 'cloud.sexydomain.com',
-    1 => 'another.sexydomain.io',
+    0 => 'cloud.mydomain.com',
+    1 => 'another.mydomain.io',
     2 => 'localhost',
     3 => 'nextcloud.local',
   ),
