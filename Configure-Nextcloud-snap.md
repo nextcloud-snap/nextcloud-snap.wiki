@@ -77,11 +77,11 @@ To disable it, run:
 
     $ sudo snap set nextcloud http.compression=false
 
-## Set FQDN for Nextcloud snap
+## FQDN for Nextcloud snap VM or container
 
 when running Nextcloud snap in a VM or container it is advisable to define FQDN for the VM or container.
 
-* set FQDN in `/etc/hosts` in Nextcloud snap container or vm
+* set FQDN in `/etc/hosts` in Nextcloud snap VM or container
 
 edit `/etc/hosts` with your favorite editor as root `$ sudo nano /etc/hosts` and add second line:
 ```
