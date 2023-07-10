@@ -70,5 +70,36 @@ See [snap confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ
 In a self-hosted environment on **Ubuntu** where **SSH** is available on the local network, yet blocked externally (firewall/router), you can access any **local non-root** directory, such as your home directory by connecting to local server via SFTP using the [external storage app](https://docs.nextcloud.com/server/25/admin_manual/configuration_files/external_storage_configuration_gui.html#enabling-external-storage-support).
 
 ![grafik](https://user-images.githubusercontent.com/54933878/218519969-ff6ae69f-1f29-4f2a-b1c7-a5429cebdac1.png)
+
 ----
 
+## **Q: How to install Files HPB (Client Push)?**
+
+You can follow the [official manual install instructions](https://github.com/nextcloud/notify_push#manual-setup) to setup Client Push.
+
+> You need to **open and fordward a new port** (by default 7867). The connection will be only **unecrypted**. \
+For Client Push you normally would need to setup a Reverse Proxy. Due technical limitations within the Snap it is not possibel at the moment. The snap team is behind to find a good solution for including Client Push into the Nextcloud Snap by default without opening a Port + encrypted connection via SSL. See https://github.com/nextcloud-snap/nextcloud-snap/issues/1655
+
+To illustrate the installation process, the steps are simplified here:
+1.  Use [`systemd`](https://github.com/nextcloud/notify_push#systemd) as installation method. Ensure use the "Snap configuration (click to expand)" method and replace the placeholders as mentioned.
+2. [Enable the service](https://github.com/nextcloud/notify_push#starting-the-service)
+3. Install the Nextclou dapp "Client Push"
+4. Via OCC setup Client Push using the following command and go throw with Enter: `sudo nextcloud.occ notify_push:setup http://cloud.example.com:7867`
+
+### Error: "XX.YY.ZZ.TT is not a trusted proxy!"
+
+You have two options here:
+
+#### Set local DNS entry via hosts file
+
+*--> recommended if you have a Static IP*
+
+1. Open your hosts file via `sudo nano /etc/hosts`.
+2. Add a new extra line (do not replace anything) containing your domain: `127.0.0.1 cloud.example.com`
+
+#### Set IP as trusted proxy
+
+*--> recommended for private users and dynamic DNS*
+
+1. Open your config.php file via `sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php`
+2. Add a new trusted proxy entry there. See the [official documentation](https://docs.nextcloud.com/server/stable/admin_manual/configuration_server/reverse_proxy_configuration.html#defining-trusted-proxies).
