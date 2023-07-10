@@ -78,7 +78,7 @@ In a self-hosted environment on **Ubuntu** where **SSH** is available on the loc
 You can follow the [official manual install instructions](https://github.com/nextcloud/notify_push#manual-setup) to setup Client Push.
 
 > You need to **open and fordward a new port** (by default 7867). The connection will be only **unecrypted**. \
-For Client Push you normally would need to setup a Reverse Proxy. Due technical limitations within the Snap it is not possibel at the moment. The snap team is behind to find a good solution for including Client Push into the Nextcloud Snap by default without opening a Port + encrypted connection via SSL. See https://github.com/nextcloud-snap/nextcloud-snap/issues/1655
+For Client Push you normally would need to setup a Reverse Proxy. Due technical limitations of the Snap environment it is not possibel at the moment. The snap team is behind to find a good solution for including Client Push into the Nextcloud Snap by default without opening a Port + encrypted connection via SSL. See https://github.com/nextcloud-snap/nextcloud-snap/issues/1655
 
 ### Installation
 
