@@ -80,6 +80,8 @@ You can follow the [official manual install instructions](https://github.com/nex
 > You need to **open and fordward a new port** (by default 7867). The connection will be only **unecrypted**. \
 For Client Push you normally would need to setup a Reverse Proxy. Due technical limitations within the Snap it is not possibel at the moment. The snap team is behind to find a good solution for including Client Push into the Nextcloud Snap by default without opening a Port + encrypted connection via SSL. See https://github.com/nextcloud-snap/nextcloud-snap/issues/1655
 
+### Installation
+
 To illustrate the installation process, the steps are simplified here:
 1.  Use [`systemd`](https://github.com/nextcloud/notify_push#systemd) as installation method. Ensure use the "Snap configuration (click to expand)" method and replace the placeholders as mentioned.
 2. [Enable the service](https://github.com/nextcloud/notify_push#starting-the-service)
