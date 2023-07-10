@@ -97,7 +97,7 @@ You have two options here:
 *--> recommended if you have a Static IP*
 
 1. Open your hosts file via `sudo nano /etc/hosts`.
-2. Add a new extra line (do not replace anything) containing your domain: `127.0.0.1 cloud.example.com`
+2. Follow [this steps](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--set_FQDN.md#set-fqdn-for-nextcloud-snap).
 
 #### Set IP as trusted proxy
 
