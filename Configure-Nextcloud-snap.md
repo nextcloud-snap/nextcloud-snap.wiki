@@ -31,6 +31,15 @@ Also note that the interface providing the ability to access removable media is 
 
 `$ sudo snap connect nextcloud:removable-media`
 
+Removable media can be any device (e.g. external-disk-partition, NFS-network mount, SSHFS-network mount etc.). 
+The device should be available at system boot and mounted by `/etc/fstab`.
+
+>**Tipp**: Ensure USB-boot is disabled in BIOS or use the `--nofail` option in `/etc/fstab` for headless boot, especially when connecting an external USB-device.
+>
+>**Tipp**: Its **not** recommended to use the "automount" directory `/media/$USER/`. Prefer creating a dedicated directory `/media/nextcloud/`
+
+Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
+
 ## System monitoring
 
 The System application requires a bit more access to the system than the snap uses by default (e.g. the ability to monitor network hardware, etc.). If you'd like to utilize those features, you'll need to connect the interface that allows that kind of access:
