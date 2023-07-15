@@ -88,7 +88,7 @@ To disable it, run:
 
 ## Adding trusted domains
 
-By default, Nextcloud snap will accept HTTP requests addressed to localhost from the server itself. But when you're setting things up on a remote or virtual server (like an AWS EC2 instance). So you’ll need to tell Nextcloud to expect remote browser requests made to your IP address or domain name. Note how you assign a separate ID number (iterating values 0, 1, 2...) for each domain. See [multiple trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-domains) for `config.php` configuration options
+By default, Nextcloud snap will accept HTTP requests addressed to localhost from the server itself. But when you're setting things up on a remote or virtual server (like an AWS EC2 instance) you’ll need to tell Nextcloud to expect remote browser requests made to your IP address or domain name. Note how you assign a separate ID number (iterating values 0, 1, 2...) for each domain. See [multiple trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-domains) for `config.php` configuration options
 
     $ nextcloud.occ config:system:set trusted_domains 0 --value=ipx.xxx.xxx.xxx
     $ nextcloud.occ config:system:set trusted_domains 1 --value=cloud.mydomain.com
