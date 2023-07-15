@@ -82,7 +82,7 @@ edit `config.php` and add/edit line in `config.php`
 'default_phone_region' => 'US',
 ```
 
-## Setting default language for new users
+## Setting default language
 [country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience)
 
 edit `config.php` and add/edit line in `config.php`
