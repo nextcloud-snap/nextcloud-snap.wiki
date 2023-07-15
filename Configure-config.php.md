@@ -26,17 +26,19 @@ View trusted domains (iterating values 0, 1, 2...):
 
 Set trusted domains (iterating values 0, 1, 2...):
 
-    $ sudo snap run nextcloud.occ config:system:set trusted_domains 0 --value=cloud.sexy.domain
+    $ sudo snap run nextcloud.occ config:system:set trusted_domains 0 --value=cloud.mydomain.xyz
 
 Adding multiple trusted domains manually in `config.php`:
+
+edit `config.php` and add/edit section
 
     $ sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php 
 
 ```
  'trusted_domains' =>
   array (
-    0 => 'cloud.mydomain.com',
-    1 => 'another.mydomain.io',
+    0 => 'cloud.mydomain.xyz',
+    1 => 'another.mydomain.xyz',
     2 => 'localhost',
     3 => 'nextcloud.local',
   ),
@@ -45,6 +47,8 @@ Adding multiple trusted domains manually in `config.php`:
 ## Setting trusted proxies
 
 Adding trusted proxies manually in `config.php`:
+
+edit `config.php` and add/edit section
 
     $ sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php 
 
@@ -65,7 +69,7 @@ sudo mkdir /var/snap/nextcloud/common/skeleton
 ```
 Add your default files folders here. You may also add group folders here. See [Group folders app](https://apps.nextcloud.com/apps/groupfolders)
 
-edit `config.php` and add skeleton directory path in `config.php`
+edit `config.php` and add skeleton directory path
 ```
 'skeletondirectory' => '/var/snap/nextcloud/common/skeleton',
 ```
