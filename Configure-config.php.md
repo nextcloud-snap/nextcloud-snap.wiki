@@ -77,7 +77,7 @@ edit `config.php` and add skeleton directory path
 ## Setting **default_phone_region**
 [country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience)
 
-edit `config.php` and add line in `config.php`
+edit `config.php` and add/edit line in `config.php`
 ```
 'default_phone_region' => 'US',
 ```
@@ -85,7 +85,7 @@ edit `config.php` and add line in `config.php`
 ## Setting default language for new users
 [country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience)
 
-edit `config.php` and add line in `config.php`
+edit `config.php` and add/edit line in `config.php`
 ```
 'default_language' => 'en',
 ```
@@ -93,14 +93,14 @@ edit `config.php` and add line in `config.php`
 ## Setting default locale
 [country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience)
 
-edit `config.php` and add line in `config.php`
+edit `config.php` and add/edit line in `config.php`
 ```
 'default_locale' => 'en_US',
 ```
 
 ## Setting default folder for shares
 
-edit `config.php` and add line in `config.php`
+edit `config.php` and add/edit line in `config.php`
 
 ```
 'share_folder' => '/SHARE_with_others',
@@ -108,7 +108,7 @@ edit `config.php` and add line in `config.php`
 
 ## Setting default folder for shared with me
 
-edit `config.php` and add line in `config.php`
+edit `config.php` and add/edit line in `config.php`
 
 ```
 'share_folder' => '/SHARED_with_me',
@@ -116,7 +116,7 @@ edit `config.php` and add line in `config.php`
 
 ## Remove signup link
 
-edit `config.php` and add line in `config.php`
+edit `config.php` and add/edit line in `config.php`
 
 ```
 'simpleSignUpLink.shown' => false,
