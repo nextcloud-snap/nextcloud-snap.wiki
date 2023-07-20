@@ -25,7 +25,7 @@
 
 * [**`config.php` configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)
 
-* [**OCC Management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
+* [**OCC management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
 
 * [**Export & import**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Export-and-Import)
 
