@@ -22,7 +22,7 @@ After you provide that information you'll be logged in and able install apps, cr
 
 ## Recommended apps
 
-You will be prompted with the possibility to install **recommended apps**. As some recommended apps, such as Nextcloud-Office are not compatible with Nextcloud snap, we recommend skipping this step and installing your favourite apps later.
+During the initialisation procedure you will be prompted to install **recommended apps**. As some recommended apps, such as Nextcloud-Office are not compatible with Nextcloud snap, we recommend skipping this step and installing your favourite apps later.
 
 <p align="center" width="100%">
     <img width="50%" src="https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/16c78b43-23c0-4ca9-990d-133fd7a5ad60" alt="skip apps">
