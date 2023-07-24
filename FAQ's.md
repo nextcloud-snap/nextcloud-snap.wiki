@@ -25,6 +25,24 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 
 > Imagick is a security concern, and as such isn't enabled on purpose. You see this warning if you enable the theming app, because the theming app uses it to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
 ----
+## **Q: Nextcloud-Office is not working in Nextcloud snap. What can I do?**
+
+The **Collabora Online - Built-in CODE Server** which is needed for editing Nextcloud-Office documents is incompatible with Nextcloud snap. This is why we do not recommend installing the recommended apps during [Nextcloud initialisation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#recommended-apps). 
+
+The following lines will appear in the log:
+
+![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/a11c287b-9f3c-442a-bd10-23926c4c6f93)
+
+```
+[richdocuments] Error: GuzzleHttp\Exception\ConnectException: cURL error 6: Could not resolve host: http://cloud.domain.io (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for http://cloud.domain.io/extra-apps/richdocumentscode/proxy.php?req=/hosting/capabilities at <<closure>>
+```
+Remove **Collabora Online - Built-in CODE Server** from your instance.
+
+or using command line:
+
+`sudo nextcloud.occ app:disable richdocumentscode`
+
+----
 
 ## **Q: Nextcloud snap `cron` fails after update. What can I do?**
 
