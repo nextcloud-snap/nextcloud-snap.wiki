@@ -1,9 +1,5 @@
 # Configure Nextcloud snap
 
-After install, assuming you and the device on which it was installed are on the same network, you should be able to reach the Nextcloud installation by visiting `<hostname>.local` in your browser. If your hostname is `localhost`  or `localhost.localdomain`, like on an Ubuntu Core device, `nextcloud.local` will be used instead.
-
-Upon visiting the Nextcloud installation for the first time, you'll be prompted for an admin _username_ and _password_. After you provide that information you'll be logged in and able to create users, install apps, and upload files.
-
 Note that Nextcloud snap includes a service that runs cron.php every 15 minutes, which will automatically change the cron admin setting to Cron for you.
 
 The only thing we recommend you do up front is enable HTTPS. Nextcloud snap **includes** a **service** for **automated HTTPS encryption** using Lets Encrypt, or self-signed certificates. Run `nextcloud.enable-https -h` for more information.
