@@ -1,7 +1,5 @@
 # Configure Nextcloud snap
 
-Note that Nextcloud snap includes a service that runs cron.php every 15 minutes, which will automatically change the cron admin setting to Cron for you.
-
 The only thing we recommend you do up front is enable HTTPS. Nextcloud snap **includes** a **service** for **automated HTTPS encryption** using Lets Encrypt, or self-signed certificates. Run `nextcloud.enable-https -h` for more information.
 
 * [Managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-encryption) 
@@ -58,7 +56,7 @@ To set it to be unlimited (not recommended), use -1:
 
 ## Cron interval configuration
 
-By default the cron interval is 15 minutes.
+Note that Nextcloud snap includes a service that runs cron.php every 15 minutes, which will automatically change the cron admin setting to Cron for you. By default the cron interval is 15 minutes.
 
 To adjust it (say, 10 minutes) simply run:
 
@@ -68,7 +66,7 @@ If you want to disable the cron completely, run:
 
     $ sudo snap set nextcloud nextcloud.cron-interval=-1
 
-To reenable it again simply set the `nextcloud.cron-interval` snap variable to a value that isn't `-1`
+To re enable it again simply set the `nextcloud.cron-interval` snap variable to a value that isn't `-1`
 
 See [Managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron) for more information.
 
