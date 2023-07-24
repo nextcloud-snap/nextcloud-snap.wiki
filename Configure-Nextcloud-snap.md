@@ -6,6 +6,8 @@ The only thing we recommend you do up front is enable HTTPS. Nextcloud snap **in
 
 * [Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
 
+* [Change data directory](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
+
 * [Putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
 
 * [Let NGINX proxy manager handle encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
