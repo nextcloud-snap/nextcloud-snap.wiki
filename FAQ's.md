@@ -112,14 +112,14 @@ You have two options here:
 
 #### Set local DNS entry via hosts file
 
-*--> recommended if you have a Static IP*
+*--> recommended for private users and dynamic DNS*
 
 1. Open your hosts file via `sudo nano /etc/hosts`.
 2. Follow [this steps](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--set_FQDN.md#set-fqdn-for-nextcloud-snap).
 
 #### Set IP as trusted proxy
 
-*--> recommended for private users and dynamic DNS*
+*--> recommended if you have a Static IP*
 
 1. Open your config.php file via `sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php`
 2. Add a new trusted proxy entry there. See the [official documentation](https://docs.nextcloud.com/server/stable/admin_manual/configuration_server/reverse_proxy_configuration.html#defining-trusted-proxies).
