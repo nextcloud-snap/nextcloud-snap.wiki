@@ -18,7 +18,7 @@ Upon visiting the Nextcloud installation for the first time, you'll be prompted 
     <img width="50%" src="https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/16d5586e-8ddc-4201-ad30-fd09d7bba3d5" alt="first start">
 </p>
 
-After you provide that information you'll be logged in and able install apps, create users, and upload files.
+After you provide that information you'll be logged in and able to install apps, create users, and upload files.
 
 ## Recommended apps
 
