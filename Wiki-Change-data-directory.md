@@ -60,7 +60,7 @@ By default, the data directory in Nextcloud-snap is
 ````
 'datadirectory' => '/var/snap/nextcloud/common/nextcloud/data'
 ```` 
-So regardless which procedure is used, the path to the data directory must include the complete path including `.../data` because this is where the required `.ocdata` file will is located.
+So regardless which procedure is used, the path to the data directory must include the complete path including `.../data` because this is where the required `.ocdata` file is located.
 
 **common error message** for incorrect path in config file
 ```
