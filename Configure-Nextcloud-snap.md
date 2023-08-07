@@ -102,7 +102,7 @@ See [Nextcloud snap `config.php` configuration](https://github.com/nextcloud-sna
 
 ## FQDN for Nextcloud snap VM or container
 
-when running Nextcloud snap in a VM or container it is advisable to define FQDN for the VM or container.
+When running Nextcloud snap in a VM or container it is advisable to define FQDN for the VM or container.
 
 * set FQDN in `/etc/hosts` in Nextcloud snap VM or container
 
