@@ -2,17 +2,6 @@
 
 The only thing we recommend you do up front is enable HTTPS. Nextcloud snap **includes** a **service** for **automated HTTPS encryption** using Lets Encrypt, or self-signed certificates. Run `nextcloud.enable-https -h` for more information.
 
-* [Managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-encryption) 
-
-* [Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
-
-* [Change data directory](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
-
-* [Putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
-
-* [Let NGINX proxy manager handle encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
-----
-
 ## Enable HTTPS with Lets Encrypt 
 
 Enable Lets Encrypt in Nextcloud snap:
@@ -122,4 +111,14 @@ or per command:
 ```
 $ sudo sed -i '2i\127.0.1.1 your.domain.xyz SERVERNAME\' /etc/hosts
 ```
+## Configuration options
 
+* [Managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-encryption) 
+
+* [Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
+
+* [Change data directory](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
+
+* [Putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
+
+* [Let NGINX proxy manager handle encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
