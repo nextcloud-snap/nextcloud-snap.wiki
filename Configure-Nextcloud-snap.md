@@ -23,7 +23,7 @@ Enter email address and domain/subdomain to get your SSL certificate
 
 ## Removable media
 
-Also note that the interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in `/media` or `/mnt` for data), you need to give the snap permission to access removable media by connecting that interface:
+The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in `/media` or `/mnt` for data), you need to give the snap permission to access removable media by connecting that interface:
 
 `$ sudo snap connect nextcloud:removable-media`
 
