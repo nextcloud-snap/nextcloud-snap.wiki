@@ -12,13 +12,13 @@ After installation, Nextcloud will start automatically.  Assuming you and the de
 
 ## First start
 
-Upon visiting the Nextcloud installation for the first time, you'll be prompted for an admin _username_ and _password_ before Nextcloud is initialised. This may take a while depending on the device.
+Upon visiting the Nextcloud installation for the first time, you will be prompted to enter an admin _username_ and _password_ before Nextcloud is initialised. This may take a while depending on the device.
 
 <p align="center" width="100%">
     <img width="50%" src="https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/16d5586e-8ddc-4201-ad30-fd09d7bba3d5" alt="first start">
 </p>
 
-After you provide that information you'll be logged in and able to install apps, create users, and upload files.
+After you provide that information you will be logged in and able to install apps, create users, and upload files.
 
 ## Recommended apps
 
