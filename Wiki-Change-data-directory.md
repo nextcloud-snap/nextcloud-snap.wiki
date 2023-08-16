@@ -7,7 +7,7 @@ The device should be available at system boot and mounted by `/etc/fstab`.
 
 >**Tipp**: Ensure USB-boot is disabled in BIOS or use the `--nofail` option in `/etc/fstab` for headless boot, especially when connecting an external USB-device.
 >
->**Tipp**: Its **not** recommended to use the "automount" directory `/media/$USER/`. Prefer creating a dedicated directory `/media/nextcloud/` and mounting the dedicated directory in `/etc/fstab`.
+>**Tipp**: Its **not** recommended to use the "automount" directory `/media/$USER/`. Prefer creating a dedicated directory `/media/nextcloud/` or `/mnt/nextcloud/` and mounting the dedicated directory in `/etc/fstab`.
 
 #### [Connect removable media](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#removable-media)
 
