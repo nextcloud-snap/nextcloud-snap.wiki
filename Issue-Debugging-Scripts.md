@@ -96,6 +96,12 @@ sudo tail -n 200 /var/snap/nextcloud/current/logs/nextcloud.log
 echo "\`\`\`"
 end_section
 
+start_section "Over-mounts"
+echo "\`\`\`"
+mount | grep nextcloud
+echo "\`\`\`"
+end_section
+
 start_section "snap version"
 echo "\`\`\`"
 snap version
