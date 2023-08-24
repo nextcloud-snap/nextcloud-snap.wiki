@@ -93,7 +93,7 @@ See [Nextcloud snap `config.php` configuration](https://github.com/nextcloud-sna
 
 ## FQDN for Nextcloud snap, VM or container
 
-Setting the fully qualified domain name is optional and best practise. Some folks have noticed much quicker site response and less "log-spamming" after setting FQDN.
+Setting the fully qualified domain name is optional and best practise. Some folks have noticed quicker site response and less "log-spamming" after setting FQDN.
 
 * discover hostname: issue command `$ hostnamectl` or simply `$ hostname`.
 
