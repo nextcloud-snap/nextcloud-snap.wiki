@@ -95,11 +95,14 @@ See [Nextcloud snap `config.php` configuration](https://github.com/nextcloud-sna
 
 Setting the fully qualified domain name is optional and best practise. Some folks have noticed quicker site response and less "log-spamming" after setting FQDN.
 
-* discover hostname: issue command `$ hostnamectl` or simply `$ hostname`.
+* Discover hostname: 
+  - issue command `$ hostnamectl` or `$ hostname`
 
-* set hostname: issue command `$ hostnamectl set-hostname new-hostname`
+* Set hostname: 
+  - issue command `$ hostnamectl set-hostname new-hostname`
 
-* set FQDN: edit `/etc/hosts` in Nextcloud snap VM or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own domain name and hostname:
+* Set FQDN: 
+  - edit `/etc/hosts` in Nextcloud snap VM or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own domain name and hostname:
 ```
 127.0.0.1       localhost
 127.0.1.1       your.domain.xyz hostname
@@ -111,10 +114,7 @@ ff00::0 ip6-mcastprefix
 ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ```
-or per command:
-```
-$ sudo sed -i '2i\127.0.1.1 your.domain.xyz hostname\' /etc/hosts
-```
+
 ## Configuration options
 
 * [Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
