@@ -98,7 +98,7 @@ Setting the fully qualified domain name is optional and best practise. Some folk
 * Discover hostname: 
   - issue command `$ hostnamectl` or `$ hostname`
 
-* Set hostname: 
+* Set or change hostname: 
   - issue command `$ hostnamectl set-hostname new-hostname`
 
 * Set FQDN: 
