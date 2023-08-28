@@ -1,7 +1,7 @@
 
 # Welcome to the Nextcloud snap Wiki
 
-## Nextcloud snap
+## Install Nextcloud snap
 
 * [**Requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements)
 
