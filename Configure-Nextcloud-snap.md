@@ -99,10 +99,10 @@ Setting the fully qualified domain name is optional and best practise. Some folk
   - issue command `$ hostnamectl` or `$ hostname`
 
 * Set or change hostname: 
-  - issue command `$ hostnamectl set-hostname new-hostname`
+  - issue command `$ hostnamectl set-hostname NEW-HOSTNAME`
 
 * Set FQDN: 
-  - edit `/etc/hosts` in Nextcloud snap VM or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own domain name and hostname:
+  - edit `/etc/hosts` in Nextcloud snap VM or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
 ```
 127.0.0.1       localhost
 127.0.1.1       your.domain.xyz hostname
