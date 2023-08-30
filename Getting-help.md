@@ -2,6 +2,7 @@
 
 If you've come this far, then you're on the right track!
 
+* If you are having an issue with a **third party app**, please log an issue against the app.  We don't maintain or support those apps.
 * Recollect and list steps taken 
 * Ensure nothing was missed:
   * Consult [Wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki)
