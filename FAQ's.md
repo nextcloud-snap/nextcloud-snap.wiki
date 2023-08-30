@@ -27,7 +27,7 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 ----
 ## **Q: Nextcloud-Office is not working in Nextcloud snap. What can I do?**
 
-**Collabora Online - Built-in CODE Server** is a **third party app** needed for editing Nextcloud-Office documents online and is incompatible with Nextcloud snap. We do not recommend installing third party apps in Nextcloud snap. [Nextcloud initialisation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#recommended-apps). 
+**Collabora Online - Built-in CODE Server** is a **third party app** needed for editing Nextcloud-Office documents online and is incompatible with Nextcloud snap. We do not recommend installing third party apps in Nextcloud snap. See [Nextcloud initialisation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#recommended-apps). 
 
 The following lines will appear in the log:
 
