@@ -29,18 +29,13 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 
 **Collabora Online - Built-in CODE Server** is a **third party app** needed for editing Nextcloud-Office documents online and is incompatible with Nextcloud snap. We do not recommend installing third party apps in Nextcloud snap. See [Nextcloud initialisation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#recommended-apps). 
 
-The following lines will appear in the log:
+The following lines will appear in the log and in some cases Nextcloud snap may stop working all together:
 
 ![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/a11c287b-9f3c-442a-bd10-23926c4c6f93)
 
-```
-[richdocuments] Error: GuzzleHttp\Exception\ConnectException: cURL error 6: Could not resolve host: http://cloud.domain.io (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for http://cloud.domain.io/extra-apps/richdocumentscode/proxy.php?req=/hosting/capabilities at <<closure>>
-```
-Remove **Collabora Online - Built-in CODE Server** from your instance.
+To get Nextcloud snap back up and running, remove **Collabora Online - Built-in CODE Server** app in the Nextcloud interface 
 
-or using command line:
-
-`sudo nextcloud.occ app:disable richdocumentscode`
+or enter the following command `sudo nextcloud.occ app:disable richdocumentscode` in the shell of your instance
 
 ----
 
