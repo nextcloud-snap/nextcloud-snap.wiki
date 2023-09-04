@@ -6,7 +6,7 @@
 
 > First of all, let's get you back up and running. Snaps were designed to have a robust upgrade story. In the case of the Nextcloud snap, every time it refreshes (updates), it takes a snapshot of the database and other version-specific things (not the raw data though, e.g. pictures and documents) and holds them alongside the old revision of the snap.
 
-    $ sudo snap revert nextcloud
+    sudo snap revert nextcloud
 
 > With that command, you should be back up and running right at the moment before the refresh happened.
 
@@ -32,24 +32,29 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 
 First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) to pinpoint which **third party app** is causing an issue. Then disable the app in the Nextcloud Apps interface. If your Nextcloud interface is not available or your Nextcloud is in "Maintenance mode", you can disable apps in the [management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line:
 
-  * list apps: ` $ sudo nextcloud.occ app:list `
-  * disable apps: ` $ sudo nextcloud.occ app:disable appname `
-  * remove apps:  ` $ sudo nextcloud.occ app:remove appname` 
+  * list apps: 
+     `sudo nextcloud.occ app:list`
+  * disable apps: 
+    `sudo nextcloud.occ app:disable appname`
+  * remove apps:
+    `sudo nextcloud.occ app:remove appname`
 
 **Known incompatible third party apps:**
 
 * [Recognize](https://apps.nextcloud.com/apps/recognize)
-  * `sudo nextcloud.occ app:disable recognize`
+    `sudo nextcloud.occ app:disable recognize`
+
 * [Collabora Online - Built-in CODE Server](https://apps.nextcloud.com/apps/richdocumentscode)
-  * `sudo nextcloud.occ app:disable richdocumentscode` 
+    `sudo nextcloud.occ app:disable richdocumentscode`
+
 * [Preview generator](https://apps.nextcloud.com/apps/previewgenerator)
-  * `sudo nextcloud.occ app:disable previewgenerator` 
+    `sudo nextcloud.occ app:disable previewgenerator`
 
 ----
 ## **Q: Nextcloud snap is in **maintenance mode**. What can I do?**
 
 Disable maintenance mode:
- `sudo nextcloud.occ maintenance:mode --off` 
+    sudo nextcloud.occ maintenance:mode --off
 
 ----
 ## **Q: Nextcloud-Office is not working in Nextcloud snap. What can I do?**
@@ -70,15 +75,27 @@ or enter the following command `sudo nextcloud.occ app:disable richdocumentscode
 
 [Managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
 
-`sudo nextcloud.occ background:cron`
+    sudo nextcloud.occ background:cron
+----
+## **Q: What permissions should external media have?**
 
+See [Snap confinement](https://snapcraft.io/docs/snap-confinement)
+
+[Removable media](https://github.com/nextcloud-snap/nextcloud-snap#removable-media) **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap!
+
+The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in /media or /mnt for data), you need to give the snap permission to access removable media by connecting that interface:
+
+```
+    sudo snap connect nextcloud:removable-media
+
+```
 ----
 
 ## **Q: How can I connect local or external media?**
 
 [Connect external media](https://github.com/nextcloud-snap/nextcloud-snap#removable-media)
 
-`$ sudo snap connect nextcloud:removable-media`
+    sudo snap connect nextcloud:removable-media
 
 ----
 
@@ -86,30 +103,7 @@ or enter the following command `sudo nextcloud.occ app:disable richdocumentscode
 
 [Connect to USB device](https://github.com/nextcloud-snap/nextcloud-snap#removable-media)
 
-`$ sudo snap connect nextcloud:removable-media`
-
-----
-
-## **Q: What permissions should external media have?**
-
-### Snap confinement in Nextcloud snap 
-
-[Snap confinement](https://snapcraft.io/docs/snap-confinement) is an **Ubuntu security feature**. This is the reason [Nextcloud-snap is not supported on non-**Ubuntu** distributions](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro). So unless you allow Nextcloud snap to **access** [**removable media**](https://github.com/nextcloud-snap/nextcloud-snap#removable-media) in `/mnt` or `/media` you will not be able to access any other directory outside of the confinement on **Ubuntu**, regardless of permissions. 
-
-> INFO: 
-> 
->This has nothing to do with permissions. It's not a permissions issue, it's a *confinement* issue. The Linux kernel won't allow the snap to touch your home directory or any other directory outside of the confinement
->
-
-### Connect removable media
-
-The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in /media or /mnt for data), you need to give the snap permission to access removable media by connecting that interface:
-
-```
-$ sudo snap connect nextcloud:removable-media
-
-```
-Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap!
+    sudo snap connect nextcloud:removable-media
 
 ----
 
