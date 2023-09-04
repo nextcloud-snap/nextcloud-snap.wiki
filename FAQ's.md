@@ -30,7 +30,7 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 
 > Some **third party apps** are incompatible with Nextcloud snap. We do not maintain these apps and thus we can't fix anything within them to make them work, nor do we have the manpower to do so. If you're having issues with a **third party app**, please log an issue against the app itself.
 
-First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) to pinpoint which **third party app** is causing an issue. Then disable the app in the Nextcloud Apps interface. If your Nextcloud interface is not available or your Nextcloud is in "Maintenance mode", you can disable apps in the [management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line:
+First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) to discover which **third party app** is causing an issue. Then disable the app in the Nextcloud Apps interface. If your Nextcloud interface is not available or your Nextcloud is in "Maintenance mode", you can disable apps in the [management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line:
 
   * list apps: 
      `sudo nextcloud.occ app:list`
