@@ -2,7 +2,7 @@
 
 ## **Q: Nextcloud snap stopped working after an update. What can I do?**
 
-[What to do if an update breaks my Nextcloud](https://github.com/nextcloud-snap/nextcloud-snap/wiki/What-do-I-do-if-an-update-breaks-Nextcloud%3F)
+See [What to do if an update breaks my Nextcloud](https://github.com/nextcloud-snap/nextcloud-snap/wiki/What-do-I-do-if-an-update-breaks-Nextcloud%3F)
 
 > First of all, let's get you back up and running. Snaps were designed to have a robust upgrade story. In the case of the Nextcloud snap, every time it refreshes (updates), it takes a snapshot of the database and other version-specific things (not the raw data though, e.g. pictures and documents) and holds them alongside the old revision of the snap.
 
@@ -49,13 +49,6 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 
 * [Preview generator](https://apps.nextcloud.com/apps/previewgenerator)
     `sudo nextcloud.occ app:disable previewgenerator`
-
-----
-## **Q: Nextcloud snap is in **maintenance mode**. What can I do?**
-
-Disable maintenance mode:
-    sudo nextcloud.occ maintenance:mode --off
-
 ----
 ## **Q: Nextcloud-Office is not working in Nextcloud snap. What can I do?**
 
@@ -70,10 +63,15 @@ To get Nextcloud snap back up and running, remove **Collabora Online - Built-in 
 or enter the following command `sudo nextcloud.occ app:disable richdocumentscode` in the shell of your instance
 
 ----
+## **Q: Nextcloud snap is in **maintenance mode**. What can I do?**
 
+Disable maintenance mode:
+
+    sudo nextcloud.occ maintenance:mode --off
+----
 ## **Q: Nextcloud snap `cron` fails after update. What can I do?**
 
-[Managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
+See [Managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
 
     sudo nextcloud.occ background:cron
 ----
@@ -93,7 +91,7 @@ The interface providing the ability to access removable media is not automatical
 
 ## **Q: How can I connect local or external media?**
 
-[Connect external media](https://github.com/nextcloud-snap/nextcloud-snap#removable-media)
+See [Connect external media](https://github.com/nextcloud-snap/nextcloud-snap#removable-media)
 
     sudo snap connect nextcloud:removable-media
 
@@ -101,7 +99,7 @@ The interface providing the ability to access removable media is not automatical
 
 ## **Q: How can I connect a USB media device?**
 
-[Connect to USB device](https://github.com/nextcloud-snap/nextcloud-snap#removable-media)
+See [Connect to USB device](https://github.com/nextcloud-snap/nextcloud-snap#removable-media)
 
     sudo snap connect nextcloud:removable-media
 
@@ -110,7 +108,7 @@ The interface providing the ability to access removable media is not automatical
 ## **Q: How can I set default phone region in Nextcloud snap?**
 ### How to set default phone region
 
-[Setting default phone region](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-default_phone_region)
+See [Setting default phone region](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-default_phone_region)
 
 ----
 ## **Q: How can I connect my home directory in Nextcloud snap?**
