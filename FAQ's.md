@@ -68,12 +68,28 @@ or enter the following command `sudo nextcloud.occ app:disable richdocumentscode
 
 ## **Q: Nextcloud snap `cron` fails after update. What can I do?**
 
+[Managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
+
 `sudo nextcloud.occ background:cron`
 
 ----
 
-## **Q: How to connect to local or external media?**
-## **Q: How to connect to USB media device?**
+## **Q: How can I connect local or external media?**
+
+[Connect external media](https://github.com/nextcloud-snap/nextcloud-snap#removable-media)
+
+`$ sudo snap connect nextcloud:removable-media`
+
+----
+
+## **Q: How can I connect a USB media device?**
+
+[Connect to USB device](https://github.com/nextcloud-snap/nextcloud-snap#removable-media)
+
+`$ sudo snap connect nextcloud:removable-media`
+
+----
+
 ## **Q: What permissions should external media have?**
 
 ### Snap confinement in Nextcloud snap 
@@ -105,7 +121,7 @@ Removable media **must** be mounted to either `/media` or `/mnt` as **root** wit
 ----
 ## **Q: How can I connect my home directory in Nextcloud snap?**
 
-See [snap confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap)
+See [snap confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap).
 
 In a self-hosted environment on **Ubuntu** where **SSH** is available on the local network, yet blocked externally (firewall/router), you can access any **local non-root** directory, such as your home directory by connecting to local server via SFTP using the [external storage app](https://docs.nextcloud.com/server/25/admin_manual/configuration_files/external_storage_configuration_gui.html#enabling-external-storage-support).
 
