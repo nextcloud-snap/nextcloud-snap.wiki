@@ -79,7 +79,7 @@ See [Managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managi
 
 See [Snap confinement](https://snapcraft.io/docs/snap-confinement)
 
-[Removable media](https://github.com/nextcloud-snap/nextcloud-snap#removable-media) **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap!
+[Removable media](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap#removable-media) **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap!
 
 The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in /media or /mnt for data), you need to give the snap permission to access removable media by connecting that interface:
 
@@ -91,7 +91,7 @@ The interface providing the ability to access removable media is not automatical
 
 ## **Q: How can I connect local or external media?**
 
-See [Connect external media](https://github.com/nextcloud-snap/nextcloud-snap#removable-media)
+See [Connect external media](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap#removable-media)
 
     sudo snap connect nextcloud:removable-media
 
@@ -99,7 +99,7 @@ See [Connect external media](https://github.com/nextcloud-snap/nextcloud-snap#re
 
 ## **Q: How can I connect a USB media device?**
 
-See [Connect to USB device](https://github.com/nextcloud-snap/nextcloud-snap#removable-media)
+See [Connect to USB device](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap#removable-media)
 
     sudo snap connect nextcloud:removable-media
 
