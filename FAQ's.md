@@ -35,7 +35,7 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
   * list apps: ` $ sudo nextcloud.occ app:list `
   * disable apps: ` $ sudo nextcloud.occ app:disable appname `
 
-Known incompatible third party apps:
+**Known incompatible third party apps:**
 
 * [Recognize](https://apps.nextcloud.com/apps/recognize)
 * [Collabora Online - Built-in CODE Server](https://apps.nextcloud.com/apps/richdocumentscode)
