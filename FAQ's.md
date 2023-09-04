@@ -24,6 +24,23 @@ It appears as though the themeing app works fine without the Imagik PHP module e
 The Nextcloud snap does not ship the Imagick PHP module as imagick is a security concern.
 
 > Imagick is a security concern, and as such isn't enabled on purpose. You see this warning if you enable the theming app, because the theming app uses it to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
+
+----
+## **Q: Nextcloud snap is not working because of third party app incompatibility. What can I do?**
+
+> Some third party apps are incompatible with Nextcloud snap. We do not maintain these apps and thus we can't fix anything within them to make them work, nor do we have the manpower to do so. If you're having issues with a third party app, please log an issue against the app itself.
+
+First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) to try and pinpoint which third party app is causing an issue. Then try to disable the app in the Nextcloud Apps interface. If this fails or the Nextcloud GUI is not available, you can disable apps in the [management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line:
+
+  * list apps: ` $ sudo nextcloud.occ app:list `
+  * disable apps: ` $ sudo nextcloud.occ app:disable appname `
+
+Known incompatible third party apps:
+
+* [Recognize](https://apps.nextcloud.com/apps/recognize)
+* [Collabora Online - Built-in CODE Server](https://apps.nextcloud.com/apps/richdocumentscode)
+
+
 ----
 ## **Q: Nextcloud-Office is not working in Nextcloud snap. What can I do?**
 
