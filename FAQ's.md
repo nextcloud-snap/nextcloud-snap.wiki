@@ -74,6 +74,7 @@ Disable maintenance mode:
 See [Managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
 
     sudo nextcloud.occ background:cron
+
 ----
 ## **Q: What permissions should external media have?**
 
@@ -83,10 +84,8 @@ See [Snap confinement](https://snapcraft.io/docs/snap-confinement)
 
 The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in /media or /mnt for data), you need to give the snap permission to access removable media by connecting that interface:
 
-```
     sudo snap connect nextcloud:removable-media
 
-```
 ----
 
 ## **Q: How can I connect local or external media?**
@@ -111,9 +110,14 @@ See [Connect to USB device](https://github.com/nextcloud-snap/nextcloud-snap/wik
 See [Setting default phone region](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-default_phone_region)
 
 ----
-## **Q: How can I connect my home directory in Nextcloud snap?**
 
-See [snap confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap).
+## **Q: Explain Snap confinement**
+
+[Snap confinement](https://snapcraft.io/docs/snap-confinement) is an Ubuntu security feature. This is the reason [Nextcloud snap is not supported on non-Ubuntu distributions](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro). So unless you allow the Nextcloud snap to access [removable media](https://github.com/nextcloud-snap/nextcloud-snap#removable-media) in `/mnt` or `/media` you will not be able to access any other directory outside of the confinement on Ubuntu.
+
+----
+
+## **Q How can I connect my home directory in Nextcloud snap?
 
 In a self-hosted environment on **Ubuntu** where **SSH** is available on the local network, yet blocked externally (firewall/router), you can access any **local non-root** directory, such as your home directory by connecting to local server via SFTP using the [external storage app](https://docs.nextcloud.com/server/25/admin_manual/configuration_files/external_storage_configuration_gui.html#enabling-external-storage-support).
 
