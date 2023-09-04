@@ -54,6 +54,25 @@ $ sudo nextcloud.occ app:update appname
 $ sudo nextcloud.occ app:update --all
 ```
 
+### Further app functions:
+```
+      app:disable
+      app:enable
+      app:getpath
+      app:install
+      app:list
+      app:remove
+      app:update
+      config:app:delete
+      config:app:get
+      config:app:set
+      files:scan-app-data
+      files_external:applicable
+      integrity:check-app
+      integrity:sign-app
+      user:add-app-password
+```
+
 ### Reset user password
 ```
 $ nextcloud.occ user:resetpassword USERNAME
