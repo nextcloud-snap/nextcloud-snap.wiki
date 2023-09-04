@@ -38,8 +38,15 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 **Known incompatible third party apps:**
 
 * [Recognize](https://apps.nextcloud.com/apps/recognize)
+  * `sudo nextcloud.occ app:disable recognize`
 * [Collabora Online - Built-in CODE Server](https://apps.nextcloud.com/apps/richdocumentscode)
+  * `sudo nextcloud.occ app:disable richdocumentscode` 
 
+----
+## **Q: Nextcloud snap is in **maintenance mode**. What can I do?**
+
+Disable maintenance mode:
+ `sudo nextcloud.occ maintenance:mode --off` 
 
 ----
 ## **Q: Nextcloud-Office is not working in Nextcloud snap. What can I do?**
