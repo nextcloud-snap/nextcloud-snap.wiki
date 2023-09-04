@@ -42,6 +42,8 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
   * `sudo nextcloud.occ app:disable recognize`
 * [Collabora Online - Built-in CODE Server](https://apps.nextcloud.com/apps/richdocumentscode)
   * `sudo nextcloud.occ app:disable richdocumentscode` 
+* [Preview generator](https://apps.nextcloud.com/apps/previewgenerator)
+  * `sudo nextcloud.occ app:disable previewgenerator` 
 
 ----
 ## **Q: Nextcloud snap is in **maintenance mode**. What can I do?**
