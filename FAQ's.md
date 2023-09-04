@@ -34,6 +34,7 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 
   * list apps: ` $ sudo nextcloud.occ app:list `
   * disable apps: ` $ sudo nextcloud.occ app:disable appname `
+  * remove apps:  ` $ sudo nextcloud.occ app:remove appname` 
 
 **Known incompatible third party apps:**
 
