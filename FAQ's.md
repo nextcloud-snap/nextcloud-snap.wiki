@@ -49,6 +49,8 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 
 * [Preview generator](https://apps.nextcloud.com/apps/previewgenerator)
     `sudo nextcloud.occ app:disable previewgenerator`
+
+* [Memories](https://apps.nextcloud.com/apps/memories)
 ----
 ## **Q: Nextcloud-Office is not working in Nextcloud snap. What can I do?**
 
