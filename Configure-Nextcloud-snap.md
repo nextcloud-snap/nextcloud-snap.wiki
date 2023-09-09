@@ -102,7 +102,7 @@ Setting FQDN (fully qualified domain name) is required on some hosted VM's but o
   - issue command `$ hostnamectl set-hostname NEW-HOSTNAME`
 
 * Set FQDN: 
-  - edit `/etc/hosts` in Nextcloud snap VM or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
+  - edit `/etc/hosts` in VM or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
 ```
 127.0.0.1       localhost
 127.0.1.1       your.domain.xyz hostname
