@@ -6,7 +6,7 @@ We try to automate as much of our release management process as possible, but th
 
 Our release management process relies heavily on the following systems:
 
-- **Launchpad**: The snap builder
+- [**Launchpad**](https://launchpad.net/nextcloud-snap): The snap builder
   - A number of snap packages are setup in Launchpad to build if its underlying git branch changes
 - **GitHub Actions**: Our CI system
   - Runs tests against each pull request
