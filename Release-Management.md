@@ -43,7 +43,7 @@ Nothing more is generally done with the snap once it reaches this point.
 1. Maintainer merges master back into develop
 1. GitHub Actions syncs the merge commit from GitHub's `develop` branch over to [Launchpad's `develop` branch](https://code.launchpad.net/~nextcloud-snap-dev/nextcloud-snap/+git/nextcloud-snap/+ref/develop)
 1. Launchpad, with a delay of up to 15 minutes, notices that change and triggers a build of [Launchpad's nextcloud-beta snap](https://launchpad.net/~nextcloud-snap-dev/+snap/nextcloud-beta).
-1. Once that snap is complete, it is automatically released to the store into the `latest/beta` channel, making it so `latest/beta` and `latest/candidate` may very well contain the same snap (unless more changes happened on develop).
+1. Once that snap is complete, it is automatically released to the store into the `latest/beta` channel, making it so `latest/beta` and `latest/candidate` may very well contain the same snap (unless more changes happened on develop in the meantime).
 
 Once the snap reaches this point, it must be manually tested and verified. Once the maintainer is happy with it, it can be promoted to the stable channel:
 
