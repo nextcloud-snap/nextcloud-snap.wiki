@@ -57,3 +57,21 @@ Finally, now that it's released, we can close both `latest/candidate`:
     $ snapcraft close nextcloud candidate
 
 Close `latest/beta` as well if it's containing the same version as `latest/candidate`.
+
+# Development flow against version-specific branches
+
+For this example, let's assume we want to make a change specifically to v26.
+
+1. User makes pull request to `26`
+1. GitHub Actions runs various tests against it
+1. Maintainers review it, give their +1
+1. Maintainer merges it once two +1s are given
+1. GitHub Actions syncs the merge commit from GitHub's `2` branch over to [Launchpad's `26` branch](https://code.launchpad.net/~nextcloud-snap-dev/nextcloud-snap/+git/nextcloud-snap/+ref/26)
+1. Launchpad, with a delay of up to 15 minutes, notices that change and triggers a build of [Launchpad's nextcloud-26 snap](https://launchpad.net/~nextcloud-snap-dev/+snap/nextcloud-26).
+1. Once that snap is complete, it is automatically released to the store into the `26/beta` channel.
+
+If this wasn't intended to be a release, nothing more is done with the snap at this point. If it WAS intended to be a release, then like master it must be manually tested and verified. Once the maintainer is happy with it, it can be promoted to the `26/stable` channel:
+
+    $ snapcraft promote nextcloud --from-channel=26/beta --to-channel=26/stable
+
+**BE CAREFUL:** There are no guardrails preventing you from accidentally releasing this into `latest/stable`, or the `stable` branch of another major version. Check your typing.
