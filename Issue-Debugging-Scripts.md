@@ -64,10 +64,6 @@ sudo tail -n 200 /var/snap/nextcloud/current/logs/redis.log
 echo "\`\`\`"
 end_section
 
-start_section "mDNS Publisher"
-print_info "mdns-publisher"
-end_section
-
 start_section "Certificate Renewer"
 print_info "renew-certs"
 end_section
