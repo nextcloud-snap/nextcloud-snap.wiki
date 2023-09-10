@@ -76,4 +76,8 @@ If this wasn't intended to be a release, nothing more is done with the snap at t
 
     $ snapcraft promote nextcloud --from-channel=26/beta --to-channel=26/stable
 
-**BE CAREFUL:** There are no guardrails preventing you from accidentally releasing this into `latest/stable`, or the `stable` branch of another major version. Check your typing.
+**BE CAREFUL:** There are no guardrails preventing you from accidentally releasing this into `latest/stable`, or the `stable` branch of another major version. Check your typing. You might consider running `snapcraft status nextcloud` first, so you have a full revision map. Then, if you release to the wrong channel, you can fix it by taking a look at the revision map and re-releasing those proper revisions piecemeal, e.g.:
+
+    $ snapcraft release nextcloud <old revision> latest/stable
+
+Keep in mind that each architecture is its own revision, so you'll need to do this 5 times.
