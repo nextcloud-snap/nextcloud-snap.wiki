@@ -36,8 +36,8 @@ Nothing more is generally done with the snap once it reaches this point.
 1. GitHub Actions runs various tests against it
 1. Maintainers review it, give their +1
 1. Maintainer merges it once two +1s are given
-1. GitHub Actions syncs the merge commit from GitHub's `master` branch over to [Launchpad's `master` branch](https://code.launchpad.net/~nextcloud-snap-dev/nextcloud-snap/+git/nextcloud-snap/+ref/master)
 1. Maintainer quickly creates an annotated tag of the merge commit
+1. GitHub Actions syncs the merge commit (and tag) from GitHub's `master` branch over to [Launchpad's `master` branch](https://code.launchpad.net/~nextcloud-snap-dev/nextcloud-snap/+git/nextcloud-snap/+ref/master)
 1. Launchpad, with a delay of up to 15 minutes, notices that change (and tag) and triggers a build of [Launchpad's nextcloud snap](https://launchpad.net/~nextcloud-snap-dev/+snap/nextcloud).
 1. Once that snap is complete, it is automatically released to the store into the `latest/candidate` channel.
 1. Maintainer merges master back into develop
@@ -67,8 +67,8 @@ For this example, let's assume we want to make a change specifically to v26.
 1. GitHub Actions runs various tests against it
 1. Maintainers review it, give their +1
 1. Maintainer merges it once two +1s are given
-1. GitHub Actions syncs the merge commit from GitHub's `2` branch over to [Launchpad's `26` branch](https://code.launchpad.net/~nextcloud-snap-dev/nextcloud-snap/+git/nextcloud-snap/+ref/26)
 1. If this is intended to be a release, the maintainer must quickly create an annotated tag of the merge commit
+1. GitHub Actions syncs the merge commit (and tag, if any) from GitHub's `26` branch over to [Launchpad's `26` branch](https://code.launchpad.net/~nextcloud-snap-dev/nextcloud-snap/+git/nextcloud-snap/+ref/26)
 1. Launchpad, with a delay of up to 15 minutes, notices that change (and tag, if any) and triggers a build of [Launchpad's nextcloud-26 snap](https://launchpad.net/~nextcloud-snap-dev/+snap/nextcloud-26).
 1. Once that snap is complete, it is automatically released to the store into the `26/beta` channel.
 
