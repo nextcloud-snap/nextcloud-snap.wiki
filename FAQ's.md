@@ -43,6 +43,8 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 
 * [Recognize](https://apps.nextcloud.com/apps/recognize)
     `sudo nextcloud.occ app:disable recognize`
+   * **Workaround**: Recognize needs to be reconfigured after an Upgrade, because the Path to `node.js` is reset by the app.
+     The admin would need to configure the path to be `/var/snap/nextcloud/current/nextcloud/extra-apps/recognize/bin/node`
 
 * [Collabora Online - Built-in CODE Server](https://apps.nextcloud.com/apps/richdocumentscode)
     `sudo nextcloud.occ app:disable richdocumentscode`
