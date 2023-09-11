@@ -8,7 +8,7 @@ See [What to do if an update breaks my Nextcloud](https://github.com/nextcloud-s
 
     sudo snap revert nextcloud
 
-> With that command, you should be back up and running right at the moment before the refresh happened.
+With that command, you should be back up and running right at the moment before the refresh happened.
 
 ----
 
