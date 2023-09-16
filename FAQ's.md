@@ -33,11 +33,17 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) to discover which **third party app** is causing an issue. Then disable the app in the Nextcloud Apps interface. If your Nextcloud interface is not available or your Nextcloud is in "Maintenance mode", you can disable apps in the [management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line:
 
   * list apps: 
-     `sudo nextcloud.occ app:list`
+```
+   sudo nextcloud.occ app:list
+```
   * disable apps: 
-    `sudo nextcloud.occ app:disable appname`
+```
+   sudo nextcloud.occ app:disable appname
+```
   * remove apps:
-    `sudo nextcloud.occ app:remove appname`
+```   
+   sudo nextcloud.occ app:remove appname
+```
 
 **Known incompatible third party apps:**
 
@@ -48,6 +54,7 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 
 * [Collabora Online - Built-in CODE Server](https://apps.nextcloud.com/apps/richdocumentscode)
     `sudo nextcloud.occ app:disable richdocumentscode`
+  * Typical error in [log](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) `"exception":{"Exception":"GuzzleHttp\\Exception\\ConnectException"`
 
 * [Preview generator](https://apps.nextcloud.com/apps/previewgenerator)
     `sudo nextcloud.occ app:disable previewgenerator`
@@ -56,15 +63,33 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 ----
 ## **Q: Nextcloud-Office is not working in Nextcloud snap. What can I do?**
 
-**Collabora Online - Built-in CODE Server** is a **third party app** needed for editing Nextcloud-Office documents online and is incompatible with Nextcloud snap. We do not recommend installing third party apps in Nextcloud snap. See [Nextcloud initialisation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#recommended-apps). 
+**Collabora Online - Built-in CODE Server** is a **third party app** needed for editing Nextcloud-Office documents online and is incompatible with Nextcloud snap.
 
-The following lines will appear in the log and in some cases Nextcloud snap may stop working all together:
+> Some **third party apps** are incompatible with Nextcloud snap. We do not maintain these apps and thus we can't fix anything within them to make them work, nor do we have the manpower to do so. If you're having issues with a **third party app**, please log an issue against the app itself.
 
-![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/a11c287b-9f3c-442a-bd10-23926c4c6f93)
+First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) to discover references to `richdocumentscode` or `collabora` which is causing an issue. Then disable the app in the Nextcloud Apps interface. If your Nextcloud interface is not available or your Nextcloud is in "Maintenance mode", you can disable apps in the [management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line:
 
-To get Nextcloud snap back up and running, remove **Collabora Online - Built-in CODE Server** app in the Nextcloud interface 
+  * list apps: 
+```
+   sudo nextcloud.occ app:list
+```
+  * disable apps: 
+```
+   sudo nextcloud.occ app:disable appname
+```
+  * remove apps:
+```   
+   sudo nextcloud.occ app:remove appname
+```
 
-or enter the following command `sudo nextcloud.occ app:disable richdocumentscode` in the shell of your instance
+The following lines may appear in the [log](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) referring to an error in `richdocumentscode` and/or `collabora` and in some cases Nextcloud snap may stop working all together with an exception:
+```
+"exception":{"Exception":"GuzzleHttp\\Exception\\ConnectException"
+```
+To get Nextcloud snap back up and running, remove **Collabora Online - Built-in CODE Server** app in the Nextcloud interface or enter the following command in the shell of your instance:
+```
+`sudo nextcloud.occ app:disable richdocumentscode`
+```
 
 ----
 ## **Q: Nextcloud snap is in **maintenance mode**. What can I do?**
