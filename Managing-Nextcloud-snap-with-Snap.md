@@ -139,7 +139,7 @@ sudo snap forget "snapshot-ID"
 
 ## Snap retention
 
-Use Snap option `refresh.retain` to set the maximum number of a Snap revisions stored by the system **after** the next refresh:
+Use snap option `refresh.retain` to set the maximum number of a snap revisions stored by the system **after** the next refresh:
 
 Value = Number of revesions retained
 ```
@@ -148,7 +148,7 @@ sudo snap set system refresh.retain=2
 ----
 
 # Remove Nextcloud snap from host
-This will remove Nextcloud-snap from your system but will create a revision 
+This will remove Nextcloud snap from your system but will create a snapshot 
 ```
 sudo snap remove nextcloud
 ```
@@ -159,15 +159,15 @@ This will completely remove Nextcloud snap including revisions
 sudo snap remove --purge nextcloud
 ```
 ----
-# Remove Snap from host
+# Remove snapd from host
 
 **WARNING!!** 
 
-Be sure you want to remove Snap
+Be sure you want to remove snapd completely
 
-**This is final! All Snaps, revisions, backups and settings will be removed** 
+**This is final! All snaps, revisions, backups and settings will be removed** 
 
-This will completely remove Snap including all installed enabled/disabled Snaps and all revisions from your system 
+This will completely remove snapd including all installed enabled/disabled snaps and all revisions from your system 
 ```
 sudo apt remove snapd
 ```
