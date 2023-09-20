@@ -112,14 +112,14 @@ or defined [channel](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Relea
 ![grafik](https://user-images.githubusercontent.com/54933878/235142637-6aecf2d1-52eb-44b8-a934-797f59a1231e.png)
 
 
-## Backup Nextcloud snap using Snap snapshots
+## Backup Nextcloud snap using snap snapshots
 
 * `sudo snap stop nextcloud`
 * `sudo snap save nextcloud`
 * `sudo snap start nextcloud`
 * find snapshot (`*.zip`) in `/var/lib/snapd/snapshots` and copy/move to backup media
 
-## Restore Nextcloud snap using Snap snapshots 
+## Restore Nextcloud snap using snap snapshots 
 
 * when moving to new device, be sure to install Nextcloud snap first
 * snap restore replaces previous installation incl. certs, DB and data
@@ -131,8 +131,8 @@ or defined [channel](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Relea
 
 3\. issue command `sudo snap restore "snapshot-ID"`
 
-## Remove Snap snapshot
-Remove Snap snapshot
+## Remove snap snapshot
+
 ```
 sudo snap forget "snapshot-ID"
 ```
@@ -141,7 +141,7 @@ sudo snap forget "snapshot-ID"
 
 Use snap option `refresh.retain` to set the maximum number of a snap revisions stored by the system **after** the next refresh:
 
-Value = Number of revesions retained
+Value = Number of revisions retained
 ```
 sudo snap set system refresh.retain=2
 ```
