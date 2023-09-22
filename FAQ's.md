@@ -53,7 +53,7 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
    * **Workaroud**: uninstall Recognize app before an update and reinstall after update -- if the Snap will not start after update, [revert](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#revert-nextcloud-snap) and remove Recognize, then [update manually](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#update-nextcloud-snap) and reinstall Recognize
 
 * [Collabora Online - Built-in CODE Server](https://apps.nextcloud.com/apps/richdocumentscode)
-    `sudo nextcloud.occ app:disable richdocumentscode`
+    `sudo nextcloud.occ app:disable richdocumentscode` and ``sudo nextcloud.occ app:disable richdocuments`
   * Typical error in [log](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) `"exception":{"Exception":"GuzzleHttp\\Exception\\ConnectException"`
 
 * [Preview generator](https://apps.nextcloud.com/apps/previewgenerator)
