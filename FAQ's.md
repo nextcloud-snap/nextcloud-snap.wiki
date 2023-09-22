@@ -53,24 +53,24 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
    * **Workaroud**: uninstall Recognize app before an update and reinstall after update -- if the Snap will not start after update, [revert](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#revert-nextcloud-snap) and remove Recognize, then [update manually](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#update-nextcloud-snap) and reinstall Recognize
 
 * [Collabora Online - Built-in CODE Server](https://apps.nextcloud.com/apps/richdocumentscode)
-   * `sudo nextcloud.occ app:disable richdocumentscode` 
-and 
-   *`sudo nextcloud.occ app:disable richdocuments`
 
-  * Typical error in [log](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) `"exception":{"Exception":"GuzzleHttp\\Exception\\ConnectException"`
+   * Remove **richdocumentscode** `sudo nextcloud.occ app:disable richdocumentscode`
+
+   * Remove **richdocumernts** `sudo nextcloud.occ app:disable richdocuments `
 
 * [Preview generator](https://apps.nextcloud.com/apps/previewgenerator)
-    `sudo nextcloud.occ app:disable previewgenerator`
+  * Remove **previewgenerator**  `sudo nextcloud.occ app:disable previewgenerator`
 
 * [Memories](https://apps.nextcloud.com/apps/memories)
+  * Remove **memories**  `sudo nextcloud.occ app:disable memories`
 ----
 ## **Q: Nextcloud-Office is not working in Nextcloud snap. What can I do?**
 
-**Collabora Online - Built-in CODE Server** is a **third party app** needed for editing Nextcloud-Office documents online and is incompatible with Nextcloud snap.
+**Collabora Online - Built-in CODE Server** is a **third party app** needed for editing **Nextcloud-Office** documents online and are incompatible with Nextcloud snap.
 
 > Some **third party apps** are incompatible with Nextcloud snap. We do not maintain these apps and thus we can't fix anything within them to make them work, nor do we have the manpower to do so. If you're having issues with a **third party app**, please log an issue against the app itself.
 
-First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) to discover references to `richdocumentscode` or `collabora` which is causing an issue. Then disable the app in the Nextcloud Apps interface. If your Nextcloud interface is not available or your Nextcloud is in "Maintenance mode", you can disable apps in the [management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line:
+First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) to discover references to `richdocumentscode` or `richdocuments` which is causing an issue. Then disable the app in the Nextcloud Apps interface. If your Nextcloud interface is not available or your Nextcloud is in "Maintenance mode", you can disable apps in the [management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line:
 
   * list apps: 
 ```
@@ -85,13 +85,17 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
    sudo nextcloud.occ app:remove appname
 ```
 
-The following lines may appear in the [log](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) referring to an error in `richdocumentscode` and/or `collabora` and in some cases Nextcloud snap may stop working all together with an exception:
+The following lines may appear in the [log](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) referring to an error in `richdocumentscode` and/or `richdocuments` and in some cases Nextcloud snap may stop working all together with an exception:
 ```
 "exception":{"Exception":"GuzzleHttp\\Exception\\ConnectException"
 ```
-To get Nextcloud snap back up and running, remove **Collabora Online - Built-in CODE Server** app in the Nextcloud interface or enter the following command in the shell of your instance:
+To get Nextcloud snap back up and running, remove **Nextcloud office** and **Collabora Online - Built-in CODE Server** app in the Nextcloud interface or enter the following command in the shell of your instance:
 ```
-`sudo nextcloud.occ app:disable richdocumentscode`
+sudo nextcloud.occ app:disable richdocumentscode
+```
+and
+```
+sudo nextcloud.occ app:disable richdocuments 
 ```
 
 ----
