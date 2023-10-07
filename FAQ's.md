@@ -66,15 +66,7 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 ----
 ## **Q: Nextcloud-Office is not working in Nextcloud snap. What can I do?**
 
-**Collabora Online - Built-in CODE Server** is a **third party app** needed for editing **Nextcloud-Office** documents online and are incompatible with Nextcloud snap.
-
-> Some **third party apps** are incompatible with Nextcloud snap. We do not maintain these apps and thus we can't fix anything within them to make them work, nor do we have the manpower to do so. If you're having issues with a **third party app**, please log an issue against the app itself.
-
-First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) to discover references to `richdocumentscode` or `richdocuments` which is causing an issue. Then disable the apps in the Nextcloud Apps interface. If your Nextcloud interface is not available or your Nextcloud is in "Maintenance mode", you can disable apps in the [management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line, see above.
-
-The following lines may appear in the [log](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) referring to an error in `richdocumentscode` and/or `richdocuments` and in some cases Nextcloud snap may stop working all together with an exception:
-```
-"exception":{"Exception":"GuzzleHttp\\Exception\\ConnectException"
+* [**Configure CODE & Nextcloud Office**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
 ```
 To get Nextcloud snap back up and running, remove **Nextcloud office** and **Collabora Online - Built-in CODE Server** apps in the Nextcloud interface or enter the following command in the shell of your instance:
 
