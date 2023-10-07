@@ -4,7 +4,7 @@
 
  2. **Set Hosts**: `/etc/hosts = localhost`
 
- 3. **Set config-php**: `config.php = 'overwrite.cli.url' => 'https://your.sexy.domain.com',`
+ 3. **Set [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)**: `config.php = 'overwrite.cli.url' => 'https://your.sexy.domain.com',`
 
  4. **Configure CODE & Office**:
   * 4.1  `sudo nextcloud.occ app:disable richdocumentscode`
