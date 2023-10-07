@@ -66,8 +66,8 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 ----
 ## **Q: Nextcloud-Office is not working in Nextcloud snap. What can I do?**
 
-* [**Configure CODE & Nextcloud Office**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
-```
+[**Configure CODE & Nextcloud Office**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
+
 To get Nextcloud snap back up and running, remove **Nextcloud office** and **Collabora Online - Built-in CODE Server** apps in the Nextcloud interface or enter the following command in the shell of your instance:
 
 * Remove **richdocumentscode** 
