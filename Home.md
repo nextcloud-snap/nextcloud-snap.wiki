@@ -35,6 +35,8 @@
 
 * [**Change data directory**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
 
+* [**Configure CODE & Nextcloud Office**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap#configure-code-and-nextcloud-office-on-nextcloud-snap)
+
 
 ----
 
