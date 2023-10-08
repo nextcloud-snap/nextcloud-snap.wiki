@@ -53,7 +53,7 @@ You should get a green check if you've followed the above sequence.
 
 ... double check steps **1** to **3**
 
-There also seems to be an upstream issue with arm64 devices. Keep tracking here and help providing your system and setup information here: https://github.com/CollaboraOnline/richdocumentscode/issues/226
+There also seems to be an upstream issue with **arm64** devices. Keep tracking here and help providing your system and setup information here: https://github.com/CollaboraOnline/richdocumentscode/issues/226
 
 ----
 
