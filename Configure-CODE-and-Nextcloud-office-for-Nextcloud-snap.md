@@ -28,7 +28,7 @@ ff02::2 ip6-allrouters
 'overwrite.cli.url' => 'https://your.sexy.domain.com',
 ```
 
- 4. **Configure CODE & Office**:
+ 4. **Configure CODE & Office**: \
 This step is required in case Nextcloud Office already were already enabled once to ensure that Nextckoud Office the new configuration.
 
   * 4.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode`
