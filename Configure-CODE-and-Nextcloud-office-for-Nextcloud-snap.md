@@ -1,4 +1,4 @@
-# Configure CODE and Nextcloud office on Nextcloud snap
+# Configure Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap
 
  1. **Install missing packages on Host**:   `sudo apt install fontconfig glibc-source`
 
