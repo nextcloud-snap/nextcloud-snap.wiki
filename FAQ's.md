@@ -52,12 +52,6 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
    * **INFO**: Recognize app path to `node.js` is reset by the app after an Nextcloud snap update. The admin would need to configure the path to be `/var/snap/nextcloud/current/nextcloud/extra-apps/recognize/bin/node`.
    * **Workaroud**: uninstall Recognize app before an update and reinstall after update -- if the Snap will not start after update, [revert](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#revert-nextcloud-snap) and remove Recognize, then [update manually](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#update-nextcloud-snap) and reinstall Recognize
 
-* [Collabora Online - Built-in CODE Server](https://apps.nextcloud.com/apps/richdocumentscode)
-   * **INFO**: Ensure you have [all required libraries](https://github.com/CollaboraOnline/richdocumentscode#system-requirements) installed: `sudo apt-get update && sudo apt-get install fontconfig glibc-source -y`
-   * If this doesn't work:
-      * Remove **richdocumentscode** `sudo nextcloud.occ app:disable richdocumentscode`
-      * Remove **richdocumernts** `sudo nextcloud.occ app:disable richdocuments `
-
 * [Preview generator](https://apps.nextcloud.com/apps/previewgenerator)
   * Remove **previewgenerator**  `sudo nextcloud.occ app:disable previewgenerator`
 
