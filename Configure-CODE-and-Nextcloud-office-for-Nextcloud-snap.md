@@ -14,7 +14,6 @@ ff00::0 ip6-mcastprefix
 ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ```
-
  3. **Set [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)**: `config.php = 'overwrite.cli.url' => 'https://your.sexy.domain.com',`
 
  4. **Configure CODE & Office**:
