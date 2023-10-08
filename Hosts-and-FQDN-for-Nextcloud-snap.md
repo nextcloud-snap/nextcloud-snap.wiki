@@ -1,6 +1,6 @@
 ## FQDN for Nextcloud snap, VM or container
 
-Setting FQDN (fully qualified domain name) is required on some hosted VM's but optional on self-hosted VM's and **best practise**. Some folks have noticed quicker site response and fewer warnings in the log.
+Setting FQDN (fully qualified domain name) may be required on some hosted VM's but **optional** on self-hosted VM's and **best practise**. Some folks have noticed quicker site response and fewer warnings in the log. When using local DNS or reverse proxy, setting fully qualified domain name is not required.
 
 * Discover hostname: 
   - issue command `$ hostnamectl` or `$ hostname`
