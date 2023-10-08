@@ -19,7 +19,7 @@ With that command, you should be back up and running right at the moment before 
 This warning is **only** a warning. It appears when the themeing app is activated in Nextcloud snap. 
 It appears as though the themeing app works fine without the Imagik PHP module enabled, but this may differ from system to system.
 
-![grafik](https://user-images.githubusercontent.com/54933878/222382272-e264ee39-f632-464a-a112-1d4d2f816afa.png)
+<img src="https://user-images.githubusercontent.com/54933878/222382272-e264ee39-f632-464a-a112-1d4d2f816afa.png" width=50% height=50%>
 
 The Nextcloud snap does not ship the Imagick PHP module as imagick is a security concern.
 
@@ -105,7 +105,6 @@ See [Connect to USB device](https://github.com/nextcloud-snap/nextcloud-snap/wik
 ----
 
 ## **Q: How can I set default phone region in Nextcloud snap?**
-### How to set default phone region
 
 See [Setting default phone region](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-default_phone_region)
 
@@ -121,7 +120,7 @@ See [Setting default phone region](https://github.com/nextcloud-snap/nextcloud-s
 
 In a self-hosted environment on **Ubuntu** where **SSH** is available on the local network, yet blocked externally (firewall/router), you can access any **local non-root** directory, such as your home directory by connecting to local server via SFTP using the [external storage app](https://docs.nextcloud.com/server/25/admin_manual/configuration_files/external_storage_configuration_gui.html#enabling-external-storage-support).
 
-![grafik](https://user-images.githubusercontent.com/54933878/218519969-ff6ae69f-1f29-4f2a-b1c7-a5429cebdac1.png)
+<img src="https://user-images.githubusercontent.com/54933878/218519969-ff6ae69f-1f29-4f2a-b1c7-a5429cebdac1.png" width=50% height=50%>
 
 ----
 
