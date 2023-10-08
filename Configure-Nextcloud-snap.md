@@ -91,30 +91,6 @@ Set trusted domains (iterating values 0, 1, 2...):
 
 See [Nextcloud snap `config.php` configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) for more information.
 
-## FQDN for Nextcloud snap, VM or container
-
-Setting FQDN (fully qualified domain name) is required on some hosted VM's but optional on self-hosted VM's and **best practise**. Some folks have noticed quicker site response and fewer warnings in the log.
-
-* Discover hostname: 
-  - issue command `$ hostnamectl` or `$ hostname`
-
-* Set or change hostname: 
-  - issue command `$ hostnamectl set-hostname NEW-HOSTNAME`
-
-* Set FQDN: 
-  - edit `/etc/hosts` in VM or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
-```
-127.0.0.1       localhost
-127.0.1.1       your.domain.xyz hostname
-
-## The following lines are desirable for IPv6 capable hosts
-::1     ip6-localhost ip6-loopback
-fe00::0 ip6-localnet
-ff00::0 ip6-mcastprefix
-ff02::1 ip6-allnodes
-ff02::2 ip6-allrouters
-```
-
 ## Configuration options
 
 * [Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
