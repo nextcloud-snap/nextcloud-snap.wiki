@@ -26,15 +26,18 @@ ff02::2 ip6-allrouters
 'overwrite.cli.url' => 'https://your.domain.com',
 ```
 
- **4. Configure CODE & Office**: \
+**4. Set truested proxy**
+For the case your Nextcloud snap is behind a reverse proxy, then you need to [follow this steps to set it as trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies).
+
+ **5. Configure CODE & Office**: \
 These steps (in sequence) are required to reconfigure/reset and configure CODE & Nextcloud office on Nextcloud snap.
 
-  * 4.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode`
-  * 4.2 **disable Office**: `sudo nextcloud.occ app:disable richdocuments`
-  * 4.3 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
-  * 4.4 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
-  * 4.5 **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
-  * 4.6 **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode`
+  * 5.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode`
+  * 5.2 **disable Office**: `sudo nextcloud.occ app:disable richdocuments`
+  * 5.3 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
+  * 5.4 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
+  * 5.5 **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
+  * 5.6 **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode`
 
 You should get a green check if you've followed the above sequence. 
 
