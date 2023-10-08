@@ -1,7 +1,7 @@
 # Configure Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap
 
-> The following configuration was tested on a fresh Ubuntu Server 22.04 LTS considering two scenarios:
-> - The Nextcloud Server handles SSL itself and is accessed directly via https and port forwarding. No proxy server is in-between.
+> The following configuration was tested on a fresh Ubuntu Server 22.04 LTS and Nextcloud snap `latest/stable` considering two scenarios:
+> - The Nextcloud Server handles SSL itself and is accessed directly via https and port forwarding without a reverse proxy or local DNS.
 > - The Nextcloud Server is behind a reverse proxy which handles SSL and redirects only http to the Nextcloud Sever.
 
 > Steps 1 to 3 are best practice for a Nextcloud Server matching the scenarios above and will help improve performance for Nextcloud itself and Nextcloud Apps, while Nextcloud Office is an App example.
@@ -29,7 +29,7 @@ ff02::2 ip6-allrouters
 ```
 
  4. **Configure CODE & Office**: \
-These steps (in below sequence) are required to reset a previous Nextcloud Office setup and ensures a fresh/new Nextcloud Office configuration.
+These steps (in sequence) are required to reset a previous configuration to ensure a fresh/new Nextcloud Office setup.
 
   * 4.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode`
   * 4.2 **disable Office**: `sudo nextcloud.occ app:disable richdocuments`
