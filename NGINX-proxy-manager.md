@@ -5,7 +5,11 @@ This setup will assume that SSL termination and certificate management is handle
 
 The Nextcloud snap certificate renewal service may be [disabled](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-services#disable-nextcloud-snap-service) (optional). 
 
-Stop and Disable certificate renewal service:
+* Stop and disable encryption:
+
+`sudo nextcloud.disable-https lets-encrypt`
+
+* Stop and disable certificate renewal service:
 
 `sudo snap stop --disable nextcloud.renew-certs`
 
