@@ -29,7 +29,7 @@ ff02::2 ip6-allrouters
 ```
 
  4. **Configure CODE & Office**: \
-This step is required in case Nextcloud Office already were already enabled once to ensure that Nextckoud Office the new configuration.
+These steps (in below sequence) are required to reset a previous Nextcloud Office setup and ensures a fresh/new Nextcloud Office configuration.
 
   * 4.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode`
   * 4.2 **disable Office**: `sudo nextcloud.occ app:disable richdocuments`
