@@ -1,8 +1,8 @@
 # Configure Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap
 
 > The following configuration was tested on a fresh Ubuntu Server 22.04 LTS and Nextcloud snap `latest/stable` considering two scenarios:
-> - The Nextcloud Server handles SSL itself and is accessed directly via https and port forwarding without a reverse proxy or local DNS.
-> - The Nextcloud Server is behind a reverse proxy which handles SSL and redirects only http to the Nextcloud Sever.
+> - The Nextcloud snap handles SSL itself and is accessed directly via https and port forwarding without a reverse proxy or local DNS.
+> - The Nextcloud snap is behind a reverse proxy which handles SSL and redirects only http to the Nextcloud snap.
 
 > Steps 1 to 3 are best practice for a Nextcloud Server matching the scenarios above and will help improve performance for Nextcloud itself and Nextcloud apps, while Nextcloud Office is an app example.
 
