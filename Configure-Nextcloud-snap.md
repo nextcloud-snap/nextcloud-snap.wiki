@@ -91,6 +91,10 @@ Set trusted domains (iterating values 0, 1, 2...):
 
 See [Nextcloud snap `config.php` configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) for more information.
 
+## Configure Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap
+
+See [Built-in CODE Server and Nextcloud office on Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
+
 ## Configuration options
 
 * [Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
