@@ -4,7 +4,7 @@
 > - The Nextcloud Server handles SSL itself can be access directly via https and port forwarding. No proxy server is in-between.
 > - Between Nextcloud Server and Internet is a Proxy Server that handles SSL and redirects only http to the Nextcloud Sever.
 
-> Step 1 to 3 are best practice for each Nextcloud Server matching the scenarios above and will help improving performance for Next loud itself and Nextcloud Apps, while Nextckoud Office is just an example.
+> Steps 1 to 3 are best practice for a Nextcloud Server matching the scenarios above and will help improve performance for Nextcloud itself and Nextcloud Apps, while Nextcloud Office is an App example.
 
  1. **Install missing packages on Host**:   
 ```
