@@ -26,7 +26,7 @@ ff02::2 ip6-allrouters
 'overwrite.cli.url' => 'https://your.domain.com',
 ```
 
-**4. Set truested proxy**
+**4. Set trusted proxy**
 For the case your Nextcloud snap is behind a reverse proxy, then you need to [follow this steps to set it as trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies).
 
  **5. Configure CODE & Office**: \
