@@ -48,7 +48,7 @@ You should get a green check if you've followed the above sequence.
 
 * Your documents are not loading:
 
-![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/8afc6365-07e8-4ad4-b81b-9fd4fa9de0c9)
+<img src="https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/8afc6365-07e8-4ad4-b81b-9fd4fa9de0c9" alt="Your image title" width="250"/>
 
 ... double check steps **1** to **3**
 
