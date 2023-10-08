@@ -1,6 +1,6 @@
 # Configure Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap
 
-> The following configuration was tested on a fresh Ubuntu Server 22.04 LTS and Nextcloud snap `latest/stable` considering two scenarios:
+> The following configuration was tested on a fresh Ubuntu Server 22.04 LTS for for x86_64 processor and Nextcloud snap `latest/stable` considering two scenarios:
 > - The Nextcloud snap handles SSL itself and is accessed directly via https and port forwarding without a reverse proxy or local DNS.
 > - The Nextcloud snap is behind a reverse proxy which handles SSL and redirects only http to the Nextcloud snap.
 
@@ -52,6 +52,8 @@ You should get a green check if you've followed the above sequence.
 <img src="https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/8afc6365-07e8-4ad4-b81b-9fd4fa9de0c9" alt="Your image title" width="250"/>
 
 ... double check steps **1** to **3**
+
+There also seems to be an upstream issue with arm64 devices. Keep tracking here and help providing your system and setup information here: https://github.com/CollaboraOnline/richdocumentscode/issues/226
 
 ----
 
