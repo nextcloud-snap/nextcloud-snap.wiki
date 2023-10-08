@@ -29,7 +29,7 @@ ff02::2 ip6-allrouters
 ```
 
  **4. Configure CODE & Office**: \
-These steps (in sequence) are required to reset a previous configuration to ensure a fresh/new Nextcloud Office setup.
+These steps (in sequence) are required to reconfigure/reset and configure CODE & Nextcloud office on Nextcloud snap.
 
   * 4.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode`
   * 4.2 **disable Office**: `sudo nextcloud.occ app:disable richdocuments`
