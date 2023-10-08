@@ -1,6 +1,11 @@
 # Configure Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap
 
- 1. **Install missing packages on Host**:   `sudo apt install fontconfig glibc-source`
+ 1. **Install missing packages on Host**:   
+```
+sudo apt install fontconfig glibc-source
+
+```
+
 
  2. **Set Hosts**: `/etc/hosts = localhost`. It may be necessary to **disable** [FQDN](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap) if enabled.
 
