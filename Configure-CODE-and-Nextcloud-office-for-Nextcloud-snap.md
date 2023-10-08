@@ -41,3 +41,16 @@ These steps (in sequence) are required to reset a previous configuration to ensu
 You should get a green check if you've followed the above sequence. 
 
 ![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/c89e641d-ec54-4081-8e2d-7841b3b86072)
+
+----
+
+**Troubleshooting**
+
+* Your documents are not loading:
+
+![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/8afc6365-07e8-4ad4-b81b-9fd4fa9de0c9)
+
+double check `/etc/hosts` 
+
+----
+
