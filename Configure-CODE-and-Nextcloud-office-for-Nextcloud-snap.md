@@ -30,3 +30,7 @@ ff02::2 ip6-allrouters
   * 4.4 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
   * 4.5 **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
   * 4.6 **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode`
+
+You should get a green check if you've followed the above sequence. 
+
+![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/c89e641d-ec54-4081-8e2d-7841b3b86072)
