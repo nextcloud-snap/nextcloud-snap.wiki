@@ -25,7 +25,7 @@ ff02::2 ip6-allrouters
 ```
  **3. Set [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** adding the following line to your configuration: 
 ```
-'overwrite.cli.url' => 'https://your.sexy.domain.com',
+'overwrite.cli.url' => 'https://your.domain.com',
 ```
 
  **4. Configure CODE & Office**: \
