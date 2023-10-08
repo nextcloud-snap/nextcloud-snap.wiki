@@ -4,7 +4,7 @@
 > - The Nextcloud snap handles SSL itself and is accessed directly via https and port forwarding without a reverse proxy or local DNS.
 > - The Nextcloud snap is behind a reverse proxy which handles SSL and redirects only http to the Nextcloud snap.
 
-> Steps **1** to **3** are best practice for a Nextcloud Server matching the scenarios above and will help improve performance for Nextcloud itself and Nextcloud apps, while Nextcloud Office is an app example.
+> Steps **1** to **3** are best practice for a Nextcloud Server matching the scenarios above and will help improve performance for Nextcloud itself and Nextcloud apps, while Nextcloud office is an app example.
 
  **1. Install missing packages on Host**:   
 ```
