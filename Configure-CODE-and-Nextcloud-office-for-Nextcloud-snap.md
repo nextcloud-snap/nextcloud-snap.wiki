@@ -6,12 +6,12 @@
 
 > Steps 1 to 3 are best practice for a Nextcloud Server matching the scenarios above and will help improve performance for Nextcloud itself and Nextcloud apps, while Nextcloud Office is an app example.
 
- 1. **Install missing packages on Host**:   
+ **1. Install missing packages on Host**:   
 ```
 sudo apt install fontconfig glibc-source
 
 ```
- 2. **Set Hosts**: `/etc/hosts = localhost`. It may be necessary to **disable** [FQDN](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap) if enabled.
+ **2. Set Hosts**: `/etc/hosts = localhost`. It may be necessary to **disable** [FQDN](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap) if enabled.
 
 ```
 127.0.0.1       localhost
@@ -23,12 +23,12 @@ ff00::0 ip6-mcastprefix
 ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ```
- 3. **Set [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** adding the following line to your configuration: 
+ **3. Set [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** adding the following line to your configuration: 
 ```
 'overwrite.cli.url' => 'https://your.sexy.domain.com',
 ```
 
- 4. **Configure CODE & Office**: \
+ **4. Configure CODE & Office**: \
 These steps (in sequence) are required to reset a previous configuration to ensure a fresh/new Nextcloud Office setup.
 
   * 4.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode`
