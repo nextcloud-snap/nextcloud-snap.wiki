@@ -172,4 +172,7 @@ location /mycustompath {
    proxy_pass http://localhost:81;
 }
 ```
+----
+## Proxy options
 
+[NGINX proxy manager](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
