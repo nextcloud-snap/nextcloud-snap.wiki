@@ -41,3 +41,9 @@ ff00::0 ip6-mcastprefix
 ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ```
+----
+#### Optional settings
+
+**Local DNS or Pihole**
+
+Add your Nextcloud snap IP to `/etc/hosts` on **DNS** or **Pihole** to improve local access to your Nextcloud snap.
