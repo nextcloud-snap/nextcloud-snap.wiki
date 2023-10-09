@@ -27,7 +27,7 @@ ff02::2 ip6-allrouters
 When using local DNS or reverse proxy, setting fully qualified domain name is not required. Yet setting FQDN is best practice.
 
 * Set FQDN with proxy: 
-  - edit `/etc/hosts` in VM or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line \
+  - edit `/etc/hosts` in VM or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line
  replacing `<your.reverse.proxy.ip> <your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
 
 ```
