@@ -58,9 +58,9 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 * [Memories](https://apps.nextcloud.com/apps/memories)
   * Remove **memories**  `sudo nextcloud.occ app:disable memories`
 ----
-## **Q: Nextcloud-Office is not working in Nextcloud snap. What can I do?**
+## **Q: Nextcloud office is not working in Nextcloud snap. What can I do?**
 
-See [Configure CODE & Nextcloud Office](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
+See [Configure CODE & Nextcloud office](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
 
 ----
 ## **Q: Nextcloud snap is in **maintenance mode**. What can I do?**
