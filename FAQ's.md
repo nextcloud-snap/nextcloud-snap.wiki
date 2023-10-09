@@ -133,6 +133,8 @@ For Client Push you normally would need to setup a Reverse Proxy. Due technical 
 
 ### Installation
 
+See [configure HPB & client-push for Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-HPB-client-push-for-Nextcloud-snap)
+
 To illustrate the installation process, the steps are simplified here:
 1. Install the Nextcloud app "Client Push"
 2.  Use [`systemd`](https://github.com/nextcloud/notify_push#systemd) as installation method. Ensure use the "Snap configuration (click to expand)" method and replace the placeholders as mentioned.
