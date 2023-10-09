@@ -7,10 +7,6 @@ sudo nextcloud.enable-https -h
 ```
 ![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/59bee2ab-92fe-479d-a97f-6d192d1d8419)
 
-#### [HTTP/HTTPS port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
-#### [Putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
-#### [Let NGINX proxy manager handle encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
-
 ## Enable Lets Encrypt in Nextcloud snap
 
 ```
@@ -84,3 +80,8 @@ View letsencrypt log in Netxtcloud-snap:
 ```
 sudo cat /var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.log
 ```
+
+----
+#### [HTTP/HTTPS port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
+#### [Putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
+#### [Let NGINX proxy manager handle encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
