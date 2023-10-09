@@ -61,6 +61,6 @@ ff02::2 ip6-allrouters
 ```
 
 ## Local DNS or Pihole
-Add your Nextcloud snap instance IP and hostname to `/etc/hosts` on **DNS** or **Pihole** to improve local site response. 
+Add your Nextcloud snap instance IP and hostname to `/etc/hosts` on **local DNS** or **Pihole** to improve local site response. 
 
 
