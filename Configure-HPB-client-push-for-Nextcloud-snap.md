@@ -6,7 +6,7 @@
 
 ## Prepair FQDN / trusted proxy
 
-Follow the instructions [1. to 4. on this page](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap).
+Follow the [instructions here](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap).
 
 ## Installation
 
