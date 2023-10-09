@@ -44,6 +44,7 @@ ff02::2 ip6-allrouters
 ----
 #### Optional settings
 
-**Local DNS or Pihole**
+> **Local DNS or Pihole** \
+> Add your Nextcloud snap server IP and hostname to `/etc/hosts` on **DNS** or **Pihole** to improve local access to your Nextcloud snap. 
 
-Add your Nextcloud snap IP to `/etc/hosts` on **DNS** or **Pihole** to improve local access to your Nextcloud snap.
+
