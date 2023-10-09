@@ -1,3 +1,59 @@
 # Configure files HPB (Client push) for Nextcloud snap
 
-HPB = **H**igh **P**erformance **B**ackbone
+> HPB = **H**igh **P**erformance **B**ackend
+
+> The following configuration was tested on a fresh Ubuntu Server 22.04 LTS for for x86_64 processor. You need to adjust this steps depending on your OS.
+
+## Prepair FQDN / trusted proxy
+
+Follow the instructions [1. to 4. on this page](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap).
+
+## Installation
+
+### A. Install the app
+
+Install the app "Client Push" via App Store or via `sudo nextcloud.occ app:enable notify_push`.
+
+### B. Install system deamon
+
+1. Create and open a new file via `sudo nano /etc/systemd/system/notify_push.service` and paste the following template in:
+
+```ini
+[Unit]
+Description = Push daemon for Nextcloud clients
+
+[Service]
+Environment=PORT=7867 # Change if you already have something running on this port
+Environment=DATABASE_URL=mysql://nextcloud:CHANGEME@localhost/nextcloud?socket=/tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/mysql.sock
+Environment=REDIS_URL=redis+unix:///tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/redis.sock
+ExecStart=/var/snap/nextcloud/current/nextcloud/extra-apps/notify_push/bin/ARCHITECTURE/notify_push /var/snap/nextcloud/current/nextcloud/config/config.php
+User=root
+
+[Install]
+WantedBy = multi-user.target
+```
+
+2. Adjust the template by some system configurations
+  - Replace `ARCHITECTURE` with one of the following, depend on your system. Only you know what it is:
+    - x86_64
+    - aarch64
+    - armv7
+  - Replace `CHANGEME` in `DATABASE_URL` with the config value `dbpassword`. \
+  Get via `sudo nano nextcloud.occ config:system:get dbpassword`.
+
+### C. Start the service
+
+1. `sudo systemctl start notify_push`
+2. `sudo systemctl enable notify_push`
+
+### D. Enable Reverse Proxy
+
+Enable the reverse proxy configuration for notify_push using the following command: \
+`sudo snap set nextcloud http.notify-push-reverse-proxy=true`
+
+### E. Intall & Setup Nextcloud app
+
+1. Install the app "Client Push" from the app store: \
+`sudo nextcloud.occ app:enable notify_push`
+2. Setup the app via the following the command: \
+`sudo nextcloud.occ notify_push:setup http://cloud.example.com`
