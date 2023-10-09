@@ -33,11 +33,11 @@ For the case your Nextcloud snap is behind a reverse proxy, then you need to [fo
 These steps (in sequence) are required to reconfigure/reset and configure CODE & Nextcloud office on Nextcloud snap.
 
   * 5.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode`
-  * 5.2 **disable Office**: `sudo nextcloud.occ app:disable richdocuments`
+  * 5.2 **disable Office**: `sudo nextcloud.occ app:disable richdocuments` *(or in case of arm64: `sudo nextcloud.occ app:disable richdocuments_arm64`)*
   * 5.3 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
   * 5.4 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
   * 5.5 **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
-  * 5.6 **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode`
+  * 5.6 **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode` *(or in case of arm64: `sudo nextcloud.occ app:disable richdocuments_arm64`)*
 
 You should get a green check if you've followed the above sequence. 
 
@@ -45,15 +45,15 @@ You should get a green check if you've followed the above sequence.
 
 ----
 
-**Troubleshooting**
+## Troubleshooting
 
-* Your documents are not loading:
+### Your documents are not loading
 
 <img src="https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/8afc6365-07e8-4ad4-b81b-9fd4fa9de0c9" alt="Your image title" width="250"/>
 
-... double check steps **1** to **3**
-
-There also seems to be an upstream issue with **arm64** devices. Keep tracking and help providing your system and setup information here: https://github.com/CollaboraOnline/richdocumentscode/issues/226
+- Double check steps **1** to **3**
+- For **ARM64** devices: There is an acutal upstream issue with ARM64 devices since v23.5.5. \
+Keep tracking and help with providing your system and setup information here: https://github.com/CollaboraOnline/richdocumentscode/issues/226
 
 ----
 
