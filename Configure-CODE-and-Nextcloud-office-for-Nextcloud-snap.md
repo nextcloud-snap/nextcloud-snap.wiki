@@ -10,7 +10,7 @@
 ```
 sudo apt install fontconfig glibc-source
 ```
- **2. Set host in `/etc/hosts`** It may be necessary to **disable** [FQDN](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap) if enabled.
+ **2. Set host in `/etc/hosts`** it may be necessary to **disable** [FQDN](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap) if enabled.
 ```
 127.0.0.1       localhost
 
