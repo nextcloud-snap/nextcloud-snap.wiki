@@ -6,11 +6,11 @@
 
 > Steps **1** to **4** are best practice for a Nextcloud Server matching the scenarios above and will help improve performance for Nextcloud itself and Nextcloud apps, while Nextcloud office is an app example.
 
- **1. Install missing packages on Host**:   
+ **1. Install missing packages on host**:   
 ```
 sudo apt install fontconfig glibc-source
 ```
- **2. Set host in `/etc/hosts`** it may be necessary to **disable** [FQDN](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap) if enabled.
+ **2. Set host in `/etc/hosts` on host**: it may be necessary to **disable** [FQDN](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap) if enabled.
 ```
 127.0.0.1       localhost
 
