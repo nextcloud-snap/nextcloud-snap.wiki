@@ -134,9 +134,9 @@ For Client Push you normally would need to setup a Reverse Proxy. Due technical 
 ### Installation
 
 To illustrate the installation process, the steps are simplified here:
-1.  Use [`systemd`](https://github.com/nextcloud/notify_push#systemd) as installation method. Ensure use the "Snap configuration (click to expand)" method and replace the placeholders as mentioned.
-2. [Enable the service](https://github.com/nextcloud/notify_push#starting-the-service)
-3. Install the Nextcloud app "Client Push"
+1. Install the Nextcloud app "Client Push"
+2.  Use [`systemd`](https://github.com/nextcloud/notify_push#systemd) as installation method. Ensure use the "Snap configuration (click to expand)" method and replace the placeholders as mentioned.
+3. [Enable the service](https://github.com/nextcloud/notify_push#starting-the-service)
 4. Via OCC setup Client Push using the following command and issue with Enter: `sudo nextcloud.occ notify_push:setup http://cloud.example.com:7867`
 
 ### Error: "XX.YY.ZZ.TT is not a trusted proxy!"
