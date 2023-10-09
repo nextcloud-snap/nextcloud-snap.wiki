@@ -10,7 +10,7 @@
 ```
 sudo apt install fontconfig glibc-source
 ```
- **2. Set Hosts**: `/etc/hosts = localhost`. It may be necessary to **disable** [FQDN](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap) if enabled.
+ **2. Set host in `/etc/hosts`** It may be necessary to **disable** [FQDN](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap) if enabled.
 ```
 127.0.0.1       localhost
 
@@ -21,13 +21,19 @@ ff00::0 ip6-mcastprefix
 ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ```
- **3. Set [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** adding the following line to your configuration: 
+ **3. Set `overwrite.cli.url` in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** by adding the following line to your configuration: 
 ```
 'overwrite.cli.url' => 'https://your.domain.com',
 ```
 
-**4. Set trusted proxy**
-For the case your Nextcloud snap is behind a reverse proxy, then you need to [follow this steps to set it as trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies).
+**4. Set [trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** if your Nextcloud snap is behind a reverse proxy. 
+```
+'trusted_proxies' => 
+  array (
+    0 => 'your.proxy.ip',
+    1 => 'your.other.proxy.ip',
+   ),
+```
 
  **5. Configure CODE & Office**: \
 These steps (in sequence) are required to reconfigure/reset and configure CODE & Nextcloud office on Nextcloud snap.
@@ -53,7 +59,7 @@ You should get a green check if you've followed the above sequence.
 
 <img src="https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/8afc6365-07e8-4ad4-b81b-9fd4fa9de0c9" alt="Your image title" width="250"/>
 
-- Double check steps **1** to **3**
+- Double check steps **1** to **4**
 - For **ARM64** devices: There is an acutal upstream issue with ARM64 devices since v23.5.5. \
 Keep tracking and help with providing your system and setup information here: https://github.com/CollaboraOnline/richdocumentscode/issues/226
 
