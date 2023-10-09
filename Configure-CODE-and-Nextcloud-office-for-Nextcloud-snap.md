@@ -10,7 +10,8 @@
 ```
 sudo apt install fontconfig glibc-source
 ```
- **2. Set host in `/etc/hosts` on host**: it may be necessary to **disable** [FQDN](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap) if enabled.
+ **2. Set host in `/etc/hosts` on host**: it may be necessary to disable FQDN \
+See [Hosts and FQDN](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
 ```
 127.0.0.1       localhost
 
@@ -60,7 +61,7 @@ You should get a green check if you've followed the above sequence.
 <img src="https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/8afc6365-07e8-4ad4-b81b-9fd4fa9de0c9" alt="Your image title" width="250"/>
 
 - Double check steps **1** to **4**
-- For **ARM64** devices: There is an acutal upstream issue with ARM64 devices since v23.5.5. \
+- For **ARM64** devices: There is an actual upstream issue with ARM64 devices since v23.5.5. \
 Keep tracking and help with providing your system and setup information here: https://github.com/CollaboraOnline/richdocumentscode/issues/226
 
 ----
