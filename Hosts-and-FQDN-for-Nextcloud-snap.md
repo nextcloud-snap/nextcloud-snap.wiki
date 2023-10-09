@@ -1,4 +1,4 @@
-## FQDN for Nextcloud snap on internet facing device
+## FQDN for Nextcloud snap on internet facing instance
 
 Setting FQDN (fully qualified domain name) is **best practice** and is **optional** on self-hosted internet facing Nextcloud snap instance and may improve site response. 
 
@@ -22,7 +22,7 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ```
 
-## FQDN for Nextcloud snap on internet facing VM or container
+## FQDN for Nextcloud snap instance on internet facing VM or container
 
 Setting FQDN (fully qualified domain name) is **best practice** and may be required on some hosted VM's or containers, but **optional** on self-hosted VM's or containers running Nextcloud snap instance and may improve site response. 
 
@@ -40,7 +40,7 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ```
 
-## FQDN for Nextcloud snap behind reverse proxy
+## FQDN for Nextcloud snap instance behind reverse proxy
 
 Setting FQDN (fully qualified domain name) is **best practice** and is **optional** on self-hosted Nextcloud snap instances running on VM or container behind reverse proxy and may improve site response. 
 
