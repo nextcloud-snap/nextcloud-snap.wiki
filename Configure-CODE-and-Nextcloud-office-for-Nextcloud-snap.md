@@ -37,7 +37,7 @@ These steps (in sequence) are required to reconfigure/reset and configure CODE &
   * 5.3 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
   * 5.4 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
   * 5.5 **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
-  * 5.6 **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode` *(or in case of arm64: `sudo nextcloud.occ app:disable richdocuments_arm64`)*
+  * 5.6 **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode` *(or in case of arm64: `sudo nextcloud.occ app:enable richdocuments_arm64`)*
 
 You should get a green check if you've followed the above sequence. 
 
