@@ -100,7 +100,7 @@ ff02::2 ip6-allrouters
 ```
 'trusted_proxies' => 
   array (
-    0 => 'your.proxy.ip',
+    0 => 'your.reverse.proxy.ip',
     1 => 'your.other.proxy.ip',
    ),
 ```
