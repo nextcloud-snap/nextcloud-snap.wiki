@@ -104,6 +104,9 @@ ff02::2 ip6-allrouters
     1 => 'your.other.proxy.ip',
    ),
 ```
+## DNS and Pihole
+
+Make your Nextcloud snap instance known to your DNS or Pihole by adding the IP and hostname to `/etc/hosts` on DNS or Pihole. This may improve site response as well as up/download speeds in your local network depending on your local network bandwidth.
 
 ----
 **Tipp**
