@@ -8,7 +8,7 @@ Setting FQDN (fully qualified domain name) is **best practice** and is **optiona
 * Set or change hostname: 
   - issue command `$ hostnamectl set-hostname NEW-HOSTNAME`
 
-* Set FQDN: 
+* Set FQDN on internet facing device: 
   - edit `/etc/hosts` on internet facing host using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
 ```
 127.0.0.1       localhost
@@ -26,7 +26,7 @@ ff02::2 ip6-allrouters
 
 Setting FQDN (fully qualified domain name) is **best practice** and may be required on some hosted VM's or containers, but **optional** on self-hosted VM's or containers running Nextcloud snap instance and may improve site response. 
 
-* Set FQDN: 
+* Set FQDN on internet facing VM or container: 
   - edit `/etc/hosts` in VM or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
 ```
 127.0.0.1       localhost
@@ -44,7 +44,7 @@ ff02::2 ip6-allrouters
 
 Setting FQDN (fully qualified domain name) is **best practice** and is **optional** on self-hosted Nextcloud snap instances running on VM or container behind reverse proxy and may improve site response. 
 
-* Set FQDN with proxy: 
+* Set FQDN on instance behind reverse proxy: 
   - edit `/etc/hosts` in VM or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line
  replacing `<your.reverse.proxy.ip> <your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
 
@@ -60,5 +60,9 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ```
 
-
+----
+**Tipp**
+> please be aware of differences between reverse proxy configurations where;
+* the reverse proxy manages encryption and handles termination (see )
+* the reverse proxy passes through encryption without termination (see )
 
