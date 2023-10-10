@@ -63,4 +63,11 @@ You should get a green check if you've followed the above sequence.
 Keep tracking and help with providing your system and setup information here: https://github.com/CollaboraOnline/richdocumentscode/issues/226
 
 ----
+See also:
+* [**Hosts and FQDN**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
 
+* [**HTTP and HTTPS port configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration#http-and-https-port-configuration)
+
+* [**Putting Nextcloud snap behind a reverse proxy**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
+
+* [**Let reverse proxy handle encryption**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
