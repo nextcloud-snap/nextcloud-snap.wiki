@@ -63,6 +63,6 @@ ff02::2 ip6-allrouters
 ----
 **Tipp**
 > please be aware of differences between reverse proxy configurations where;
-* the reverse proxy manages encryption and handles termination (see )
-* the reverse proxy passes through encryption without termination (see )
+* the reverse proxy manages encryption and handles termination (see [instance behind reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-for-nextcloud-snap-instance-behind-reverse-proxy))
+* the reverse proxy passes through encryption without termination (see [internet facing VM or container](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-for-nextcloud-snap-instance-on-internet-facing-vm-or-container))
 
