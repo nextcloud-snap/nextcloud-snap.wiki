@@ -23,6 +23,8 @@
 
 * [**HTTP/HTTPS port configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
 
+* [**Hosts & FQDN configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
+
 * [**PHP configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)
 
 * [**OCC management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
