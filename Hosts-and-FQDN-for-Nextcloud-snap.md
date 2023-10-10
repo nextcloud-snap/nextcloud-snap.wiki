@@ -40,9 +40,9 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ```
 
-## FQDN for Nextcloud snap instance behind reverse proxy
+## FQDN for Nextcloud snap instance, VM or container behind reverse proxy with termination
 
-Setting FQDN (fully qualified domain name) is **best practice** and is **optional** on self-hosted Nextcloud snap instances running on VM or container behind reverse proxy and may improve site response. 
+Setting FQDN (fully qualified domain name) is **best practice** and is **optional** on self-hosted Nextcloud snap instances running on VM or container behind reverse proxy **with termination** and may improve site response. 
 
 * Set FQDN on instance behind reverse proxy: 
   - edit `/etc/hosts` in VM or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line
