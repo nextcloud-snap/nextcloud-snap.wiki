@@ -6,12 +6,12 @@ Snapshots of Nextcloud snap are created with the Snap snapshot utility.
 
 ## Backup Nextcloud snap with Snap snapshot
 
-Snap snapshot will backup the entire Snap including configuration, apps, certificates, database and data
+Snap snapshot will backup the entire Snap including configuration, apps, certificates, database and data into a compressed file (*.zip) in `/var/lib/snapd/snapshots`
 
 * snap stop nextcloud  `sudo snap stop nextcloud`
 * snap save nextcloud  `sudo snap save nextcloud`
 * snap start nextcloud `sudo snap start nextcloud`
-* find snapshot in `/var/lib/snapd/snapshots` and copy/move to wherever
+* find snapshot (*.zip) in `/var/lib/snapd/snapshots` and copy/move to wherever
 
 >This works as an automatic cronjob (as root) or for random snapshots and has the added convenience of easy snap transfer to a new device when needed. 
 
