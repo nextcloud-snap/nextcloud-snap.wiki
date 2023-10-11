@@ -175,5 +175,5 @@ location /mycustompath {
 ----
 ## Proxy options
 
-* [NGINX proxy manager](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
+* [NGINX proxy manager reverse proxy with termination](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
 * [Hosts and FQDN](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
