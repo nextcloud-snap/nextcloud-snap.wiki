@@ -24,6 +24,12 @@ ff02::2 ip6-allrouters
 ```
 'overwrite.cli.url' => 'https://your.domain.com',
 ```
+> **optional** configuration when using [reverse proxy with termination](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
+> ```
+> 'overwrite.cli.url' => 'https://your.domain.com',
+> 'overwritehost' => '<your.reverse.proxy.ip>'
+> 'overwriteprotocol' => 'https'
+> ```
 
 **4. Set [trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** if your Nextcloud snap is behind a reverse proxy. 
 ```
