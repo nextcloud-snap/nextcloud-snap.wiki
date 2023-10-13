@@ -62,6 +62,13 @@ add the following lines:
 ```
 ## [Configure FQDN for Nextcloud snap instance behind reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-for-nextcloud-snap-instance-vm-or-container-behind-reverse-proxy-with-termination)
 
+edit [`/etc/hosts`](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap):
+
+```
+sudo nano /etc/hosts 
+```
+add the second line:
+
 ```
 127.0.0.1       localhost
 your.reverse.proxy.ip       your.domain.xyz hostname
