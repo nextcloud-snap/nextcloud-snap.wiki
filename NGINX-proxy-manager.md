@@ -16,7 +16,7 @@ The Nextcloud snap encryption and certificate renewal services may be [disabled]
 ----
 ## NGINX proxy manager settings
 
-### *Proxy Host* 
+* ### *Proxy Host* 
 
 ![grafik](https://user-images.githubusercontent.com/54933878/219947858-9756dc45-1c29-4145-b8c4-cc080b4147d1.png)
 
@@ -26,14 +26,14 @@ The Nextcloud snap encryption and certificate renewal services may be [disabled]
 
 
 ----
-### *SSL* configuration
+* ### *SSL* configuration
 
 ![grafik](https://user-images.githubusercontent.com/54933878/219947921-f4373ba0-3e3b-4f35-92e5-d894da396a1e.png)
 
 * **HSTS Subdomains** (optional)
 
 ----
-### *Advanced* settings for Nextcloud snap
+* ### *Advanced* settings for Nextcloud snap
 
 ![grafik](https://user-images.githubusercontent.com/54933878/219947752-5886d1a8-c7e0-4a82-9e31-7b72ba865b3f.png)
 
@@ -44,9 +44,9 @@ copy & paste in advanced settings
 location = /.well-known/carddav {return 301 $scheme://$host:$server_port/remote.php/dav;}
 location = /.well-known/caldav {return 301 $scheme://$host:$server_port/remote.php/dav;}
 ```
-### Configure Nextcloud snap for reverse proxy
+## Configure Nextcloud snap for reverse proxy
 
-edit the config.php by hand:
+edit [config.php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#nextcloud-snap-editing-configuration-file):
 
 ```
 sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php. 
@@ -60,9 +60,19 @@ add the following lines:
    ),
   
 ```
-### FQDN
+## [Configure FQDN for Nextcloud snap instance behind reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-for-nextcloud-snap-instance-vm-or-container-behind-reverse-proxy-with-termination)
 
-[Set FQDN for Nextcloud snap instance behind reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-for-nextcloud-snap-instance-vm-or-container-behind-reverse-proxy-with-termination)
+```
+127.0.0.1       localhost
+your.reverse.proxy.ip       your.domain.xyz hostname
+
+## The following lines are desirable for IPv6 capable hosts
+::1     ip6-localhost ip6-loopback
+fe00::0 ip6-localnet
+ff00::0 ip6-mcastprefix
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
+```
 
 ----
 ## Proxy options
