@@ -60,6 +60,10 @@ add the following lines:
    ),
   
 ```
+### FQDN
+
+[Set FQDN for Nextcloud snap instance behind reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-for-nextcloud-snap-instance-vm-or-container-behind-reverse-proxy-with-termination)
+
 ----
 ## Proxy options
 
