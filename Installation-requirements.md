@@ -17,7 +17,3 @@ The Nextcloud snap is designed to offer a fully production-ready instance of Nex
 
 See [Installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
 
-----
-### Further reading
-* [**Snap or vm?**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Snap-or-VM%3F)
-* [**Snap or container?**](https://scubamuc.github.io/)
