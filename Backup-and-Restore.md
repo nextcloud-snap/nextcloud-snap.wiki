@@ -1,6 +1,6 @@
 # Snap snapshot backup & restore
 
-Snapshots of Nextcloud snap are created with the Snap snapshot utility. This works for random snapshots or as an automatic cronjob (as root) and has the added convenience of easy snap transfer to a new device when needed. 
+Snapshots of Nextcloud snap are created with the Snap snapshot utility. This works for random snapshots or as an automatic cronjob (as root) and has the added convenience of easy Nextcloud snap transfer to a new device when needed. 
 
 [Snap snapshot documentation](https://snapcraft.io/docs/snapshots)
 
