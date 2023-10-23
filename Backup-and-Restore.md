@@ -19,7 +19,9 @@ Snap snapshot will backup the entire Nextcloud snap including configuration, app
 ## Restore or migrate Nextcloud snap with snap restore
 
 When migrating to a new device, be sure that Nextcloud snap is installed on the target device. \
-Snap restore restores the entire Nextcloud snap including configuration, apps, certificates, database and data. \
+Snap restore restores the entire Nextcloud snap including configuration, apps, certificates, database and data.
+> Note: snap restore is not incremental and will completely replace existing installation.
+
 See documentation in `man snap` and [snapcraft](https://snapcraft.io/docs/snapshots#heading--restoring)
 
 ### Procedure
