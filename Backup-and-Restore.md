@@ -24,7 +24,7 @@ See documentation in `man snap` and [snapcraft](https://snapcraft.io/docs/snapsh
 
 ### Procedure
 
-* Copy compressed file (\*.zip) from backup media to `/var/lib/snapd/snapshots`
+* Copy/move compressed file (\*.zip) to `/var/lib/snapd/snapshots`
 * Discover snapshot-ID using `snap saved`
 * Issue command `sudo snap restore "snapshot-ID"` 
 
