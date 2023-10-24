@@ -3,7 +3,7 @@
 Snapshots of Nextcloud snap can be created with the snap snapshot utility. This works for random snapshots or as an automated backup script/cronjob and has the added convenience of easy Nextcloud snap migration. 
 
 [Snap snapshot documentation](https://snapcraft.io/docs/snapshots) \
-[Example rotating backup script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_snap-snapshot.md#nextcloud-snap-snapshot)
+[Example rotating backup script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_snap-snapshot.md#rotating-nextcloud-snap-snapshots-script-to-media-incl-logging)
 
 ## Backup Nextcloud snap with snap snapshot
 
