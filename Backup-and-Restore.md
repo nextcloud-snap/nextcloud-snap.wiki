@@ -14,7 +14,7 @@ Snap snapshot will backup the entire Nextcloud snap including configuration, app
 * stop Nextcloud snap  `sudo snap stop nextcloud`
 * save Nextcloud snap  `sudo snap save nextcloud`
 * start Nextcloud snap `sudo snap start nextcloud`
-* find snapshot (*.zip) in `/var/lib/snapd/snapshots` and copy/move to wherever
+* copy/move snapshot (*.zip) in `/var/lib/snapd/snapshots` to wherever
 
 ## Restore or migrate Nextcloud snap with snap restore
 
@@ -26,7 +26,7 @@ See documentation in `man snap` and [snapcraft](https://snapcraft.io/docs/snapsh
 
 ### Procedure
 
-* Copy/move compressed file (\*.zip) to `/var/lib/snapd/snapshots`
+* Copy/move snapshot (\*.zip) to `/var/lib/snapd/snapshots`
 * Discover snapshot-ID using `snap saved`
 * Issue command `sudo snap restore "snapshot-ID"` 
 
