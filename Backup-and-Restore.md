@@ -9,6 +9,8 @@ Snapshots of Nextcloud snap can be created with the snap snapshot utility. This 
 
 Snap snapshot will backup the entire Nextcloud snap including configuration, apps, certificates, database and data into a compressed file (*.zip) located in `/var/lib/snapd/snapshots`. See what's [inside a snapshot](https://snapcraft.io/docs/snapshots#heading--anatomy)
 
+See documentation in `man snap` and [Snap snapshot documentation](https://snapcraft.io/docs/snapshots#heading--generating)
+
 ### Procedure
 
 * stop Nextcloud snap  `sudo snap stop nextcloud`
@@ -24,7 +26,7 @@ When migrating be sure that Nextcloud snap is installed on the target device. \
 Snap restore restores the entire Nextcloud snap including configuration, apps, certificates, database and data.
 > Note: snap restore is not incremental and will completely replace existing installation.
 
-See documentation in `man snap` and [snapcraft](https://snapcraft.io/docs/snapshots#heading--restoring)
+See documentation in `man snap` and [Snap snapshot documentation](https://snapcraft.io/docs/snapshots#heading--restoring)
 
 ### Procedure
 
@@ -34,7 +36,7 @@ See documentation in `man snap` and [snapcraft](https://snapcraft.io/docs/snapsh
 
 ## Deleting snapshots
 
-[Snap snapshot documentation](https://snapcraft.io/docs/snapshots#heading--deleting)
+See documentation in `man snap` and [Snap snapshot documentation](https://snapcraft.io/docs/snapshots#heading--deleting)
 
 ### Procedure
 
