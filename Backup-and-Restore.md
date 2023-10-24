@@ -26,7 +26,7 @@ See documentation in `man snap` and [snapcraft](https://snapcraft.io/docs/snapsh
 
 ### Procedure
 
-* Copy/move snapshot (\*.zip) to `/var/lib/snapd/snapshots`
-* Discover snapshot-ID using `snap saved`
-* Issue command `sudo snap restore "snapshot-ID"` 
+* copy/move snapshot (\*.zip) to `/var/lib/snapd/snapshots`
+* discover snapshot-ID using `snap saved`
+* issue command `sudo snap restore "snapshot-ID"` 
 
