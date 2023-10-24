@@ -56,8 +56,8 @@ Available options:
 ```
 ### Procedure
 
-* **When moving to new device, be sure to [install Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap) first**
-* **`nextcloud.import` replaces previous installation including apps, config, database and data depending on export/import options**
+* When moving to new device, be sure to [install Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap) first 
+* `nextcloud.import` replaces previous installation including apps, config, database and data depending on export/import options
 
 1\. Copy/move export to restore directory: `/var/snap/nextcloud/common/` or `/var/snap/nextcloud/current/` somewhere. **Make sure the path is within Snap [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap):**
 
