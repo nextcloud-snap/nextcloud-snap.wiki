@@ -31,7 +31,7 @@
 
 * [**Export & import**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Export-and-Import)
 
-* [**Backup & restore**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
+* [**Backup, restore & migrate**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
 
 * [**Default path**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Default-path)
 
