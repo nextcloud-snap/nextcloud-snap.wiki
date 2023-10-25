@@ -22,22 +22,16 @@ ff02::2 ip6-allrouters
 ```
  **3. Set `overwrite.cli.url` in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** by adding the following line to your configuration: 
 ```
-'overwrite.cli.url' => 'https://your.domain.com',
+  'overwrite.cli.url' => 'https://your.domain.com',
 ```
-> **optional** configuration when using [reverse proxy with termination](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
-> ```
-> 'overwrite.cli.url' => 'https://your.domain.com',
-> 'overwritehost' => '<your.reverse.proxy.ip>'
-> 'overwriteprotocol' => 'https'
-> ```
 
 **4. Set [trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** if your Nextcloud snap is behind a reverse proxy. 
 ```
-'trusted_proxies' => 
-  array (
-    0 => 'your.proxy.ip',
-    1 => 'your.other.proxy.ip',
-   ),
+  'trusted_proxies' => 
+    array (
+      0 => 'your.proxy.ip',
+      1 => 'your.other.proxy.ip',
+     ),
 ```
 
  **5. Configure CODE & Office**: \
