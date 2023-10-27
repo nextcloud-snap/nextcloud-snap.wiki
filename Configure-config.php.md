@@ -22,11 +22,11 @@ sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php
 
 View trusted domains (iterating values 0, 1, 2...):
 
-    $ sudo snap run nextcloud.occ config:system:get trusted_domains 0
+    $ sudo nextcloud.occ config:system:get trusted_domains 0
 
 Set trusted domains (iterating values 0, 1, 2...):
 
-    $ sudo snap run nextcloud.occ config:system:set trusted_domains 0 --value=cloud.mydomain.xyz
+    $ sudo nextcloud.occ config:system:set trusted_domains 0 --value=cloud.mydomain.xyz
 
 Adding multiple trusted domains manually in `config.php`:
 
@@ -55,10 +55,13 @@ edit `config.php` and add/edit section
 ```
   'trusted_proxies' => 
   array (
-    0 => 'your.nginx.proxy.ip',
+    0 => 'your.reverse.proxy.ip',
     1 => 'your.other.proxy.ip',
    ),
 ```  
+or issue command on host:
+
+    $ sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.reverse.proxy.ip"
 
 ## **Skeleton** for default Nextcloud documents, files and folders etc.
 
@@ -81,6 +84,9 @@ edit `config.php` and add/edit line in `config.php`
 ```
 'default_phone_region' => 'US',
 ```
+or issue command on host:
+
+    $ sudo nextcloud.occ config:system:set default_phone_region --value="US"
 
 ## Setting default language
 [country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience)
@@ -89,6 +95,9 @@ edit `config.php` and add/edit line in `config.php`
 ```
 'default_language' => 'en',
 ```
+or issue command on host:
+
+    $ sudo nextcloud.occ config:system:set default_language --value="en"
 
 ## Setting default locale
 [country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience)
@@ -97,6 +106,9 @@ edit `config.php` and add/edit line in `config.php`
 ```
 'default_locale' => 'en_US',
 ```
+or issue command on host:
+
+    $ sudo nextcloud.occ config:system:set default_locale --value="en_US"
 
 ## Setting default folder for shares
 
