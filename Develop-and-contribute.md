@@ -118,7 +118,7 @@ Example script:
 	sudo nextcloud.occ config:system:set mail_smtpport --value="port" ;
 	sudo nextcloud.occ config:system:set mail_smtpname --value="smtpusername" ;
 	sudo nextcloud.occ config:system:set mail_smtppassword --value="smtppassword" ;
-	sudo nextcloud.occ config:system:set mail_smtpsecure --value="smtpsecurity" ;
+	sudo nextcloud.occ config:system:set mail_smtpsecure --value="ssl" ;
 ## CODE & Office settings
 # 1. Disable CODE
 	sudo nextcloud.occ app:disable richdocumentscode ;
