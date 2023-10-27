@@ -93,6 +93,8 @@ See [Nextcloud snap `config.php` configuration](https://github.com/nextcloud-sna
 
 ## Set trusted proxy
 
+When you're running Nextcloud snap behind a proxy the snap needs to know about the proxy. Add [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) to trusted proxies. See [Nextcloud reverse proxy documentation](https://docs.nextcloud.com/server/27/go.php?to=admin-reverse-proxy).
+
     $ sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.proxy.ip" ;
 
 ## Set default phone region
