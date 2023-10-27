@@ -22,8 +22,11 @@ ff02::2 ip6-allrouters
 ```
  **3. Set `overwrite.cli.url` in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** by adding the following line to your configuration: 
 ```
-  'overwrite.cli.url' => 'https://your.domain.com',
+  'overwrite.cli.url' => 'https://cloud.yourdomain.com',
 ```
+or issue command:
+
+    $ sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.yourdomain.com"
 
 **4. Set [trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** if your Nextcloud snap is behind a reverse proxy. 
 ```
@@ -33,6 +36,9 @@ ff02::2 ip6-allrouters
       1 => 'your.other.proxy.ip',
      ),
 ```
+or issue command:
+
+    $ sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.proxy.ip" ;
 
  **5. Configure CODE & Office**: \
 These steps (in sequence) are required to reconfigure/reset and configure CODE & Nextcloud office on Nextcloud snap.
