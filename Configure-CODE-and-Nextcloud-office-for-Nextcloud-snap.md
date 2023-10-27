@@ -33,7 +33,6 @@ or issue command:
   'trusted_proxies' => 
     array (
       0 => 'your.proxy.ip',
-      1 => 'your.other.proxy.ip',
      ),
 ```
 or issue command:
