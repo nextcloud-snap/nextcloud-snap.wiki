@@ -101,9 +101,13 @@ ff02::2 ip6-allrouters
 'trusted_proxies' => 
   array (
     0 => 'your.reverse.proxy.ip',
-    1 => 'your.other.proxy.ip',
    ),
 ```
+or issue command on host
+
+    $ sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.reverse.proxy.ip"
+
+
 ## Local DNS
 
 Make your Nextcloud snap instance known to your local DNS or Pihole by adding the instance IP and hostname to `/etc/hosts` on local DNS. This may improve site response as well as local up/download in your local network.
