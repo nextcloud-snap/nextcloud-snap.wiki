@@ -101,6 +101,12 @@ When you're running Nextcloud snap behind a proxy the snap needs to know about t
 
 [country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience)
 
+edit `config.php` and add/edit line in `config.php`
+```
+'default_phone_region' => 'US',
+```
+or issue command on host:
+
     $ sudo nextcloud.occ config:system:set default_phone_region --value="US"
 
 ## Configure Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap
