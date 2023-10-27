@@ -8,7 +8,7 @@ The only thing we recommend you do up front is enable HTTPS. Nextcloud snap **in
 
 Enable Lets Encrypt in Nextcloud snap:
 
-`$ sudo nextcloud.enable-https lets-encrypt`
+    $ sudo nextcloud.enable-https lets-encrypt
 
 Enter email address and domain/subdomain to get your SSL certificate
 
@@ -16,7 +16,7 @@ Enter email address and domain/subdomain to get your SSL certificate
 
 The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in `/media` or `/mnt` for data), you need to give the snap permission to access removable media by connecting that interface:
 
-`$ sudo snap connect nextcloud:removable-media`
+    $ sudo snap connect nextcloud:removable-media
 
 Removable media can be any device (e.g. external-disk-partition, NFS-network mount, SSHFS-network mount etc.). 
 The device should be available at system boot and mounted by `/etc/fstab`.
@@ -27,11 +27,11 @@ The device should be available at system boot and mounted by `/etc/fstab`.
 
 Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
 
-## System monitoring
+## Set extra system monitoring
 
 The System application requires a bit more access to the system than the snap uses by default (e.g. the ability to monitor network hardware, etc.). If you'd like to utilize those features, you'll need to connect the interface that allows that kind of access:
 
-`$ sudo snap connect nextcloud:network-observe`
+    $ sudo snap connect nextcloud:network-observe
 
 ## PHP Memory limit configuration
 
@@ -77,19 +77,29 @@ To disable it, run:
 
 By default, Nextcloud snap will accept HTTP requests addressed to localhost from the server itself. But when you're setting things up on a remote or virtual server (like an AWS EC2 instance) you’ll need to tell Nextcloud to expect remote browser requests made to your IP address or domain name. Note how you assign a separate ID number (iterating values 0, 1, 2...) for each domain. See [multiple trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-domains) for `config.php` configuration options
 
-    $ nextcloud.occ config:system:set trusted_domains 0 --value=ipx.xxx.xxx.xxx
-    $ nextcloud.occ config:system:set trusted_domains 1 --value=cloud.mydomain.com
-    $ nextcloud.occ config:system:set trusted_domains 2 --value=cloud.myotherdomain.de
+    $ sudo nextcloud.occ config:system:set trusted_domains 0 --value="ipx.xxx.xxx.xxx"
+    $ sudo nextcloud.occ config:system:set trusted_domains 1 --value="cloud.mydomain.com"
+    $ sudo nextcloud.occ config:system:set trusted_domains 2 --value="cloud.myotherdomain.com"
 
 View trusted domains (iterating values 0, 1, 2...):
 
-    $ sudo snap run nextcloud.occ config:system:get trusted_domains 0
+    $ sudo nextcloud.occ config:system:get trusted_domains 0
 
 Set trusted domains (iterating values 0, 1, 2...):
 
-    $ sudo snap run nextcloud.occ config:system:set trusted_domains 0 --value=cloud.mydomain.com
+    $ sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.mydomain.com"
 
 See [Nextcloud snap `config.php` configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) for more information.
+
+## Set trusted proxy
+
+    $ sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.proxy.ip" ;
+
+## Set default phone region
+
+[country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience)
+
+    $ sudo nextcloud.occ config:system:set default_phone_region --value="US"
 
 ## Configure Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap
 
