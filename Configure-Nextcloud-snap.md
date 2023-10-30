@@ -27,7 +27,7 @@ The device should be available at system boot and mounted by `/etc/fstab`.
 
 Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
 
-## Set extra system monitoring
+## Set network monitoring
 
 The System application requires a bit more access to the system than the snap uses by default (e.g. the ability to monitor network hardware, etc.). If you'd like to utilize those features, you'll need to connect the interface that allows that kind of access:
 
