@@ -41,7 +41,6 @@
 
 * [**CODE & Nextcloud Office configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
 
-* [**HPB-client notify-push configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-HPB-client-push-for-Nextcloud-snap#configure-files-hpb-client-push-for-nextcloud-snap)
 ----
 
 ## [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's)
