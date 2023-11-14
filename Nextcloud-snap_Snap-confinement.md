@@ -2,6 +2,11 @@
 
 [**Snap confinement**](https://snapcraft.io/docs/snap-confinement) is an **Ubuntu security feature**. This is the reason [Nextcloud-snap is not supported on non-**Ubuntu** distributions](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro). So unless you allow the Snap to [connect removable media](https://github.com/nextcloud-snap/nextcloud-snap#removable-media) in `/mnt` or `/media` you will not be able to access any other directory or device outside of confinement. 
 
+> INFO: 
+> 
+>Snaps do this by way of [interfaces 17](https://snapcraft.io/docs/supported-interfaces). One of the interfaces is called `removable-media`, which grants access to the host’s `/media` and `/mnt` directories. That’s how the snap can access other disks. Without that interface it can only read/write in a few very specific places.
+>
+
 > @kyrofa
 > INFO: 
 > 
