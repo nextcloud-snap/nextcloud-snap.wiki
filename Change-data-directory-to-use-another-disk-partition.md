@@ -34,6 +34,8 @@ The partition you want to use must be mounted _somewhere_ in `/media/` or `/mnt/
         $ sudo mkdir -p /media/nextcloud
         $ sudo chown -R root:root /media/nextcloud
 
+    **Important:** Posix permissions take the _entire_ path into account. Even if the `data` directory above is writable by root, if any part of the path above it (e.g. `/media`, or `/media/nextcloud`) is not accessible by root, it will not be able to access `data` either.
+
 2. Stop the snap from running for a moment:
 
         $ sudo snap stop nextcloud
