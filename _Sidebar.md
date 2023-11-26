@@ -19,7 +19,7 @@
 
 * [**Managing cron**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
 
-* [**Managing encryption**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-encryption)
+* [**Managing HTTP encryption (HTTPS)**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS))
 
 * [**HTTP/HTTPS port configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
 
