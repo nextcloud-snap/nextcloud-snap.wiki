@@ -67,6 +67,12 @@ $ sudo nextcloud.disable-https
 $ sudo rm -rf /var/snap/nextcloud/current/certs
 ```
 
+* add required empty directories:
+
+```
+$ sudo mkdir -p /var/snap/nextcloud/current/certs/certbot
+```
+
 * pretend you’re **enabling HTTPS** for the first time, using only the domains you want:
 
 ```
