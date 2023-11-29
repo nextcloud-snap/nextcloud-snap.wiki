@@ -105,7 +105,7 @@ ff02::2 ip6-allrouters
 ```
 or issue command on host
 
-    $ sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.reverse.proxy.ip"
+    sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.reverse.proxy.ip"
 
 
 ## Local DNS
