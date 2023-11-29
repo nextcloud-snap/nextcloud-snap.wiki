@@ -8,7 +8,7 @@ The only thing we recommend you do up front is enable HTTPS. Nextcloud snap **in
 
 Enable Lets Encrypt in Nextcloud snap:
 
-    $ sudo nextcloud.enable-https lets-encrypt
+    sudo nextcloud.enable-https lets-encrypt
 
 Enter email address and domain/subdomain to get your SSL certificate
 
@@ -16,7 +16,7 @@ Enter email address and domain/subdomain to get your SSL certificate
 
 The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in `/media` or `/mnt` for data), you need to give the snap permission to access removable media by connecting that interface:
 
-    $ sudo snap connect nextcloud:removable-media
+    sudo snap connect nextcloud:removable-media
 
 Removable media can be any device (e.g. external-disk-partition, NFS-network mount, SSHFS-network mount etc.). 
 The device should be available at system boot and mounted by `/etc/fstab`.
@@ -31,7 +31,7 @@ Removable media **must** be mounted to either `/media` or `/mnt` as **root** wit
 
 The System application requires a bit more access to the system than the snap uses by default (e.g. the ability to monitor network hardware, etc.). If you'd like to utilize those features, you'll need to connect the interface that allows that kind of access:
 
-    $ sudo snap connect nextcloud:network-observe
+    sudo snap connect nextcloud:network-observe
 
 ## PHP Memory limit configuration
 
@@ -41,11 +41,11 @@ log, you may need to set this to a higher value.
 
 If you'd like to set the memory limit to a higher value (say, 512M), run:
 
-    $ sudo snap set nextcloud php.memory-limit=512M
+    sudo snap set nextcloud php.memory-limit=512M
 
 To set it to be unlimited (not recommended), use -1:
 
-    $ sudo snap set nextcloud php.memory-limit=-1
+    sudo snap set nextcloud php.memory-limit=-1
 
 ## Cron interval configuration
 
@@ -53,11 +53,11 @@ Note that Nextcloud snap includes a service that runs cron.php every 15 minutes,
 
 To adjust it (say, 10 minutes) simply run:
 
-    $ sudo snap set nextcloud nextcloud.cron-interval=10m
+    sudo snap set nextcloud nextcloud.cron-interval=10m
 
 If you want to disable the cron completely, run:
 
-    $ sudo snap set nextcloud nextcloud.cron-interval=-1
+    sudo snap set nextcloud nextcloud.cron-interval=-1
 
 To re enable it again simply set the `nextcloud.cron-interval` snap variable to a value that isn't `-1`
 
@@ -67,11 +67,11 @@ See [Managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managi
 
 By default, the snap does not enable HTTP compression. To enable it, run:
 
-    $ sudo snap set nextcloud http.compression=true
+    sudo snap set nextcloud http.compression=true
 
 To disable it, run:
 
-    $ sudo snap set nextcloud http.compression=false
+    sudo snap set nextcloud http.compression=false
 
 ## Adding trusted domains
 
@@ -79,9 +79,9 @@ By default, Nextcloud snap will accept HTTP requests addressed to localhost from
 
 Set trusted domains (iterating values 0, 1, 2...):
 
-    $ sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.yourdomain.com"
-    $ sudo nextcloud.occ config:system:set trusted_domains 1 --value="cloud.yourseconddomain.com"
-    $ sudo nextcloud.occ config:system:set trusted_domains 2 --value="cloud.yourotherdomain.com"
+    sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.yourdomain.com"
+    sudo nextcloud.occ config:system:set trusted_domains 1 --value="cloud.yourseconddomain.com"
+    sudo nextcloud.occ config:system:set trusted_domains 2 --value="cloud.yourotherdomain.com"
 
 See [Nextcloud snap `config.php` configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) for more information.
 
@@ -91,7 +91,7 @@ When you're running Nextcloud snap behind a proxy the snap needs to know about t
 
 Set trusted proxies (iterating values 0, 1, 2...):
 
-    $ sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.reverse.proxy.ip"
+    sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.reverse.proxy.ip"
 
 ## Set default phone region
 
@@ -103,7 +103,7 @@ edit `config.php` and add/edit line in `config.php`
 ```
 or issue command on host:
 
-    $ sudo nextcloud.occ config:system:set default_phone_region --value="US"
+    sudo nextcloud.occ config:system:set default_phone_region --value="US"
 
 ## Configure Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap
 
