@@ -14,8 +14,7 @@ The device should be available at system boot and mounted by `/etc/fstab`.
 Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
 
 ```
-$ sudo snap connect nextcloud:removable-media
-
+sudo snap connect nextcloud:removable-media
 ```
 **common error message** when media is not connected to Snap
 ```
