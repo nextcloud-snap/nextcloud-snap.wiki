@@ -6,7 +6,7 @@
 ## Nextcloud management console usage
 
 ```
-$ sudo nextcloud.occ
+sudo nextcloud.occ
 ```
 > **Tip:**
 >
@@ -21,37 +21,37 @@ $ sudo nextcloud.occ --help
 
 ### View status
 ```
-$ sudo nextcloud.occ status
+sudo nextcloud.occ status
 ```
 
 ### List console functions 
 ```
-$ sudo nextcloud.occ list
+sudo nextcloud.occ list
 ```
 
 ### View apps in Nextcloud
 ```
-$ sudo nextcloud.occ app:list
+sudo nextcloud.occ app:list
 ```
 
 ### Enable apps
 ```
-$ sudo nextcloud.occ app:enable appname
+sudo nextcloud.occ app:enable appname
 ```
 
 ### Disable apps
 ```
-$ sudo nextcloud.occ app:disable appname
+sudo nextcloud.occ app:disable appname
 ```
 
 ### Update apps
 ```
-$ sudo nextcloud.occ app:update appname
+sudo nextcloud.occ app:update appname
 ```
 
 ### Update all apps
 ```
-$ sudo nextcloud.occ app:update --all
+sudo nextcloud.occ app:update --all
 ```
 
 ### Further app functions:
@@ -83,15 +83,15 @@ Successfully reset password for USERNAME
 
 ### Reset admin password
 ```
-$ sudo nextcloud.occ user:resetpassword admin
+sudo nextcloud.occ user:resetpassword admin
 ```
 
 ### Add user
 ```
-$ sudo nextcloud.occ user:add USERNAME
+sudo nextcloud.occ user:add USERNAME
 ```
 
 ### Repair Nextcloud
 ```
-$ sudo nextcloud.occ maintenance:repair
+sudo nextcloud.occ maintenance:repair
 ```
