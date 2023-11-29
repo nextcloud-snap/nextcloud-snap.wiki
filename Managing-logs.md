@@ -33,22 +33,22 @@ Logs for MySQL:     `/var/snap/nextcloud/current/logs/mysql_errors.log`
 
 ### MySQL
 ```
-$ snap logs -f nextcloud.mysql
+snap logs -f nextcloud.mysql
 ```
 
 ### PHP
 ```
-$ snap logs -f nextcloud.php-fpm
+snap logs -f nextcloud.php-fpm
 ```
 
 ### Apache
 ```
-$ snap logs -f nextcloud.apache
+snap logs -f nextcloud.apache
 ```
 
 ### Nextcloud Fixer
 ```
-$ snap logs -f nextcloud.nextcloud-fixer
+snap logs -f nextcloud.nextcloud-fixer
 ```
 
 ## Issue debugging skript
