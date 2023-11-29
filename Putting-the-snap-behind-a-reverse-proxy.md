@@ -9,7 +9,7 @@ We'll use (1) here since it's easy, and it's easy to apply the lessons learned t
 
 So let's change the snap ports away from 80 for HTTP and 443 for HTTP, to 81 and 444, respectively:
 
-    $ sudo snap set nextcloud ports.http=81 ports.https=444
+    sudo snap set nextcloud ports.http=81 ports.https=444
 
 See [port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration) for more details.
 
@@ -119,7 +119,7 @@ http {
 
 Now create that directory:
 
-    $ sudo mkdir /etc/nginx/tcpconf.d
+    sudo mkdir /etc/nginx/tcpconf.d
 
 And add a new configuration file called `/etc/nginx/tcpconf.d/nextcloud` and make it look something like this:
 
@@ -137,7 +137,7 @@ Now restart NGINX, and you should be up and running. You can continue to use `ne
 
 **Note:** Nextcloud's automatic hostname detection can fail when behind a proxy; you might notice it redirecting incorrectly. If this happens, override the automatic detection (including the port if necessary), e.g.:
 
-    $ sudo nextcloud.occ config:system:set overwritehost --value="example.com:81"
+    sudo nextcloud.occ config:system:set overwritehost --value="example.com:81"
 
 
 ## NGINX Optional Custom Path Location For Reverse Proxy
