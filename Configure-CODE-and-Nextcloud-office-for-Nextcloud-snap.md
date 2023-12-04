@@ -51,7 +51,7 @@ or issue command:
 
 ###  5. Configure CODE
 
-**5a.** Configure CODE & Office for **AMD64**: \
+**5a.** Configure CODE & Office for Nextcloud snap on **AMD64**: \
 These steps (in sequence) are required to reconfigure/reset and configure CODE & Nextcloud office on Nextcloud snap.
 
   1. **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode`
@@ -61,7 +61,7 @@ These steps (in sequence) are required to reconfigure/reset and configure CODE &
   5. **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
   6. **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode`
 
- **5b.** Configure CODE & Office for **ARM64**: \
+ **5b.** Configure CODE & Office for Nextcloud snap on **ARM64**: \
 These steps (in sequence) are required to reconfigure/reset and configure CODE & Nextcloud office on Nextcloud snap.
 
    1. **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode_arm64`
