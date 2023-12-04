@@ -39,17 +39,25 @@ or issue command:
 
     sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.proxy.ip" ;
 
- **5. Configure CODE & Office**: \
+ **5a. Configure CODE & Office AMD64**: \
 These steps (in sequence) are required to reconfigure/reset and configure CODE & Nextcloud office on Nextcloud snap.
 
   * 5.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode` \
-*(for arm64: `sudo nextcloud.occ app:disable richdocumentscode_arm64`)*
   * 5.2 **disable Office**: `sudo nextcloud.occ app:disable richdocuments` 
   * 5.3 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
   * 5.4 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
   * 5.5 **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
   * 5.6 **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode` \
-*(for arm64: `sudo nextcloud.occ app:enable richdocumentscode_arm64`)*
+
+ **5b. Configure CODE & Office ARM64**: \
+These steps (in sequence) are required to reconfigure/reset and configure CODE & Nextcloud office on Nextcloud snap.
+
+  * 5.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode_arm64`
+  * 5.2 **disable Office**: `sudo nextcloud.occ app:disable richdocuments` 
+  * 5.3 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
+  * 5.4 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
+  * 5.5 **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
+  * 5.6 **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode_arm64`
 
 You should get a green check if you've followed the above sequence. 
 
