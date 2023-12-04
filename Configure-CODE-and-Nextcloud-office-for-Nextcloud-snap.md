@@ -12,7 +12,17 @@ sudo apt install fontconfig glibc-source
 ###  2. Set Hostname
 
 Set host in `/etc/hosts` on host:  See [**Hosts & FQDN**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
+```
+127.0.0.1       localhost
+127.0.1.1       your.domain.xyz hostname
 
+## The following lines are desirable for IPv6 capable hosts
+::1     ip6-localhost ip6-loopback
+fe00::0 ip6-localnet
+ff00::0 ip6-mcastprefix
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
+```
 
 ###  3. Set overwrite-cli in Config-php
 
@@ -40,25 +50,25 @@ or issue command:
 
 ###  5. Configure CODE
 
-5a. Configure CODE & Office **AMD64**: \
+**5a.** Configure CODE & Office **AMD64**: \
 These steps (in sequence) are required to reconfigure/reset and configure CODE & Nextcloud office on Nextcloud snap.
 
-  * 5a.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode`
-  * 5a.2 **disable Office**: `sudo nextcloud.occ app:disable richdocuments` 
-  * 5a.3 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
-  * 5a.4 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
-  * 5a.5 **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
-  * 5a.6 **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode`
+  1. **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode`
+  2. **disable Office**: `sudo nextcloud.occ app:disable richdocuments` 
+  3. **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
+  4. **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
+  5. **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
+  6. **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode`
 
- 5b. Configure CODE & Office **ARM64**: \
+ **5b.** Configure CODE & Office **ARM64**: \
 These steps (in sequence) are required to reconfigure/reset and configure CODE & Nextcloud office on Nextcloud snap.
 
-  * 5b.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode_arm64`
-  * 5b.2 **disable Office**: `sudo nextcloud.occ app:disable richdocuments` 
-  * 5b.3 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
-  * 5b.4 **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
-  * 5b.5 **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
-  * 5b.6 **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode_arm64`
+   1. **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode_arm64`
+   2. **disable Office**: `sudo nextcloud.occ app:disable richdocuments` 
+   3. **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
+   4. **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
+   5. **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
+   6. **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode_arm64`
 
 You should get a green check if you've followed the above sequence. 
 
