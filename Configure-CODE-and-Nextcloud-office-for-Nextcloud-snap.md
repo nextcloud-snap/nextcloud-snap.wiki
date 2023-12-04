@@ -8,7 +8,7 @@
 ```
 sudo apt install fontconfig glibc-source
 ```
- **2. Set host in `/etc/hosts` on host**:  See [hosts and FQDN](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
+ **2. Set host in `/etc/hosts` on host**:  See [**Hosts & FQDN**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
 
  **3. Set `overwrite.cli.url` in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** by adding the following line to your configuration: 
 ```
