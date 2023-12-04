@@ -4,7 +4,8 @@
 > - The Nextcloud snap handles SSL itself and is accessed directly via https and port forwarding without a reverse proxy or local DNS.
 > - The Nextcloud snap is behind a reverse proxy which handles SSL and redirects only http to the Nextcloud snap.
 
-###  1. Install missing packages on host:   
+###  1. Install missing packages
+Install missing packages on host: 
 ```
 sudo apt install fontconfig glibc-source
 ```
@@ -26,7 +27,7 @@ ff02::2 ip6-allrouters
 
 ###  3. Set overwrite-cli in Config-php
 
-Set `overwrite.cli.url` in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** by adding the following line to your configuration: 
+Set `overwrite.cli.url` in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) by adding the following line to your configuration: 
 ```
   'overwrite.cli.url' => 'https://cloud.yourdomain.com',
 ```
@@ -37,7 +38,7 @@ or issue command:
 
 ### 4. Set trusted proxy in Config-php
 
-Set [trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** if your Nextcloud snap is behind a reverse proxy. 
+Set [trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) if your Nextcloud snap is behind a reverse proxy. 
 ```
   'trusted_proxies' => 
     array (
