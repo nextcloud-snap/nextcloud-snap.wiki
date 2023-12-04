@@ -4,13 +4,19 @@
 > - The Nextcloud snap handles SSL itself and is accessed directly via https and port forwarding without a reverse proxy or local DNS.
 > - The Nextcloud snap is behind a reverse proxy which handles SSL and redirects only http to the Nextcloud snap.
 
- **1. Install missing packages on host**:   
+###  1. Install missing packages on host:   
 ```
 sudo apt install fontconfig glibc-source
 ```
- **2. Set host in `/etc/hosts` on host**:  See [**Hosts & FQDN**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
 
- **3. Set `overwrite.cli.url` in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** by adding the following line to your configuration: 
+###  2. Set Hostname
+
+Set host in `/etc/hosts` on host:  See [**Hosts & FQDN**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
+
+
+###  3. Set overwrite-cli in Config-php
+
+Set `overwrite.cli.url` in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** by adding the following line to your configuration: 
 ```
   'overwrite.cli.url' => 'https://cloud.yourdomain.com',
 ```
@@ -18,7 +24,10 @@ or issue command:
 
     sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.yourdomain.com"
 
-**4. Set [trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** if your Nextcloud snap is behind a reverse proxy. 
+
+### 4. Set trusted proxy in Config-php
+
+Set [trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)** if your Nextcloud snap is behind a reverse proxy. 
 ```
   'trusted_proxies' => 
     array (
@@ -29,7 +38,9 @@ or issue command:
 
     sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.proxy.ip" ;
 
- **5a. Configure CODE & Office AMD64**: \
+###  5. Configure CODE
+
+5a. Configure CODE & Office **AMD64**: \
 These steps (in sequence) are required to reconfigure/reset and configure CODE & Nextcloud office on Nextcloud snap.
 
   * 5a.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode`
@@ -39,7 +50,7 @@ These steps (in sequence) are required to reconfigure/reset and configure CODE &
   * 5a.5 **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
   * 5a.6 **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode`
 
- **5b. Configure CODE & Office ARM64**: \
+ 5b. Configure CODE & Office **ARM64**: \
 These steps (in sequence) are required to reconfigure/reset and configure CODE & Nextcloud office on Nextcloud snap.
 
   * 5b.1 **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode_arm64`
