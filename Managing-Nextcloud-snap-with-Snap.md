@@ -122,7 +122,7 @@ sudo snap stop nextcloud
 ```
 sudo snap save nextcloud
 ```
- 3. **Start Nextcloud** (see step 1.)
+ 3. **Start Nextcloud** (optional see 1.)
 ``` 
 sudo snap start nextcloud#
 ```
