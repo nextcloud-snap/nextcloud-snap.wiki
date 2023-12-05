@@ -114,22 +114,36 @@ or defined [channel](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Relea
 
 ## Backup Nextcloud snap using snap snapshots
 
-* `sudo snap stop nextcloud`
-* `sudo snap save nextcloud`
-* `sudo snap start nextcloud`
-* find snapshot (`*.zip`) in `/var/lib/snapd/snapshots` and copy/move to backup media
+ 1. **Stop Nextcloud** (optional but recommended)
+```
+sudo snap stop nextcloud
+```
+ 2. **Create snapshot**
+```
+sudo snap save nextcloud
+```
+ 3. **Start Nextcloud** (see step 1.)
+``` 
+sudo snap start nextcloud#
+```
+ 4. **Find snapshot** (`*.zip`) in `/var/lib/snapd/snapshots` and copy/move to backup media
+
+The above procedure may be skripted ([example script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_snap-snapshot.md))
 
 ## Restore Nextcloud snap using snap snapshots 
 
-* when moving to new device, be sure to install Nextcloud snap first
-* snap restore replaces previous installation incl. certs, DB and data
-* see documentation in `snap restore --help` and [snapcraft](https://snapcraft.io/docs/snapshots#heading--restoring)
+> * When moving to new device, be sure to install Nextcloud snap first
+> * Snap restore replaces previous installation incl. certs, DB and data
+> * See documentation in `snap restore --help` and [snapcraft](https://snapcraft.io/docs/snapshots#heading--restoring)
 
-1\. copy snapshot (`*.zip`) from backup media to `/var/lib/snapd/snapshots`
+1. **Copy snapshot** (`*.zip`) from backup media to `/var/lib/snapd/snapshots`
 
-2\. discover snapshot-ID using `snap saved`
+2. **Discover snapshot-ID** using `snap saved`
 
-3\. issue command `sudo snap restore "snapshot-ID"`
+3. **Restore snapshot** 
+```
+sudo snap restore "snapshot-ID"
+```
 
 ## Remove snap snapshot
 
