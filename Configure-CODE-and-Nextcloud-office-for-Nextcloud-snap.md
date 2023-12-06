@@ -15,7 +15,9 @@ sudo apt install fontconfig glibc-source
 
 ###  2. Set Hostname
 
-Set host in `/etc/hosts` on host:  See [**Hosts & FQDN**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
+Set host in `/etc/hosts` on host, see [**Hosts & FQDN**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
+
+Example:
 ```
 127.0.0.1       localhost
 127.0.1.1       your.domain.xyz hostname
@@ -74,7 +76,7 @@ These steps (in sequence) are required to reconfigure/reset and configure CODE &
    5. **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
    6. **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode_arm64`
 
-You should get a green check if you've followed the above sequence. 
+You should get a green check if you've followed the above sequence for your device. 
 
 ![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/c89e641d-ec54-4081-8e2d-7841b3b86072)
 
@@ -86,8 +88,7 @@ You should get a green check if you've followed the above sequence.
 
 <img src="https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/8afc6365-07e8-4ad4-b81b-9fd4fa9de0c9" alt="Your image title" width="250"/>
 
-- First load after CODE app install or upgrade or after server restart [could take a while](https://github.com/CollaboraOnline/richdocumentscode#implementation), so be patient
-- Check memory limits, see [configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#php-memory-limit-configuration)
+- First load after CODE app install or upgrade or after server restart **could take a while** [see](https://github.com/CollaboraOnline/richdocumentscode#implementation), so be patient
 - Double check steps **1** to **4**
 - Double check step **5**
 - For **ARM64** devices: There is an actual upstream issue with ARM64 devices since v23.5.5. \
