@@ -61,8 +61,8 @@ These steps (in sequence) are required to reconfigure/reset and configure CODE &
 
   1. **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode`
   2. **disable Office**: `sudo nextcloud.occ app:disable richdocuments` 
-  3. **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
-  4. **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
+  3. **delete configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
+  4. **delete configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
   5. **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
   6. **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode`
 
@@ -71,8 +71,8 @@ These steps (in sequence) are required to reconfigure/reset and configure CODE &
 
    1. **disable CODE**: `sudo nextcloud.occ app:disable richdocumentscode_arm64`
    2. **disable Office**: `sudo nextcloud.occ app:disable richdocuments` 
-   3. **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
-   4. **delete old configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
+   3. **delete configs**: `sudo nextcloud.occ config:app:delete richdocuments public_wopi_url`
+   4. **delete configs**: `sudo nextcloud.occ config:app:delete richdocuments wopi_url`
    5. **enable Office**: `sudo nextcloud.occ app:enable richdocuments`
    6. **enable CODE**: `sudo nextcloud.occ app:enable richdocumentscode_arm64`
 
