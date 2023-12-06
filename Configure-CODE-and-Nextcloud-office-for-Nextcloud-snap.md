@@ -29,11 +29,11 @@ ff02::2 ip6-allrouters
 
 Set `overwrite.cli.url` in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) by adding the following line to your configuration: 
 ```
-  'overwrite.cli.url' => 'https://cloud.yourdomain.com',
+  'overwrite.cli.url' => 'https://your.domain.xyz',
 ```
 or issue command:
 
-    sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.yourdomain.com"
+    sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://your.domain.xyz"
 
 
 ### 4. Set trusted proxy in Config-php
