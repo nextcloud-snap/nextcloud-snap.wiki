@@ -83,8 +83,7 @@ You should get a green check if you've followed the above sequence.
 
 <img src="https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/8afc6365-07e8-4ad4-b81b-9fd4fa9de0c9" alt="Your image title" width="250"/>
 
-- First load could take a while, be patient
-- First load after CODE app upgrade could take a while, be patient
+- First load after CODE app install or upgrade or after server restart [could take a while](https://github.com/nextcloud-snap/nextcloud-snap/issues/2622#issuecomment-1842134362), be patient
 - Double check steps **1** to **4**
 - Double check step **5**
 - For **ARM64** devices: There is an actual upstream issue with ARM64 devices since v23.5.5. \
