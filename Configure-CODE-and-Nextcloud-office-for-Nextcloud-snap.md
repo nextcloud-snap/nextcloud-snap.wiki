@@ -90,7 +90,6 @@ You should get a green check if you've followed the above sequence for your devi
 
 - First load after CODE app install, upgrade or after server restart **could take a while**, so be patient. See [here](https://github.com/CollaboraOnline/richdocumentscode#implementation)
 - Double check steps **1** to **4**
-- Double check step **5**
 - For **ARM64** devices: There is an actual upstream issue with ARM64 devices since v23.5.5. \
 Keep tracking and help with providing your system and setup information [here](https://github.com/CollaboraOnline/richdocumentscode/issues/226)
 
