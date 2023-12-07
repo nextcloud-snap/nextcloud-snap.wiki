@@ -1,10 +1,10 @@
 # Managing `cron` in Nextcloud snap
 
-### View `cron` configuration with "get":
+### View `cron` configuration with "get"
 ```
 sudo snap get nextcloud nextcloud.cron-interval
 ```
-### Set `cron` configuration with "set":
+### Set `cron` configuration with "set"
 
 value =10 in minutes
 ```
