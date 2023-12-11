@@ -47,13 +47,13 @@ I'm runnning these commands on a fully up-to-date Ubuntu 18.04, they are unteste
 
 This will download both the snap and the store assertion (store signature for the snap). You can optionally specify the channel, it will default to using stable:
 
-    $ snap download nextcloud [--channel=14/candidate]
+    snap download nextcloud [--channel=14/candidate]
 
 ### Unpack the snap
 
 We're doing this so that we can modify it (otherwise we wouldn't be able to write to the squashfs image):
 
-    $ unsquashfs nextcloud_10079.snap
+    unsquashfs nextcloud_10079.snap
 
 That unpacks by default to a directory named "squashfs-root".
 
@@ -61,7 +61,7 @@ That unpacks by default to a directory named "squashfs-root".
 
 We can use `snap try` to install the snap in read/write mode now that we've unpacked it:
 
-    $ sudo snap try squashfs-root
+    sudo snap try squashfs-root
 
 ### Use nextcloud and tinker away
 
@@ -71,7 +71,7 @@ The snap will fire up after the `snap try` command and start listening on port 8
 
 When you're satisfied with your tinkering, you can uninstall the Nextcloud snap like normal, getting rid of the config and all data:
 
-    $ sudo snap remove nextcloud
+    sudo snap remove nextcloud
 
 ## Testing pull requests
 
@@ -87,16 +87,27 @@ Whenever someone creates (or pushes an update to) a pull request, a snap is auto
 
 You can test out the changes you see in the pull request by installing the snap from that channel:
 
-    $ sudo snap install nextcloud --channel=beta/pr-<number>
+    sudo snap install nextcloud --channel=beta/pr-<number>
+or
+    
+    sudo snap install nextcloud --channel=latest/beta
+
 
 Setup testing instance per script (optional)
 
-Example script:
+* install nextcloud snap latest/beta on testing host
+* complete nextcloud initialisation
+* run testing script
+* run tests
+
+Example script: assumes you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
 
 ```
  #!/bin/bash
 ##############################################################
 # Setup Nextcloud snap test instance
+# This script assumes running your test instance behind a 
+# reverse proxy managing encryption
 ##############################################################
 # backup working config.php
 	sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/nextcloud/config/config.php.bak ;
@@ -139,17 +150,17 @@ exit
 
 Once you're done testing, simply remove the snap:
 
-    $ sudo snap remove nextcloud
+    sudo snap remove nextcloud
 
 ## Existing installs
 
 It's **not recommended** to test out half-baked pull requests on running instances. If you wish to disregard this warning, you can update an existing instance with:
 
-    $ sudo snap refresh nextcloud --channel=latest/beta/pr-<number>
+    sudo snap refresh nextcloud --channel=latest/beta/pr-<number>
 
 Make sure to revert back to where you were once you've completed your testing:
 
-    $ sudo snap revert nextcloud
+    sudo snap revert nextcloud
 
 
 ----
