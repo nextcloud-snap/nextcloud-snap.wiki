@@ -166,5 +166,4 @@ Make sure to revert back to where you were once you've completed your testing:
 
     sudo snap revert nextcloud
 
-
 ----
