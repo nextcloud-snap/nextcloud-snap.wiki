@@ -95,17 +95,21 @@ or
 
 Setup testing instance per script (optional)
 
-* install nextcloud snap latest/beta on testing host
-* complete nextcloud initialisation
-* run testing script
-* run tests
+For testing it helps to automate installation thus maintaining a reproducible environment. Assuming you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
 
-Example script: assumes you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
+* install nextcloud snap latest/beta on testing host see [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
+* complete nextcloud initialisation see [first start](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#first-start)
+* run automated testing script (see example below)
+* check logs or run the [debugging script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script)
+
+Example script: 
 
 ```
  #!/bin/bash
 ##############################################################
-# Setup Nextcloud snap test instance
+# Script description  -scubamuc- https://scubamuc.github.io/ #
+##############################################################
+# Setup Nextcloud snap testing environment for nextcloud-snap
 # This script assumes running your test instance behind a 
 # reverse proxy managing encryption
 ##############################################################
@@ -113,7 +117,7 @@ Example script: assumes you're running your tests behind a [reverse proxy](https
 	sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/nextcloud/config/config.php.bak ;
 # set overwrite.cli.url
 	sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.yourdomain.com" ;
-# set overwritehostprotocol
+# set overwrite host protocol
 	sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
 # set trusted proxy
 	sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.proxy.ip" ;
