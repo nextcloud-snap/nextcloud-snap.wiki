@@ -102,6 +102,8 @@ Example script:
 	sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/nextcloud/config/config.php.bak ;
 # set overwrite.cli.url
 	sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.yourdomain.com" ;
+# set overwritehostprotocol
+	sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
 # set trusted proxy
 	sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.proxy.ip" ;
 # set default phone region
