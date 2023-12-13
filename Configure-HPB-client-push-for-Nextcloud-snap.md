@@ -51,9 +51,7 @@ WantedBy = multi-user.target
 Enable the reverse proxy configuration for notify_push using the following command: \
 `sudo snap set nextcloud http.notify-push-reverse-proxy=true`
 
-### E. Install & Setup Nextcloud app
+### E. Setup Nextcloud app
 
-1. Install the app "Client Push" from the app store: \
-`sudo nextcloud.occ app:enable notify_push`
-2. Setup the app via the following the command: \
+Setup the app via the following the command: \
 `sudo nextcloud.occ notify_push:setup https://cloud.example.com/push`
