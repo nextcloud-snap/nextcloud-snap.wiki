@@ -23,7 +23,7 @@ Install the app "Client Push" via App Store or via `sudo nextcloud.occ app:enabl
 Description = Push daemon for Nextcloud clients
 
 [Service]
-Environment=SOCKET_PATH=unix:/tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/notify_push.sock
+Environment=SOCKET_PATH=/tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/notify_push.sock
 Environment=DATABASE_URL=mysql://nextcloud:CHANGEME@localhost/nextcloud?socket=/tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/mysql.sock
 Environment=REDIS_URL=redis+unix:///tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/redis.sock
 ExecStart=/var/snap/nextcloud/current/nextcloud/extra-apps/notify_push/bin/ARCHITECTURE/notify_push /var/snap/nextcloud/current/nextcloud/config/config.php
