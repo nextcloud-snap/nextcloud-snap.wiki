@@ -56,4 +56,4 @@ Enable the reverse proxy configuration for notify_push using the following comma
 1. Install the app "Client Push" from the app store: \
 `sudo nextcloud.occ app:enable notify_push`
 2. Setup the app via the following the command: \
-`sudo nextcloud.occ notify_push:setup https://cloud.example.com`
+`sudo nextcloud.occ notify_push:setup https://cloud.example.com/push`
