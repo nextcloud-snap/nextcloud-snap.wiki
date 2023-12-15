@@ -30,7 +30,8 @@ sudo snap stop --disable $SERVICE
 
 Example:
 ```
-sudo snap stop --disable nextcloud.renew-certs```
+sudo snap stop --disable nextcloud.renew-certs
+```
 
 ### Check renew service in Nextcloud snap
 
