@@ -117,6 +117,10 @@ edit `config.php` and add/edit line in `config.php`
 ```
 'share_folder' => '/SHARE_with_others',
 ```
+or issue command on host:
+```
+sudo nextcloud.occ config:system:set share_folder --value="/SHARE_with_others"
+```
 
 ## Setting default folder for shared with me
 
@@ -124,6 +128,10 @@ edit `config.php` and add/edit line in `config.php`
 
 ```
 'share_folder' => '/SHARED_with_me',
+```
+or issue command on host:
+```
+sudo nextcloud.occ config:system:set share_folder --value="/SHARED_with_me"
 ```
 
 ## Remove signup link
@@ -133,4 +141,8 @@ edit `config.php` and add/edit line in `config.php`
 ```
 'simpleSignUpLink.shown' => false,
 
+```
+or issue command on host:
+```
+sudo nextcloud.occ config:system:set simpleSignUpLink.shown --value="false"
 ```
