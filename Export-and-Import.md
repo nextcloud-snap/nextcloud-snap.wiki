@@ -66,4 +66,5 @@ Available options:
 > The path needs to be available from within [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap), so copy/move the export into `/var/snap/nextcloud/common/` or `/var/snap/nextcloud/current/` somewhere. User **root** needs to be the owner.
 
 ----
+See also [backup, restore & migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
 
