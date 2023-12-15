@@ -61,7 +61,7 @@ add the following lines:
 ```
 or issue command on host:
 
-    $ sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.reverse.proxy.ip"
+    sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.reverse.proxy.ip"
 
 ## [Configure FQDN for Nextcloud snap instance behind reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-for-nextcloud-snap-instance-vm-or-container-behind-reverse-proxy-with-termination)
 
