@@ -7,11 +7,15 @@ The Nextcloud snap encryption and certificate renewal services may be [disabled]
 
 * Stop and disable encryption:
 
-`sudo nextcloud.disable-https lets-encrypt`
+```
+sudo nextcloud.disable-https lets-encrypt
+```
 
 * Stop and disable certificate renewal service:
 
-`sudo snap stop --disable nextcloud.renew-certs`
+```
+sudo snap stop --disable nextcloud.renew-certs
+```
 
 ----
 ## NGINX proxy manager settings
