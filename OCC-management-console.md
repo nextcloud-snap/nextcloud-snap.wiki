@@ -16,7 +16,7 @@ sudo nextcloud.occ
 
 ### Nextcloud management console help
 ```
-$ sudo nextcloud.occ --help
+sudo nextcloud.occ --help
 ```
 
 ### View status
