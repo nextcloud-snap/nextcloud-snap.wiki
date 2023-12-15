@@ -61,7 +61,7 @@ By default, the data directory in Nextcloud-snap is
 ```` 
 So regardless which procedure is used, the path to the data directory must include the complete path including `.../data` because this is where the required `.ocdata` file is located.
 
-**common error message** for incorrect path in config file
+**Common error message** for incorrect path in config file
 ```
 Error
 Your data directory is invalid.
