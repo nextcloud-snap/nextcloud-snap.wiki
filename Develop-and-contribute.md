@@ -141,7 +141,7 @@ Example script:
 
 ## CODE & Office settings
 # Set overwrite-cli
-sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.my.domain.xyz"
+  sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.my.domain.xyz"
 # 1. Disable CODE
   sudo nextcloud.occ app:disable richdocumentscode ;
 # 2. Disable Nextcloud office
