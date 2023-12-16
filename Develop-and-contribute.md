@@ -116,7 +116,7 @@ Example script:
 # reverse proxy managing encryption
 ##############################################################
 # backup working config.php
-        sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/> ;
+        sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
 # set default phone region
         sudo nextcloud.occ config:system:set default_phone_region --value="US" ;
 # set http compression
