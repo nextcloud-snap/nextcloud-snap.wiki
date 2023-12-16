@@ -106,7 +106,7 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 
 Example script: 
 
-```
+```bash
  #!/bin/bash
 ##############################################################
 # Script description  -scubamuc- https://scubamuc.github.io/ #
@@ -116,15 +116,15 @@ Example script:
 # reverse proxy managing encryption
 ##############################################################
 # backup working config.php
-        sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/>
+        sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/> ;
 # set default phone region
         sudo nextcloud.occ config:system:set default_phone_region --value="US" ;
 # set http compression
         sudo snap set nextcloud http.compression=true ;
 # set trusted proxies
-        sudo nextcloud.occ config:system:set trusted_poxies 0 --value="reverse.proxy.ip"
+        sudo nextcloud.occ config:system:set trusted_poxies 0 --value="reverse.proxy.ip" ;
 # set trusted domains
-        sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.my.domain.xyz"
+        sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.my.domain.xyz" ;
 # set overwritehostprotocol
         sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
 # set email
@@ -141,7 +141,7 @@ Example script:
 
 ## CODE & Office settings
 # Set overwrite-cli
-  sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.my.domain.xyz"
+  sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.my.domain.xyz" ;
 # 1. Disable CODE
   sudo nextcloud.occ app:disable richdocumentscode ;
 # 2. Disable Nextcloud office
