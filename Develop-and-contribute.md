@@ -139,7 +139,9 @@ Example script:
 	sudo nextcloud.occ config:system:set mail_smtppassword --value="smtppassword" ;
 	sudo nextcloud.occ config:system:set mail_smtpsecure --value="ssl" ;
 
+#################################################################################
 ### This section is optional for 3rd party app and may be completely omitted! ###
+#################################################################################
 ## CODE & Office settings
 # Set overwrite-cli
   sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.my.domain.xyz" ;
