@@ -108,13 +108,13 @@ Example script:
 
 ```bash
  #!/bin/bash
-##############################################################
-# Script description  -scubamuc- https://scubamuc.github.io/ #
-##############################################################
+#################################################################################
+         # Script description  -scubamuc- https://scubamuc.github.io/ #
+#################################################################################
 # Setup Nextcloud snap testing environment for nextcloud-snap
-# This script assumes running your test instance behind a 
-# reverse proxy managing encryption
-##############################################################
+# This script assumes you are running your test instance behind a reverse proxy  
+# managing encryption
+#################################################################################
 # backup working config.php
         sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
 # set default phone region
