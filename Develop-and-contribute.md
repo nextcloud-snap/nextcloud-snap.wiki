@@ -95,7 +95,9 @@ or
 
 Setup testing instance per script (optional)
 
-For testing it helps to automate installation thus maintaining a reproducible environment. Assuming you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
+For testing it helps to automate installation thus maintaining a reproducible environment. 
+
+Assuming you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
 
 * install nextcloud snap latest/beta on testing host see [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
 * complete nextcloud initialisation see [first start](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#first-start)
