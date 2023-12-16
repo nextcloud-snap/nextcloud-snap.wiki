@@ -156,9 +156,9 @@ sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.my
 exit
 ```
 
-Once you're done testing, simply remove the snap:
+Once you're done testing, you can completely remove the snap:
 
-    sudo snap remove nextcloud
+    sudo snap remove --purge nextcloud
 
 ## Existing installs
 
