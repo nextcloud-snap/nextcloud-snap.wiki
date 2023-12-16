@@ -92,8 +92,8 @@ or
     
     sudo snap install nextcloud --channel=latest/beta
 
-
-Setup testing instance per script (optional)
+----
+### Setup testing instance per script (optional)
 
 For testing it helps to automate installation thus maintaining a reproducible environment. 
 
@@ -140,7 +140,7 @@ Example script:
 	sudo nextcloud.occ config:system:set mail_smtpsecure --value="ssl" ;
 
 #################################################################################
-### This section is optional for 3rd party app and may be completely omitted! ###
+#   This section is optional for 3rd party app and may be completely omitted!   #
 #################################################################################
 ## CODE & Office settings
 # Set overwrite-cli
@@ -164,6 +164,8 @@ exit
 Once you're done testing, you can completely remove the snap:
 
     sudo snap remove --purge nextcloud
+
+----
 
 ## Existing installs
 
