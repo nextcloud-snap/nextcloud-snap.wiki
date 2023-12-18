@@ -19,6 +19,7 @@
 * Logs for Certbot:   `/var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.log`
 * Logs for MySQL:     `/var/snap/nextcloud/current/logs/mysql_errors.log`
 
+![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/e13549ec-3600-4282-b971-74d4e925bedc)
 
 ## Nextcloud snap service logs
 
