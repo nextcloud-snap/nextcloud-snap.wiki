@@ -119,15 +119,15 @@ Example script:
         sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
 # set default phone region
         sudo nextcloud.occ config:system:set default_phone_region --value="US" ;
-# set http compression
+# set http compression (optional)
         sudo snap set nextcloud http.compression=true ;
-# set trusted proxies
+# set trusted proxies (if reverse proxy is present)
         sudo nextcloud.occ config:system:set trusted_poxies 0 --value="reverse.proxy.ip" ;
 # set trusted domains
         sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.my.domain.xyz" ;
-# set overwritehostprotocol
+# set overwritehostprotocol (optional)
         sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
-# set email
+# set email for admin user (optional)
 	sudo nextcloud.occ config:system:set mail_from_address --value="cloud.admin" ;
 	sudo nextcloud.occ config:system:set mail_smtpmode --value="smtp" ;
 	sudo nextcloud.occ config:system:set mail_sendmailmode --value="smtp" ;
