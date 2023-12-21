@@ -27,7 +27,7 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 ----
 ## **Q: Which apps are included in the default installation of Nextcloud snap?**
 
-The following list of apps are available and functional in the default Nextcloud snap [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#install-nextcloud-snap). 
+The following list of apps are included and functional in the default Nextcloud snap [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#install-nextcloud-snap). 
 
 Note some of the default apps are 3rd party apps, such as `Collabora CODE` and `Nextcloud Office`. These apps are included in the default Nextcloud initialisation routine and need some extra [cofiguration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap).
 
