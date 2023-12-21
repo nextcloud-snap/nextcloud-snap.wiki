@@ -24,7 +24,75 @@ It appears as though the themeing app works fine without the Imagik PHP module e
 The Nextcloud snap does not ship the Imagick PHP module as imagick is a security concern.
 
 > Imagick is a security concern, and as such isn't enabled on purpose. You see this warning if you enable the theming app, because the theming app uses it to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
+----
+## **Q: Which apps are included in the default fresh install of Nextcloud snap?**
 
+The following list of apps are included in the default [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#install-nextcloud-snap). 
+
+Note some of the default apps are 3rd party apps, such as `Collabora CODE` and `Nextcloud Office`. These apps are included in the default Nextcloud initialisation routine and may need some extra [cofiguration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap).
+
+```
+Enabled:
+  - activity:
+  - announcementcenter:
+  - bruteforcesettings: 
+  - calendar: 
+  - circles:
+  - cloud_federation_api: 
+  - comments: 
+  - contacts: 
+  - contactsinteraction: 
+  - dashboard: 
+  - dav: 
+  - external: 
+  - federatedfilesharing:
+  - federation: 
+  - files: 
+  - files_external: 
+  - files_fulltextsearch: 
+  - files_pdfviewer: 
+  - files_reminders: 
+  - files_rightclick: 
+  - files_sharing: 
+  - files_trashbin: 
+  - files_versions: 
+  - firstrunwizard: 
+  - fulltextsearch: 
+  - groupfolders: 
+  - guests: 
+  - impersonate: 
+  - logreader: 
+  - lookup_server_connector: 
+  - mail: 
+  - nextcloud_announcements: 
+  - notes: 
+  - notifications: 
+  - oauth2: 
+  - password_policy: 
+  - photos: 
+  - privacy: 
+  - provisioning_api: 
+  - quota_warning: 
+  - recommendations: 
+  - related_resources: 
+  - richdocuments: 
+  - richdocumentscode: 
+  - serverinfo: 
+  - settings: 
+  - sharebymail:
+  - spreed: 
+  - support: 
+  - survey_client: 
+  - suspicious_login: 
+  - systemtags: 
+  - text: 
+  - theming: 
+  - twofactor_backupcodes: 
+  - user_status: 
+  - viewer: 
+  - weather_status: 
+  - workflowengine: 
+```
 ----
 ## **Q: Nextcloud snap is not working because of **third party app** incompatibility. What can I do?**
 
