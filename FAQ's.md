@@ -25,7 +25,7 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 
 > Imagick is a security concern, and as such isn't enabled on purpose. You see this warning if you enable the theming app, because the theming app uses it to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
 ----
-## **Q: Which apps are included in the default fresh install of Nextcloud snap?**
+## **Q: Which apps are included in the default installation of Nextcloud snap?**
 
 The following list of apps are included in the default [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#install-nextcloud-snap). 
 
