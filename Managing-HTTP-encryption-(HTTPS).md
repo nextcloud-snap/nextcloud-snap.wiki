@@ -1,6 +1,6 @@
 # Managing HTTP encryption (HTTPS) with Lets Encrypt
 
-Nextcloud snap includes a service for automated HTTPS encryption using Lets Encrypt, or self-signed certificates. 
+Nextcloud snap includes a service for automated HTTPS encryption using Lets Encrypt, or self-signed certificates, or custom certificates. 
 
 Enable HTTPS via Lets Encrypt, self-signed certificates, or custom certificates. HTTP will redirect to HTTPS. Non-custom certificates will automatically be kept up-to-date. See `nextcloud.enable-https -h` for more information. Note that it requires `sudo`.
 
