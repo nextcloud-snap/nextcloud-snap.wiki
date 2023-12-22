@@ -51,7 +51,9 @@ Enable self signed certificate:
 sudo /snap/bin/nextcloud.enable-https self-signed
 ```
 
-## Change Nextcloud Lets Encrypt Domain
+## Encrypt from scratch
+
+**Change Nextcloud Lets Encrypt Domain** or **Re-encrypt from scratch** 
 
 1. Disable Lets Encrypt
 2. Remove all current Certificates
