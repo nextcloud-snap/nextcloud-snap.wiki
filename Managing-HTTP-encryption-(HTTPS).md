@@ -52,7 +52,7 @@ sudo journalctl -u snap.nextcloud.renew-certs.service
 Enable self signed certificate:
 
 ```
-sudo /snap/bin/nextcloud.enable-https self-signed
+sudo nextcloud.enable-https self-signed
 ```
 
 ## Lets Encrypt from scratch
