@@ -63,13 +63,13 @@ sudo nextcloud.enable-https self-signed
 2. Remove all current Certificates
 3. Get new Certificates
 
-* **disable HTTPS** (this just removes a symlink, it doesn’t remove any certs):
+* **disable HTTPS** (this just removes a symlink, it doesn’t remove any certificates):
 
 ```
 sudo nextcloud.disable-https
 ```
 
-* **remove all/any certificates** that are there (this includes self-signed certs, Let’s Encrypt certs, everything). Make sure you get this command right, you don’t want to delete anything else in the current/ dir:
+* **remove all/any certificates** that are there (this includes self-signed certs, Let’s Encrypt certificates, everything). Make sure you get this command right, you don’t want to delete anything else in the current/ directory:
 
 ```
 sudo rm -rf /var/snap/nextcloud/current/certs
