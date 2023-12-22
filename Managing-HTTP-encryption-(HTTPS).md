@@ -1,6 +1,6 @@
 # Managing HTTP encryption (HTTPS)
 
-Enable HTTPS via self-signed certificates, Let's Encrypt, or custom certificates. HTTP will redirect to HTTPS. Non-custom certificates will automatically be kept up-to-date. See `nextcloud.enable-https -h` for more information. Note that it requires `sudo`.
+Enable HTTPS via self-signed certificates, Lets Encrypt, or custom certificates. HTTP will redirect to HTTPS. Non-custom certificates will automatically be kept up-to-date. See `nextcloud.enable-https -h` for more information. Note that it requires `sudo`.
 
 ```
 sudo nextcloud.enable-https -h
