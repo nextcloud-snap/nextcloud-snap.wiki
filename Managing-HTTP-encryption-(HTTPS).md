@@ -83,9 +83,9 @@ sudo mkdir -p /var/snap/nextcloud/current/certs/certbot
 sudo nextcloud.enable-https lets-encrypt
 ```
 
-## LetsEncrypt Log
+## Lets Encrypt Log
 
-View letsencrypt log in Netxtcloud-snap:
+View Lets Encrypt log in Netxtcloud snap:
 
 > **Tip:**
 > 
