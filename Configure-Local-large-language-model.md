@@ -8,15 +8,15 @@ In Nextcloud apps install the `Local Large language model` app
 
 On **host** install one or all of the following machine learning models;
 
-gpt4all-falcon
+**gpt4all-falcon**
 
     sudo nextcloud.occ llm:download-model gpt4all-falcon
 
-leo hassiani
+**leo hassiani**
 
     sudo nextcloud.occ llm:download-model leo-hessianai
 
-llama-2
+**llama-2**
 
     sudo nextcloud.occ llm:download-model llama-2
 
