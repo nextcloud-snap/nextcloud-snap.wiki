@@ -4,7 +4,11 @@
 1. In Nextcloud apps install Local Large language model
 2. On host install
 
- `   sudo nextcloud.occ llm:download-model llama-2`
+    sudo nextcloud.occ llm:download-model llama-2`
+or
+    sudo nextcloud.occ llm:download-model gpt4all-falcon
+or
+    sudo nextcloud.occ llm:download-model leo-hessianai
 
 
 3. In Nextcloud open Administrative settings and go to section Local Large language model. You should see status green.
