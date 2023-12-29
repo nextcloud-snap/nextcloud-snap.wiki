@@ -27,7 +27,7 @@ In Nextcloud open Administrative settings and go to section Local Large language
 
 You should see status green.
 
-![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/4eeb6ac3-b9d8-4bfa-9b30-de6ea5fb6842)
+![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/66d8c425-47c6-46a2-bf8f-0fad966bc2c3)
 
 ### 4. Artificial intelligence settings
 
