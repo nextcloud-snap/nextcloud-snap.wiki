@@ -19,7 +19,7 @@ Ensure that the external-storage app is installed in your Nextcloud instance. Re
 
 ### Configure samba on host
 
-Samba should be correctly installed and configured on the host running Nextcloud snap. Both SMB and CIFS file sharing protocol should be installed on the host. Refer to your distribution documentation for information. Refer to your distribution documentation for mounting devices or shares using fstab into the /media/ directory.
+Samba should be correctly installed and configured on the host running Nextcloud snap. Both SMB and CIFS file sharing protocol should be installed on the host. Refer to your distribution documentation for information. Refer to your distribution documentation for mounting devices or shares in `fstab`.
 
 ----
 
