@@ -23,7 +23,7 @@ Samba should be correctly installed and configured on the host running Nextcloud
 
 ----
 
-### Mount-directory
+### Mount directory
 
 Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
 
