@@ -38,7 +38,7 @@ Removable media **must** be mounted to either `/media` or `/mnt` as **root** wit
 **davfs** -- please ensure that **davfs** and/or davfs2 is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.  
 **sftp/ftps** -- please ensure that **FTP**/s and/or **SSH** is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.
 
-### Configure nextcloud external-storage-app
+### Configure external-storage-app
 
 In order to make the above devices or shares available for Nextcloud users or groups the external-device or network-share must be added in **Settings --> External Storage**. Please also refer to your nextcloud manual.
 
@@ -51,7 +51,7 @@ In order to make the above devices or shares available for Nextcloud users or gr
 
 ----
 
-## Connect home directory in Nextcloud snap
+## Connect home directory
 
 In a self-hosted environment on **Ubuntu** where **SSH** is available on the local network, yet blocked externally (firewall/router), you can access any **local non-root** directory, such as your home directory by connecting to local server via SFTP using the [external storage app](https://docs.nextcloud.com/server/25/admin_manual/configuration_files/external_storage_configuration_gui.html#enabling-external-storage-support).
 
