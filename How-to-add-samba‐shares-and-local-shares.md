@@ -31,10 +31,6 @@ Removable media **must** be mounted to either `/media` or `/mnt` as **root** wit
 >
 >**Tipp**: Its **not** recommended to use the "automount" directory `/media/$USER/`. Prefer creating a dedicated directory `/media/nextcloud/` or `/mnt/nextcloud/` and mounting the dedicated directory in `/etc/fstab`.
 
-Mount device or share in `/etc/fstab`
-
-The mount point should be in **/media/** or **/mnt/** in order to be available for nextcloud-snap. Refer to your distribution documentation for editing important files with root privileges.
-
 **Other shares:**
 
 **sshfs** -- please ensure that **sshfs** FUSE-Module is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.  
