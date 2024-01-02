@@ -6,12 +6,13 @@ Due to [Snap confinement](https://snapcraft.io/docs/snap-confinement), adding sa
 
 ### Removable media
 
-Also note that the interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in `/media` for data), you need to give the snap permission to access removable media by connecting that interface:
+Removable media can be any device (e.g. external-disk-partition, NFS-network mount, SSHFS-network mount etc.). The device should be available at system boot and mounted in `/etc/fstab` on host.
+
+Also note that the interface providing the ability to access removable media is not automatically connected upon Nextcloud snap installation, so if you'd like to use external storage (or otherwise use a device in `/media` for data), you need to give Nextcloud snap permission to access removable media by connecting that interface:
 
 ```
 sudo snap connect nextcloud:removable-media
 ```
-
 ### External-storage app
 
 Ensure that the external-storage app is installed in your Nextcloud instance. Refer to your Nextcloud manual for installing apps in your Nextcloud instance.
