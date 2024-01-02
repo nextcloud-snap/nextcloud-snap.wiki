@@ -2,13 +2,13 @@
 
 ----
 
-Due to [Snap confinement](https://snapcraft.io/docs/snap-confinement), adding samba-shares, network-shares and local-shares such as network storage, USB devices and other external storage requires careful configuration.
+Due to [Snap confinement](https://snapcraft.io/docs/snap-confinement), adding samba-shares, network-shares and local-shares such as NAS storage, USB storage and other external storage devices requires careful configuration.
 
 ### Removable media
 
 Removable media can be any device (e.g. external-disk-partition, NFS-network mount, SSHFS-network mount etc.). The device should be available at system boot and mounted in `/etc/fstab` on host.
 
-Also note that the interface providing the ability to access removable media is not automatically connected upon Nextcloud snap installation, so if you'd like to use external storage (or otherwise use a device in `/media` for data), you need to give Nextcloud snap permission to access removable media by connecting that interface:
+Also note that the interface providing the ability to access removable media is not automatically connected upon Nextcloud snap installation, so if you'd like to use external storage (or otherwise use a device in `/media` or `/mnt` for data), you need to give snap permission to access removable media by connecting that interface:
 
 ```
 sudo snap connect nextcloud:removable-media
