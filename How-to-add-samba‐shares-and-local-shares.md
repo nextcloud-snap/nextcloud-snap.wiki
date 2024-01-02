@@ -45,12 +45,12 @@ The mount point should be in **/media/** or **/mnt/** in order to be available f
 
 In order to make the above devices or shares available for Nextcloud users or groups the external-device or network-share must be added in **Settings --> External Storage**. Please also refer to your nextcloud manual.
 
-1. Enter a name in the field **Folder-name** or path to folder in nextcloud e.g. */Documents/Foldername*.
-2. For storage type select **Local**.
+1. Enter a name in the field **Folder-name** or path to folder in nextcloud e.g. */Documents/Foldername*
+2. For storage type select **Local**
 3. For authentication select **none** or enter user or network authentication. Note: authentication is not necessary for **fstab** mounts as root (please refer to **fstab** documentation)
-4. For configuration enter the path to mount point e.g. **/media/DEVICENAME** or **/media/LINKNAME** etc. Please see above.
-5. User and group permissions as well as read/write permissions may be configured in the options menu in external-storage app.
-6. Mount options may be configured in the options menu in external-storage app.
+4. For configuration enter the path to mount point e.g. **/media/DEVICENAME** or **/media/LINKNAME**
+5. User and group permissions as well as read/write permissions may be configured in the options menu in external-storage app
+6. Mount options may be configured in the options menu in external-storage app
 
 ----
 
