@@ -34,7 +34,7 @@ Most importantly don't panic! Relax, take a deep breath and consider your option
 
 Depending on the type of failure, there is a good chance of recovering your raw data. By default all the stuff you care about is in the `/var/snap/nextcloud` directory. So just copy the entire directory to another another drive (or machine). In the worst case you lose your database, but at least you'll preserve your raw data. Your raw data can be found in `/var/snap/nextcloud/common/nextcloud/data` if you haven't changed your data directory.
 
-Not having a backup makes a bad situation worse. There is nothing anyone can do if you don't backup your data. **You** are **responsible** for your **backup**! A backup strategy will enable data recovery in the case of disaster. So depending on your backup frequency and how often you practice restoring your backup, you'll have a good chance of system recovery within a couple of hours with limited data loss. See [Backup, restore & migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore) Nextcloud snap.
+Not having a backup makes a bad situation worse. There is nothing anyone can do if you don't backup your data. **You** are **responsible** for your **backup**! A backup strategy will enable data recovery in the case of disaster. So depending on your backup frequency and how often you practice restoring your backup, you'll have a good chance of system recovery within a couple of hours with limited data loss. See [backup, restore & migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore) Nextcloud snap.
 
 ----
 ## **Q: Which apps are included in the default installation of Nextcloud snap?**
@@ -110,7 +110,7 @@ Enabled:
 
 > Some **third party apps** are incompatible with Nextcloud snap. We do not maintain these apps and thus we can't fix anything within them to make them work, nor do we have the manpower to do so. If you're having issues with a **third party app**, please log an issue against the app itself.
 
-First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) to discover which **third party app** is causing an issue. Then disable the app in the Nextcloud Apps interface. If your Nextcloud interface is not available or your Nextcloud is in "Maintenance mode", you can disable apps in the [management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line:
+First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) to discover which **third party app** is causing an issue. Then disable the app in the Nextcloud apps interface. If your Nextcloud interface is not available or your Nextcloud is in "Maintenance mode", you can disable apps in the [management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line:
 
   * list apps: 
 ```
