@@ -26,7 +26,7 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 > Imagick is a security concern, and as such isn't enabled on purpose. You see this warning if you enable the theming app, because the theming app uses it to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
 
 ----
-## **Q: My Nextcloud snap stopped working, I have no Backup, where is my data?
+## **Q: My Nextcloud snap stopped working, I have no Backup, where is my data?**
 
 There are a myriad of reasons why your Nextcloud instance has suddenly died on you. If you're lucky the [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) could help figure out a probable cause. Depending on the scenario there is a good chance someone in the community has had a similar issue somewhere and knows how to resolve it. It all depends on [how you ask](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Getting-help) the community for assistance. Demanding immediate support is not going to get you very far and you're sure to be ignored. 
 
