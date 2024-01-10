@@ -1,21 +1,21 @@
 # Getting Help
 
-There are plenty possibilities why your Nextcloud snap instance suddenly stopped working. Your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) could help figure out a probable cause. Depending on the scenario there is a good chance someone in the community has had a similar issue and knows how to resolve it. That depends on how you ask the community for assistance. Demanding immediate support is not going to get you very far.
+There are plenty possibilities why your Nextcloud snap instance suddenly stopped working. Your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) could help figure out a probable cause. Depending on the scenario there is a good chance someone has had a similar issue and knows how to resolve it. That depends on how you ask the community for assistance. Demanding immediate support is not going to get you very far.
 
-Most importantly don't panic! Relax, take a deep breath and consider your options carefully. Recollect and note recent changes and then structure that information. Do the basics, check the logs and try to get a grasp of the situation. 
+#### Most importantly don't panic!
+Relax, take a deep breath, get a cup of tea and consider your options carefully. Recollect all steps taken and note recent changes and then structure that information. Do the basics and try to get a grasp of the situation.
 
 If you're having a Nextcloud snap issue and you've come this far, then you're on the right track!
 
-* Recollect and note recent changes and steps taken 
-* Ensure nothing was missed:
-  * check [requirements](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements)
-  * consult our [Wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki)
-  * check [configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap)
-  * consult [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's)
-  * check for similar [issues](https://github.com/nextcloud-snap/nextcloud-snap/issues)
-  * having an issue with a **third party app**? Log an issue against the app.
-* [**Run the debugging script**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script) before raising an issue
-* [**Create an issue**](https://github.com/nextcloud-snap/nextcloud-snap/issues) and complete the bug report (the more information the better)
+1. Ensure nothing was missed:
+   * check [requirements](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements)
+   * consult our [Wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki)
+   * check [configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap)
+   * consult [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's)
+   * check for similar [issues](https://github.com/nextcloud-snap/nextcloud-snap/issues)
+   * having an issue with a **third party app**? Log an issue against the app.
+2. [**Run the debugging script**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script) before raising an issue
+3. [**Create an issue**](https://github.com/nextcloud-snap/nextcloud-snap/issues) and complete the bug report (the more information the better)
 
 ## Disaster recovery
 
