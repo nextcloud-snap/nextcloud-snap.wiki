@@ -32,7 +32,7 @@ See documentation in `man snap` and [Snap snapshot documentation](https://snapcr
 
 * copy/move snapshot (\*.zip) to `/var/lib/snapd/snapshots`
 * discover snapshot-id using `snap saved`
-* issue command `sudo snap restore <snapshot-id>` 
+* restore snapshot `sudo snap restore <snapshot-id>` 
 
 ## Deleting snapshots
 
