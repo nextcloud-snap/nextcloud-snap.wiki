@@ -28,9 +28,9 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 ----
 ## **Q: My Nextcloud snap stopped working, I have no Backup, where is my data?**
 
-There are a myriad of reasons why your Nextcloud instance has suddenly died on you. If you're lucky the [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) could help figure out a probable cause. Depending on the scenario there is a good chance someone in the community has had a similar issue somewhere and knows how to resolve it. It all depends on [how you ask](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Getting-help) the community for assistance. Demanding immediate support is not going to get you very far and you're sure to be ignored. 
+There are plenty possibilities why your Nextcloud instance has suddenly stopped working. If you're lucky the [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) could help figure out a probable cause. Depending on the scenario there is a good chance someone in the community has had a similar issue somewhere and knows how to resolve it. It all depends on how you ask the community for assistance. Demanding immediate support is not going to get you very far.
 
-Most importantly don't panic! Relax, take a deep breath and consider your options carefully. Write down everything that comes to mind and then structure that information. Do the basics, check the logs and try to get a grasp of the situation. See [getting help](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Getting-help).
+Most importantly don't panic! Relax, take a deep breath and consider your options carefully. Recollect and note recent changes and then structure that information. Do the basics, check the logs and try to get a grasp of the situation. See [getting help](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Getting-help).
 
 Depending on the type of failure, there is a good chance of recovering your raw data. By default all the stuff you care about is in the `/var/snap/nextcloud` directory. So just copy the entire directory to another another drive (or machine). In the worst case you lose your database, but at least you'll preserve your raw data. Your raw data can be found in `/var/snap/nextcloud/common/nextcloud/data` if you haven't changed your data directory.
 
