@@ -41,4 +41,4 @@ See documentation in `man snap` and [Snap snapshot documentation](https://snapcr
 ### Procedure
 
 * discover snapshot-id using `snap saved`
-* issue command `sudo snap forget <snapshot-id>` 
+* delete snapshot `sudo snap forget <snapshot-id>` 
