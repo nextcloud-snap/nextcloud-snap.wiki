@@ -8,6 +8,7 @@ If you've come this far, then you're on the right track!
 
 * Recollect and list steps taken 
 * Ensure nothing was missed:
+  * Check [Requirements](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements)
   * Consult [Wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki)
   * Check [configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap)
   * Check [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's)
