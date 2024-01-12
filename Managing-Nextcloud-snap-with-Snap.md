@@ -134,6 +134,8 @@ sudo snap start nextcloud#
 
 The above procedure may be skripted ([example script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_snap-snapshot.md))
 
+> Note: `stop` and `start` is optional, but highly recommended.
+
 ## Restore Nextcloud snap using snap snapshots 
 
 > * When moving to new device, be sure to install Nextcloud snap first
