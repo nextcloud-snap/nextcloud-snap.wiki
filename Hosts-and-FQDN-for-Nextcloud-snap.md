@@ -3,10 +3,21 @@
 Setting FQDN (fully qualified domain name) is **best practice** and is **optional** on self-hosted internet facing Nextcloud snap instance and may improve site response. 
 
 * Discover hostname: 
-  - issue command `$ hostnamectl` or `$ hostname`
+  - issue command 
+
+``` 
+hostnamectl
+```
+or 
+``` 
+hostname
+``` 
 
 * Set or change hostname: 
-  - issue command `$ hostnamectl set-hostname NEW-HOSTNAME`
+  - issue command 
+```
+ hostnamectl set-hostname NEW-HOSTNAME
+```
 
 * Set FQDN on internet facing device: 
   - edit `/etc/hosts` on internet facing host using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
@@ -27,10 +38,20 @@ ff02::2 ip6-allrouters
 Setting FQDN (fully qualified domain name) is **best practice** and may be required on some hosted vm's or containers, but **optional** on self-hosted vm's or containers running Nextcloud snap instance and may improve site response. 
 
 * Discover hostname: 
-  - issue command `$ hostnamectl` or `$ hostname`
+  - issue command 
+```
+ hostnamectl
+```
+ or 
+```
+ hostname
+```
 
 * Set or change hostname: 
-  - issue command `$ hostnamectl set-hostname NEW-HOSTNAME`
+  - issue command 
+``` 
+hostnamectl set-hostname NEW-HOSTNAME
+```
 
 * Set FQDN on internet facing vm or container: 
   - edit `/etc/hosts` in vm or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
@@ -51,10 +72,20 @@ ff02::2 ip6-allrouters
 Setting FQDN (fully qualified domain name) is **best practice** and is **optional** on self-hosted Nextcloud snap instances running on vm or container behind reverse proxy **with termination** and may improve site response. 
 
 * Discover hostname: 
-  - issue command `$ hostnamectl` or `$ hostname`
+  - issue command 
+```
+ hostnamectl
+``` 
+ or 
+```
+ hostname
+```
 
 * Set or change hostname: 
-  - issue command `$ hostnamectl set-hostname NEW-HOSTNAME`
+  - issue command 
+``` 
+hostnamectl set-hostname NEW-HOSTNAME
+```
 
 * Set FQDN on instance behind reverse proxy **with** termination: 
   - edit `/etc/hosts` in vm or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line
@@ -77,10 +108,20 @@ ff02::2 ip6-allrouters
 Setting FQDN (fully qualified domain name) is **best practice** and is **optional** on self-hosted Nextcloud snap instances running on vm or container behind **pass through** reverse proxy **without** termination and may improve site response.  
 
 * Discover hostname: 
-  - issue command `$ hostnamectl` or `$ hostname`
+  - issue command 
+```
+ hostnamectl
+``` 
+ or 
+```
+ hostname
+```
 
 * Set or change hostname: 
-  - issue command `$ hostnamectl set-hostname NEW-HOSTNAME`
+  - issue command 
+```
+ hostnamectl set-hostname NEW-HOSTNAME
+```
 
 * Set FQDN on instance behind **pass through** reverse proxy **without** termination: 
   - edit `/etc/hosts` in vm or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
