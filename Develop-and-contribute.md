@@ -125,7 +125,7 @@ Example script:
 # set http compression (optional)
         sudo snap set nextcloud http.compression=true ;
 # set trusted proxies (if reverse proxy is present)
-        sudo nextcloud.occ config:system:set trusted_poxies 0 --value="reverse.proxy.ip" ;
+        sudo nextcloud.occ config:system:set trusted_proxies 0 --value="reverse.proxy.ip" ;
 # set trusted domains
         sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.my.domain.xyz" ;
 # set overwritehostprotocol (optional)
