@@ -52,7 +52,7 @@ Set [trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Config
 ```
 or issue command:
 
-    sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.proxy.ip" ;
+    sudo nextcloud.occ config:system:set trusted_proxies 0 --value="your.proxy.ip" ;
 
 ###  5. Configure CODE
 
