@@ -1,11 +1,10 @@
 # Collabora Online - Built-in CODE Server and Nextcloud office for Nextcloud snap
 
-We do not maintain third party apps and thus we can't fix anything within them to make them work, nor do we have the manpower to do so. 
-Built-in CODE Server and Nextcloud office are third party apps which may need individual configuration for your scenario. We **cannot support** every scenario so you may need to do some research for your personal setup. 
+Built-in CODE Server and Nextcloud office are third party apps included in the default Nextcloud installation routine requiring individual configuration. We **cannot support** every scenario so you may need to do some research for your personal setup. 
 
 The following configurations were tested on a fresh Ubuntu Server 22.04 LTS for for x86_64 processor and Nextcloud snap `latest/stable` considering two scenarios:
-> - The Nextcloud snap handles SSL itself and is accessed directly via https and port forwarding without a reverse proxy or local DNS.
-> - The Nextcloud snap is behind a reverse proxy which handles SSL and redirects only http to the Nextcloud snap.
+> - Nextcloud snap is an internet facing instance with automated (SSL) HTTPS encryption using Lets Encrypt without a reverse proxy.
+> - Nextcloud snap is behind a reverse proxy which handles (SSL) HTTPS encryption and redirects only http to the Nextcloud snap.
 
 ###  1. Install missing packages
 Install missing packages on host: 
