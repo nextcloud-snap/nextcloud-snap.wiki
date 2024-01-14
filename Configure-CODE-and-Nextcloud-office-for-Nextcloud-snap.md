@@ -13,7 +13,7 @@ Install missing packages on host:
 sudo apt install fontconfig glibc-source
 ```
 
-###  2. Set Hostname
+###  2. Set Hostname and FQDN
 
 Set host in `/etc/hosts` on host, see [**Hosts & FQDN**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
 
