@@ -90,8 +90,8 @@ You should get a green check if you've followed the above sequence for your devi
 
 - Loading CODE after fresh install, app upgrade or after server restart may **take a while**, so be patient. See [here](https://github.com/CollaboraOnline/richdocumentscode#implementation)
   - some folks suggest installing `libfuse2` on host `sudo apt install libfuse2`
-- Double check steps **1** to **4**
-- To reset the configuration, repeat steps **5a** or **5b** 1-6 in sequence depending on your device
+- Experiencing network connection issues, double check steps **1** to **4**
+- To reset CODE configuration, repeat steps **5a** or **5b** 1-6 in sequence depending on your device
 - For **ARM64** devices: There is an actual upstream issue with ARM64 devices since v23.5.5. \
 Keep tracking and help with providing your system and setup information [here](https://github.com/CollaboraOnline/richdocumentscode/issues/226)
 
