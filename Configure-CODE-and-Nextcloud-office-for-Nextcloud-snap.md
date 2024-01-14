@@ -88,7 +88,8 @@ You should get a green check if you've followed the above sequence for your devi
 
 <img src="https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/8afc6365-07e8-4ad4-b81b-9fd4fa9de0c9" alt="Your image title" width="250"/>
 
-- Loading CODE after fresh install, app upgrade or after server restart may **take a while**, so be patient. See [here](https://github.com/CollaboraOnline/richdocumentscode#implementation)
+- Loading CODE after fresh install, app upgrade or after server restart may **take a while**, so be patient. 
+  - See [here](https://github.com/CollaboraOnline/richdocumentscode#implementation) install `libfuse2` on host `sudo apt install libfuse2`
 - Double check steps **1** to **4**
 - For **ARM64** devices: There is an actual upstream issue with ARM64 devices since v23.5.5. \
 Keep tracking and help with providing your system and setup information [here](https://github.com/CollaboraOnline/richdocumentscode/issues/226)
