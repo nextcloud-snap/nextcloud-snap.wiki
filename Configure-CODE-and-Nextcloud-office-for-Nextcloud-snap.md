@@ -43,7 +43,7 @@ or issue command:
 
 ### 4. Set trusted proxy in Config-php
 
-Set [trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) if your Nextcloud snap is behind a reverse proxy. 
+Set [trusted proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) if Nextcloud snap is behind a **reverse proxy**. 
 ```
   'trusted_proxies' => 
     array (
