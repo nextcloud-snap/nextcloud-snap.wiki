@@ -2,7 +2,7 @@
 
 ## Nextcloud snap logs
 
-An automated log rotation mechanism within Nextcloud clears and retains the logs regularly. In the event of an issue the logs could help figure out a probable cause. 
+In the event of an issue the Nextcloud logs could help figure out a probable cause. Most activities and actions in Nextcloud are logged. An automated log rotation mechanism within Nextcloud clears and retains the logs regularly to prevent an overflow. 
 
 > **Tip:**
 > 
