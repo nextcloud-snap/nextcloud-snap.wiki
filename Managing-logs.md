@@ -1,5 +1,9 @@
 # Managing Nextcloud snap logs
 
+## Nextcloud snap logs
+
+Nextcloud snap has an extensive logging mechanism. An automated log rotation service within the snap clears and retains the logs regularly. In the event of an issue the logs could help figure out a probable cause. 
+
 > **Tip:**
 > 
 > Apps for viewing logs:
