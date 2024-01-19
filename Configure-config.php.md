@@ -77,6 +77,18 @@ edit `config.php` and add skeleton directory path
 'skeletondirectory' => '/var/snap/nextcloud/common/skeleton',
 ```
 
+## Setting default maintenance window
+Set default maintenance window time 01:00 (1 a.m.)
+
+edit `config.php` and add/edit line in `config.php`
+```
+'maintenance_window_start' => 1,
+```
+or issue command on host:
+
+    sudo nextcloud.occ config:system:set maintenance_window_start --value="1"
+
+
 ## Setting **default_phone_region**
 [country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience)
 
