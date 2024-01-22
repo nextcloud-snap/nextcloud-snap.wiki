@@ -59,7 +59,7 @@ edit `config.php` and add/edit section
     1 => 'your.other.proxy.ip',
    ),
 ```  
-or issue command on host:
+or issue command on host (iterating values 0, 1, 2...):
 
     sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.reverse.proxy.ip"
 
