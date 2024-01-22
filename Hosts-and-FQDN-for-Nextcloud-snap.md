@@ -139,9 +139,10 @@ ff02::2 ip6-allrouters
 ## Trusted proxies in Nextcloud snap
  * Set [**trusted proxies**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) if your Nextcloud snap instance is behind a reverse proxy. 
 ```
-'trusted_proxies' => 
+  'trusted_proxies' => 
   array (
     0 => 'your.reverse.proxy.ip',
+    1 => 'your.other.proxy.ip',
    ),
 ```
 or issue command on host (iterating values 0, 1, 2...):
