@@ -144,7 +144,7 @@ ff02::2 ip6-allrouters
     0 => 'your.reverse.proxy.ip',
    ),
 ```
-or issue command on host
+or issue command on host (iterating values 0, 1, 2...):
 
     sudo nextcloud.occ config:system:set trusted_proxies 0 --value="your.reverse.proxy.ip"
 
