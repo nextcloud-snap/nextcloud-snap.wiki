@@ -34,22 +34,22 @@ In the event of an issue the Nextcloud logs could help figure out a probable cau
 >  +  Apache (nextcloud.apache)
 >  +  Nextcloud Fixer (nextcloud.nextcloud-fixer)
 
-### MySQL
+### MySQL log
 ```
 snap logs -f nextcloud.mysql
 ```
 
-### PHP
+### PHP log
 ```
 snap logs -f nextcloud.php-fpm
 ```
 
-### Apache
+### Apache log
 ```
 snap logs -f nextcloud.apache
 ```
 
-### Nextcloud Fixer
+### Nextcloud Fixer log
 ```
 snap logs -f nextcloud.nextcloud-fixer
 ```
