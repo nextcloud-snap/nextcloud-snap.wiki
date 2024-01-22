@@ -14,7 +14,7 @@ Follow the [instructions here](https://github.com/nextcloud-snap/nextcloud-snap/
 
 Install the app "Client Push" via App Store or via `sudo nextcloud.occ app:enable notify_push`.
 
-### B. Install system deamon
+### B. Install system daemon
 
 1. Create and open a new file via `sudo nano /etc/systemd/system/notify_push.service` and paste the following template in:
 
@@ -39,9 +39,9 @@ WantedBy = multi-user.target
     - aarch64
     - armv7
   - Replace `CHANGEME` in `DATABASE_URL` with the config value `dbpassword`. \
-  Get via `sudo nano nextcloud.occ config:system:get dbpassword`.
+  Get via `sudo nextcloud.occ config:system:get dbpassword`.
 
-### C. Start the service
+### C. Start & enable the service
 
 1. `sudo systemctl start notify_push`
 2. `sudo systemctl enable notify_push`
