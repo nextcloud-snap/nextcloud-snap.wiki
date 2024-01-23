@@ -137,7 +137,7 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ```
 ## Trusted proxies in Nextcloud snap
- * Set [**trusted proxies**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) if your Nextcloud snap instance is behind a reverse proxy. 
+ * Set [**trusted proxies**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) if your Nextcloud snap instance is behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy#nginx-optional-custom-path-location-for-reverse-proxy). 
 ```
   'trusted_proxies' => 
   array (
@@ -149,9 +149,9 @@ or issue command on host (iterating values 0, 1, 2...):
 
     sudo nextcloud.occ config:system:set trusted_proxies 0 --value="your.reverse.proxy.ip"
 
-## ARM devices, `overwriteprotocol`
+### ARM devices, `overwriteprotocol`
 
-Be aware that some ARM devices require an additional setting in `config.php` for `overwriteprotocol => https`
+Be aware that some ARM devices require an additional setting in `config.php` for `overwriteprotocol => https` if you Nextcloud snap instance is behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy#nginx-optional-custom-path-location-for-reverse-proxy)
 
 ```
 sudo nextcloud.occ config:system:set overwriteprotocol --value="https"
