@@ -67,8 +67,16 @@ or issue command on host (iterating values 0, 1, 2...):
 
 Be aware that some devices require an additional setting in `config.php` for `overwriteprotocol => https` if your Nextcloud snap instance is behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy#nginx-optional-custom-path-location-for-reverse-proxy) see also [Nextcloud overwrite parameters](https://docs.nextcloud.com/server/27/admin_manual/configuration_server/reverse_proxy_configuration.html#overwrite-parameters)
 
+edit `config.php` and add skeleton directory path
+```
+'overwriteprotocol' => 'https',
+```
+or issue command:
+
 ```
 sudo nextcloud.occ config:system:set overwriteprotocol --value="https"
+
+```
 
 ## **Skeleton** for default Nextcloud documents, files and folders etc.
 
