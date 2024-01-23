@@ -149,9 +149,9 @@ or issue command on host (iterating values 0, 1, 2...):
 
     sudo nextcloud.occ config:system:set trusted_proxies 0 --value="your.reverse.proxy.ip"
 
-### ARM devices, `overwriteprotocol`
+### `overwriteprotocol`
 
-Be aware that some ARM devices require an additional setting in `config.php` for `overwriteprotocol => https` if you Nextcloud snap instance is behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy#nginx-optional-custom-path-location-for-reverse-proxy)
+Be aware that some devices require an additional setting in `config.php` for `overwriteprotocol => https` if you Nextcloud snap instance is behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy#nginx-optional-custom-path-location-for-reverse-proxy) see also [Nextcloud overwrite parameters](https://docs.nextcloud.com/server/27/admin_manual/configuration_server/reverse_proxy_configuration.html#overwrite-parameters)
 
 ```
 sudo nextcloud.occ config:system:set overwriteprotocol --value="https"
