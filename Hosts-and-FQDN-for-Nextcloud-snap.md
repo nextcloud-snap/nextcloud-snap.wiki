@@ -149,6 +149,13 @@ or issue command on host (iterating values 0, 1, 2...):
 
     sudo nextcloud.occ config:system:set trusted_proxies 0 --value="your.reverse.proxy.ip"
 
+## ARM devices, `overwriteprotocol`
+
+Be aware that some ARM devices require an additional setting in `config.php` for `overwriteprotocol => https`
+
+```
+sudo nextcloud.occ config:system:set overwriteprotocol --value="https"
+```
 
 ## Local DNS
 
