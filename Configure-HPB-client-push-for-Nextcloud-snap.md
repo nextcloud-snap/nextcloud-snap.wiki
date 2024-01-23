@@ -55,3 +55,14 @@ Enable the reverse proxy configuration for notify_push using the following comma
 
 Setup the app via the following the command: \
 `sudo nextcloud.occ notify_push:setup https://cloud.example.com/push`
+
+#### Troubleshooting
+
+> - Ensure you [configured `overwrite.cli.url`](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap#3-set-overwrite-cli-in-config-php) if required. Otherwise you may not be able to continue the setup.
+> - Ensure you added `127.0.0.1` to `trusted_proxies` in config.php:
+> ```
+> 'trusted_proxies' =>
+> array (
+>   0 => '127.0.0.1',
+> ),
+> ```
