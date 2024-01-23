@@ -155,7 +155,7 @@ Be aware that some devices require an additional setting in `config.php` for `ov
 
 edit `config.php` and add skeleton directory path
 ```
-'overwriteprotocol' => 'https',
+    'overwriteprotocol' => 'https',
 ```
 or issue command:
 
