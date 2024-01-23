@@ -40,6 +40,7 @@ or issue command:
 
     sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://your.domain.xyz"
 
+Be aware that the the value `https://your.domain.xyz` above will be the only allowed domain for editing documents in Nextcloud office! Any other [trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-domains) will not be accepted by CODE. So you may need to instruct your users.
 
 ### 4. Set trusted proxy in Config-php
 
