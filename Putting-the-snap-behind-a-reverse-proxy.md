@@ -172,6 +172,35 @@ location /mycustompath {
    proxy_pass http://localhost:81;
 }
 ```
+## Setting overwrite parameters
+
+[Nextcloud overwrite parameters](https://docs.nextcloud.com/server/27/admin_manual/configuration_server/reverse_proxy_configuration.html#overwrite-parameters) such as `overwriteprotocol` and `overwritehost` are two configs that absolutely depend on your reverse proxy setup.
+ 
+Be aware that some devices require an additional setting in `config.php` if your Nextcloud snap instance is behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy#nginx-optional-custom-path-location-for-reverse-proxy).
+
+For internet facing Nextcloud snap that handles encryption itself or a pass-through reverse proxy is present it shouldn't be necessary to set `overwriteprotocol` and `overwritehost`. 
+
+edit `config.php` and add skeleton directory path
+```
+    'overwriteprotocol' => 'https',
+```
+```
+    'overwritehost' => 'mydomain.com',
+```
+
+or issue command:
+
+```
+sudo nextcloud.occ config:system:set overwriteprotocol --value="https"
+
+```
+
+```
+sudo nextcloud.occ config:system:set overwritehost --value="my.domain.com"
+
+```
+
+
 ----
 ## Proxy options
 
