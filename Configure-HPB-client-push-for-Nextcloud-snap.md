@@ -1,20 +1,18 @@
-# Configure files HPB (Client push) for Nextcloud snap
-
 > HPB = **H**igh **P**erformance **B**ackend
 
 > The following configuration was tested on a fresh Ubuntu Server 22.04 LTS running on a x86_64 processor & on an Ubuntu Server 20.04 LTS with an aarch64 processor. You need to adjust this steps depending on your OS.
 
-## Prepair FQDN / trusted proxy
+# Prepair FQDN / trusted proxy
 
 Follow the [instructions here](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap).
 
-## Installation
+# Installation
 
-### A. Install the Nextcloud app
+## A. Install the Nextcloud app
 Install the "Client Push" app via the App Store or via the cli: \
 `sudo nextcloud.occ app:enable notify_push`
 
-### B. Create the systemd unit
+## B. Create the systemd unit
 1. Create and open a new systemd unit file via `sudo nano /etc/systemd/system/notify_push.service` and paste the following template in:
 
 ```ini
@@ -40,33 +38,33 @@ WantedBy = multi-user.target
   - Replace `CHANGEME` in `DATABASE_URL` with the config value `dbpassword`. \
   Get via cli with: `sudo nextcloud.occ config:system:get dbpassword`.
 
-### C. Start & enable the systemd unit
+## C. Start & enable the systemd unit
 1. `sudo systemctl start notify_push`
 2. `sudo systemctl enable notify_push`
 
-### D. Enable the reverse proxy
+## D. Enable the reverse proxy
 Enable the reverse proxy configuration for notify_push using the following command: \
 `sudo snap set nextcloud http.notify-push-reverse-proxy=true`
 
-### E. Setup the Nextcloud app
+## E. Setup the Nextcloud app
 Setup the app via the following command: \
 `sudo nextcloud.occ notify_push:setup https://cloud.example.com/push` \
 Replacing `cloud.example.com` with your instance domain.
 
-## Uninstall
-### A. Stop & disable the systemd unit
+# Uninstall
+## A. Stop & disable the systemd unit
 1. `sudo systemctl stop notify_push`
 2. `sudo systemctl disable notify_push`
 
-### B. Uninstall the Nextcloud app
+## B. Uninstall the Nextcloud app
 Uninstall the "Client Push" app via the App Store or via the cli: \
 `sudo nextcloud.occ app:remove notify_push`
 
-### C. Disable the Reverse Proxy
+## C. Disable the Reverse Proxy
 Disable the reverse proxy configuration for notify_push using the following command: \
 `sudo snap set nextcloud http.notify-push-reverse-proxy=false`
 
-## Troubleshooting
+# Troubleshooting
 
 - Ensure you [configured `overwrite.cli.url`](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap#3-set-overwrite-cli-in-config-php) if required. Otherwise you may not be able to continue the setup.
 - Ensure you added `127.0.0.1` to `trusted_proxies` in config.php:
