@@ -66,13 +66,13 @@ Uninstall the "Client Push" app via the App Store or via the cli: \
 Disable the reverse proxy configuration for notify_push using the following command: \
 `sudo snap set nextcloud http.notify-push-reverse-proxy=false`
 
-#### Troubleshooting
+## Troubleshooting
 
-> - Ensure you [configured `overwrite.cli.url`](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap#3-set-overwrite-cli-in-config-php) if required. Otherwise you may not be able to continue the setup.
-> - Ensure you added `127.0.0.1` to `trusted_proxies` in config.php:
-> ```
-> 'trusted_proxies' =>
-> array (
->   0 => '127.0.0.1',
-> ),
-> ```
+- Ensure you [configured `overwrite.cli.url`](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap#3-set-overwrite-cli-in-config-php) if required. Otherwise you may not be able to continue the setup.
+- Ensure you added `127.0.0.1` to `trusted_proxies` in config.php:
+```
+'trusted_proxies' =>
+array (
+  0 => '127.0.0.1',
+),
+```
