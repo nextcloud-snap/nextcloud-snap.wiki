@@ -18,6 +18,7 @@ Install the "Client Push" app via the App Store or via the cli: \
 ```ini
 [Unit]
 Description = Push daemon for Nextcloud clients
+After = snap.nextcloud.redis-server.service
 
 [Service]
 Environment=SOCKET_PATH=/tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/notify_push.sock
