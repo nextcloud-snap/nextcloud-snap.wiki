@@ -21,6 +21,8 @@ Description = Push daemon for Nextcloud clients
 After = snap.nextcloud.redis-server.service snap.nextcloud.php-fpm.service snap.nextcloud.mysql.service snap.nextcloud.apache.service
 
 [Service]
+ExecStartPre=/bin/bash -c 'while /bin/systemctl is-active --quiet snap.nextcloud.nextcloud-fixer.service; do sleep 10; done'
+TimeoutStartSec=15m
 Environment=SOCKET_PATH=/tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/notify_push.sock
 Environment=DATABASE_URL=mysql://nextcloud:CHANGEME@localhost/nextcloud?socket=/tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/mysql.sock
 Environment=REDIS_URL=redis+unix:///tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/redis.sock
