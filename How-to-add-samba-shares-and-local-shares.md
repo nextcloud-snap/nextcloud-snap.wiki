@@ -4,6 +4,14 @@
 
 Due to [Snap confinement](https://snapcraft.io/docs/snap-confinement), adding samba-shares, network-shares and local-shares such as NAS storage, USB storage and other external storage devices requires careful configuration.
 
+## Procedure
+
+* connect removable media to snap
+* install external storage in Nextcloud snap
+* configure SAMBA on host
+* mount SAMBA directory to `/mnt` or `/media` in `fstab` on host
+* configure external storage app
+
 ### Removable media
 
 Removable media can be any device (e.g. external-disk-partition, NFS-network mount, SSHFS-network mount etc.). The device should be available at system boot and mounted in `/etc/fstab` on host.
@@ -51,7 +59,7 @@ In order to make the above devices or shares available for Nextcloud users or gr
 
 ----
 
-## Connect home directory
+## Alternative -- Connect home directory
 
 In a self-hosted environment on **Ubuntu** where **SSH** is available on the local network, yet blocked externally (firewall/router), you can access any **local non-root** directory, such as your home directory by connecting to local server via SFTP using the [external storage app](https://docs.nextcloud.com/server/25/admin_manual/configuration_files/external_storage_configuration_gui.html#enabling-external-storage-support).
 
