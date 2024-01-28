@@ -18,7 +18,6 @@ Install the "Client Push" app via the App Store or via the cli: \
 ```ini
 [Unit]
 Description = Push daemon for Nextcloud clients
-After = snap.nextcloud.redis-server.service snap.nextcloud.php-fpm.service snap.nextcloud.mysql.service snap.nextcloud.apache.service
 
 [Service]
 ExecStartPre=/bin/bash -c 'while /bin/systemctl is-active --quiet snap.nextcloud.nextcloud-fixer.service; do sleep 10; done'
