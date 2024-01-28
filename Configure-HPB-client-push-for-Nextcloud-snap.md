@@ -1,6 +1,6 @@
 > HPB = **H**igh **P**erformance **B**ackend
 
-> The following configuration was tested on a fresh Ubuntu Server 22.04 LTS running on a x86_64 processor & on an Ubuntu Server 20.04 LTS with an aarch64 processor. You need to adjust this steps depending on your OS.
+> The following configuration was tested on a fresh Ubuntu Server 22.04 LTS running on a x86_64 processor & on an Ubuntu Server 20.04 LTS running on an aarch64 processor. You need to adjust this steps depending on your OS.
 
 # Prepair FQDN / trusted proxy
 
