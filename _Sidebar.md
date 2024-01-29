@@ -21,14 +21,6 @@
 
 * [**Managing HTTP encryption (HTTPS)**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS))
 
-* [**HTTP/HTTPS port configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
-
-* [**Reverse proxy configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
-
-* [**Hosts & FQDN configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
-
-* [**PHP configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)
-
 * [**OCC management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
 
 * [**Export & import**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Export-and-Import)
@@ -38,6 +30,14 @@
 * [**Default paths**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Default-path)
 
 * [**Change data directory**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
+
+* [**HTTP/HTTPS port configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
+
+* [**Reverse proxy configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
+
+* [**Hosts & FQDN configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
+
+* [**PHP configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)
 
 * [**CODE & Nextcloud Office configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
 
