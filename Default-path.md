@@ -1,4 +1,4 @@
-## Where is my stuff
+## Where is my stuff?
 
 - `$SNAP_DATA` (`/var/snap/nextcloud/current/` by default)
     - Logs (Apache, PHP, MySQL, Redis, and Nextcloud logs)
