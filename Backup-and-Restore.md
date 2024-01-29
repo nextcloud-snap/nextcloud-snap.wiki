@@ -34,7 +34,7 @@ See documentation in `man snap` and [Snap snapshot documentation](https://snapcr
 * discover snapshot-id using `snap saved`
 * restore snapshot `sudo snap restore <snapshot-id>` 
 
-## Deleting snapshots
+## Deleting snap snapshots
 
 See documentation in `man snap` and [Snap snapshot documentation](https://snapcraft.io/docs/snapshots#heading--deleting)
 
