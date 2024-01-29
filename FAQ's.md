@@ -217,24 +217,3 @@ See [Setting default phone region](https://github.com/nextcloud-snap/nextcloud-s
 In a self-hosted environment on **Ubuntu** where **SSH** is available on the local network, yet blocked externally (firewall/router), you can access any **local non-root** directory, such as your home directory by connecting to local server via SFTP using the [external storage app](https://docs.nextcloud.com/server/25/admin_manual/configuration_files/external_storage_configuration_gui.html#enabling-external-storage-support).
 
 <img src="https://user-images.githubusercontent.com/54933878/218519969-ff6ae69f-1f29-4f2a-b1c7-a5429cebdac1.png" width=50% height=50%>
-
-----
-
-## **Q: How to install Files HPB (Client Push)?**
-
-You can follow the [official manual install instructions](https://github.com/nextcloud/notify_push#manual-setup) to setup Client Push.
-
-> You need to **open and fordward a new port** (by default 7867). The connection will be only **unencrypted**. \
-For Client Push you normally would need to setup a Reverse Proxy. Due technical limitations of the Snap environment it is not possible at the moment. The snap team is behind to find a good solution for including Client Push into the Nextcloud Snap by default without opening a Port + encrypted connection via SSL. See https://github.com/nextcloud-snap/nextcloud-snap/issues/1655
-
-### Installation
-
-To illustrate the installation process, the steps are simplified here:
-1. Install the Nextcloud app "Client Push"
-2.  Use [`systemd`](https://github.com/nextcloud/notify_push#systemd) as installation method. Ensure use the "Snap configuration (click to expand)" method and replace the placeholders as mentioned.
-3. [Enable the service](https://github.com/nextcloud/notify_push#starting-the-service)
-4. Via OCC setup Client Push using the following command and issue with Enter: `sudo nextcloud.occ notify_push:setup http://cloud.example.com:7867`
-
-### Error: "XX.YY.ZZ.TT is not a trusted proxy!"
-
-Follow the instructions [1. to 4. on this page](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap).
