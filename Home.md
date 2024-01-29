@@ -23,6 +23,8 @@
 
 * [**OCC management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
 
+## Manage your data
+
 * [**Export & import**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Export-and-Import)
 
 * [**Backup, restore & migrate**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
