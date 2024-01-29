@@ -121,4 +121,6 @@ See [Built-in CODE Server and Nextcloud office on Nextcloud snap](https://github
 
 * [Hosts & FQDN configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
 
+* [HPB client-push configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-HPB-client-push-for-Nextcloud-snap)
+
 
