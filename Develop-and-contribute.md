@@ -95,7 +95,7 @@ or
 ----
 ### Setup testing instance per script (optional)
 
-For testing it helps to automate installation thus maintaining a reproducible environment. 
+For testing it helps to automate installation thus maintaining a reproducable environment. 
 
 Assuming you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
 
