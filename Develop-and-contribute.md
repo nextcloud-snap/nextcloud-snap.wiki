@@ -124,6 +124,8 @@ Example script:
         sudo nextcloud.occ config:system:set default_phone_region --value="US" ;
 # set http compression (optional)
         sudo snap set nextcloud http.compression=true ;
+# set maintenance window
+        sudo nextcloud.occ config:system:set maintenance_window_start --value="1"
 # set trusted proxies (if reverse proxy is present)
         sudo nextcloud.occ config:system:set trusted_proxies 0 --value="reverse.proxy.ip" ;
 # set trusted domains
