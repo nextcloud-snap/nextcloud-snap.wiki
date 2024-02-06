@@ -54,6 +54,11 @@ sudo nextcloud.occ app:update appname
 sudo nextcloud.occ app:update --all
 ```
 
+### List installed apps
+```
+sudo nextcloud.occ app:list
+```
+
 ### Further app functions:
 ```
       app:disable
