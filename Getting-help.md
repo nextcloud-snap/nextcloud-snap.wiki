@@ -2,7 +2,7 @@
 
 There are plenty possibilities why you may be having issues with Nextcloud snap. Your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) could help figure out a probable cause. There is a good chance someone has had a similar issue and knows how to resolve it. That depends on how you ask the community for assistance. So read your request for tone, avoiding hyperbole and assuming good intentions.
 
-#### Don't panic!
+## Don't panic!
 Relax, take a deep breath, get a cup of tea and consider your options. Recollect steps taken, note recent changes and structure that information. Do the basics and try to get a grasp of the situation.
 
 If you're having a Nextcloud snap issue and you've come this far, then you're on the right track!
@@ -17,7 +17,7 @@ If you're having a Nextcloud snap issue and you've come this far, then you're on
 3. Run the [**debugging script**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script) before raising an issue
 4. Create an [**issue**](https://github.com/nextcloud-snap/nextcloud-snap/issues) and complete the bug report (the more information the better)
 
-## Disaster recovery
+### Disaster recovery
 
 Depending on the type of failure you've experienced, there is a good chance of recovering your data. By default all the stuff you care about is in the `/var/snap/nextcloud` directory. So just copy the entire directory to another drive (or machine). In the worst case you could lose your database, but at least you'll preserve your raw data. Your data can be found in `/var/snap/nextcloud/common/nextcloud/data` if you haven't changed your data directory.
 
