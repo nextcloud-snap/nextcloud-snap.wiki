@@ -1,6 +1,6 @@
 # Getting Help
 
-There are plenty possibilities why your Nextcloud snap instance suddenly stopped working. Your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) could help figure out a probable cause. Depending on the scenario there is a good chance someone has had a similar issue and knows how to resolve it. That depends on how you ask the community for assistance. Demanding immediate support is not going to get you very far. So read your request for tone, avoiding hyperbole and assuming good intentions.
+There are plenty possibilities why you may be having issues with Nextcloud snap. Your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) could help figure out a probable cause. Depending on the scenario there is a good chance someone has had a similar issue and knows how to resolve it. That depends on how you ask the community for assistance. Demanding immediate support is not going to get you very far. So read your request for tone, avoiding hyperbole and assuming good intentions.
 
 #### Don't panic!
 Relax, take a deep breath, get a cup of tea and consider your options. Recollect all steps taken and note recent changes and then structure that information. Do the basics and try to get a grasp of the situation.
