@@ -95,6 +95,8 @@ or
 ----
 ### Setup testing environment per script (optional)
 
+Example testing environment [using containers](https://github.com/scubamuc/scubamuc.github.io#12-os--software).
+
 You may want to to automate installation for testing, thus maintaining a reproducible environment. 
 
 Assuming you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
