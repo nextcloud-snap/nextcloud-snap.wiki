@@ -93,7 +93,7 @@ or
     sudo snap install nextcloud --channel=latest/beta
 
 ----
-### Setup testing instance per script (optional)
+### Setup testing environment per script (optional)
 
 You may want to to automate installation for testing, thus maintaining a reproducible environment. 
 
