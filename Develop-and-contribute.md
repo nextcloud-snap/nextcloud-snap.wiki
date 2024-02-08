@@ -95,7 +95,7 @@ or
 ----
 ### Setup testing environment per script (optional)
 
-Example testing environment [using LXD](https://github.com/scubamuc/scubamuc.github.io#21-install-nextcloud-snap-in-lxc-container-on-lxd-server).
+Create your testing environment on a dedicated machine, VM or [LXD](https://github.com/scubamuc/scubamuc.github.io#21-install-nextcloud-snap-in-lxc-container-on-lxd-server).
 
 You may want to to automate installation for testing, thus maintaining a reproducible environment. 
 
