@@ -1,16 +1,16 @@
 # Configure Nextcloud snap
 
-The only thing we recommend you do up front is enable HTTPS. Nextcloud snap **includes** a **service** for **automated HTTPS encryption** using Lets Encrypt, or self-signed certificates. Run `nextcloud.enable-https -h` for more information.
-
-* [Managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS))
-
 ## Enable HTTPS encryption with Lets Encrypt 
+
+The only thing we recommend you do up front is enable HTTPS. Nextcloud snap **includes** a **service** for **automated HTTPS encryption** using Lets Encrypt, or self-signed certificates. Run `nextcloud.enable-https -h` for more information.
 
 Enable Lets Encrypt in Nextcloud snap:
 
     sudo nextcloud.enable-https lets-encrypt
 
 Enter email address and domain/subdomain to get your SSL certificate
+
+See [Managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS))
 
 ## Removable media
 
@@ -83,7 +83,7 @@ Set trusted domains (iterating values 0, 1, 2...):
     sudo nextcloud.occ config:system:set trusted_domains 1 --value="cloud.yourseconddomain.com"
     sudo nextcloud.occ config:system:set trusted_domains 2 --value="cloud.yourotherdomain.com"
 
-See [Nextcloud snap `config.php` configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) for more information.
+See [setting trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-domains).
 
 ## Set trusted proxy
 
@@ -117,6 +117,8 @@ edit `config.php` and add/edit line in `config.php`
 or issue command on host:
 
     sudo nextcloud.occ config:system:set default_phone_region --value="US"
+
+See [setting default phone region](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-default_phone_region)
 
 ## Configure Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap
 
