@@ -1,4 +1,3 @@
-# Configure Nextcloud snap
 
 ## HTTPS encryption with Lets Encrypt 
 
