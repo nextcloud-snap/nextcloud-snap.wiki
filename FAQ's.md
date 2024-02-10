@@ -192,17 +192,19 @@ See [Connect to USB device](https://github.com/nextcloud-snap/nextcloud-snap/wik
 
 ## **Q: How can I set default phone region in Nextcloud snap?**
 
-See [Setting default phone region](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-default_phone_region)
+See [Setting default phone region](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-default-phone-region)
 
-[country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience)
-
-edit `config.php` and add/edit line in `config.php`
+Find your [country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience) and edit `config.php` and add/edit line in `config.php`
 ```
 'default_phone_region' => 'US',
 ```
-or issue command on host:
+or issue command on host replacing "US" with your country code:
 
     $ sudo nextcloud.occ config:system:set default_phone_region --value="US"
+
+Example for Germany:
+
+    $ sudo nextcloud.occ config:system:set default_phone_region --value="DE"
 
 ----
 ## **Q: How can I set default maintenance window in Nextcloud snap?**
