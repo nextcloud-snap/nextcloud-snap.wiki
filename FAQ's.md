@@ -196,15 +196,11 @@ See [Setting default phone region](https://github.com/nextcloud-snap/nextcloud-s
 
 Find your [country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience) and edit `config.php` and add/edit line in `config.php`
 ```
-'default_phone_region' => 'US',
+'default_phone_region' => 'GB',
 ```
-or issue command on host replacing "US" with your country code:
+or issue command on host replacing "GB" with your country code:
 
-    $ sudo nextcloud.occ config:system:set default_phone_region --value="US"
-
-Example for Germany:
-
-    $ sudo nextcloud.occ config:system:set default_phone_region --value="DE"
+    $ sudo nextcloud.occ config:system:set default_phone_region --value="GB"
 
 ----
 ## **Q: How can I set default maintenance window in Nextcloud snap?**
