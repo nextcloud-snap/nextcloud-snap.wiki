@@ -73,7 +73,7 @@ To disable it, run:
 
     sudo snap set nextcloud http.compression=false
 
-## Adding trusted domains
+## Set trusted domains
 
 By default, Nextcloud snap will accept HTTP requests addressed to localhost from the server itself. But when you're setting things up on a remote or virtual server (like an AWS EC2 instance) you’ll need to tell Nextcloud to expect remote browser requests made to your IP address or domain name. Note how you assign a separate ID number (iterating values 0, 1, 2...) for each domain. See [multiple trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-domains) for `config.php` configuration options
 
@@ -92,6 +92,19 @@ When you're running Nextcloud snap behind a proxy the snap needs to know about t
 Set trusted proxies (iterating values 0, 1, 2...):
 
     sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.reverse.proxy.ip"
+
+or edit `config.php` and add/edit section
+
+    sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php 
+
+```
+  'trusted_proxies' => 
+  array (
+    0 => 'your.reverse.proxy.ip',
+    1 => 'your.other.proxy.ip',
+   ),
+```
+See [setting trusted proxies](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies)
 
 ## Set default phone region
 
