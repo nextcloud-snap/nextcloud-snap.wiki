@@ -10,7 +10,7 @@ Enable Lets Encrypt in Nextcloud snap:
 
 Enter email address and domain/subdomain to get your SSL certificate
 
-See [Managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS))
+See [managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS))
 
 ## Removable media
 
@@ -61,7 +61,7 @@ If you want to disable the cron completely, run:
 
 To re enable it again simply set the `nextcloud.cron-interval` snap variable to a value that isn't `-1`
 
-See [Managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron) for more information.
+See [managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
 
 ## HTTP compression configuration
 
