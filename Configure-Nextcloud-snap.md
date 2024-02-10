@@ -30,7 +30,7 @@ Removable media **must** be mounted to either `/media` or `/mnt` as **root** wit
 
 ----
 
-## Network monitoring
+## System monitoring
 
 The System application requires a bit more access to the system than the snap uses by default (e.g. the ability to monitor network hardware, etc.). If you'd like to utilize those features, you'll need to connect the interface that allows that kind of access:
 
