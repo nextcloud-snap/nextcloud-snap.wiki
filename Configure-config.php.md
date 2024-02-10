@@ -117,7 +117,7 @@ or issue command on host:
     sudo nextcloud.occ config:system:set maintenance_window_start --value="1"
 
 
-## Setting **default_phone_region**
+## Setting default phone region
 [country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience)
 
 edit `config.php` and add/edit line in `config.php`
