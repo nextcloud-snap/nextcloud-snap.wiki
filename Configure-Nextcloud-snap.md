@@ -12,6 +12,8 @@ Enter email address and domain/subdomain to get your SSL certificate
 
 See [managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS))
 
+----
+
 ## Removable media
 
 The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in `/media` or `/mnt` for data), you need to give the snap permission to access removable media by connecting that interface:
@@ -26,6 +28,8 @@ The device should be available at system boot and mounted by `/etc/fstab`.
 >**Tip**: Recommend creating a dedicated directory in `/media/MYDIRECTORY/` or `/mnt/MYDIRECTORY/` instead of "automount" `/media/$USER/DEVICE/` directory and mounting the dedicated directory in `/etc/fstab`.
 
 Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
+
+----
 
 ## Network monitoring
 
@@ -47,6 +51,8 @@ To set it to be unlimited (not recommended), use -1:
 
     sudo snap set nextcloud php.memory-limit=-1
 
+----
+
 ## Cron interval configuration
 
 Note that Nextcloud snap includes a service that runs cron.php every 15 minutes, which will automatically change the cron admin setting to cron for you. By default the cron interval is 15 minutes.
@@ -63,6 +69,8 @@ To re enable it again simply set the `nextcloud.cron-interval` snap variable to 
 
 See [managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
 
+----
+
 ## HTTP compression configuration
 
 By default, the snap does not enable HTTP compression. To enable it, run:
@@ -72,6 +80,8 @@ By default, the snap does not enable HTTP compression. To enable it, run:
 To disable it, run:
 
     sudo snap set nextcloud http.compression=false
+
+----
 
 ## Trusted domains configuration
 
@@ -84,6 +94,8 @@ Set trusted domains (iterating values 0, 1, 2...):
     sudo nextcloud.occ config:system:set trusted_domains 2 --value="cloud.yourotherdomain.com"
 
 See [setting trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-domains).
+
+----
 
 ## Trusted proxy configuration
 
@@ -106,6 +118,8 @@ or edit `config.php` and add/edit section
 ```
 See [setting trusted proxies](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies)
 
+----
+
 ## Default phone region configuration
 
 Find your [country code](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience) and replace `'US'` with your country code e.g. `'DE'`, `'GB'` or `'UK'`  etc.
@@ -120,9 +134,13 @@ or issue command on host:
 
 See [setting default phone region](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-default_phone_region)
 
+----
+
 ## Built-in CODE Server and Nextcloud office configuration
 
 See [configure Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
+
+----
 
 ## Configuration options
 
