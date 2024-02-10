@@ -1,6 +1,6 @@
 # Configure Nextcloud snap
 
-## Enable HTTPS encryption with Lets Encrypt 
+## HTTPS encryption with Lets Encrypt 
 
 The only thing we recommend you do up front is enable HTTPS. Nextcloud snap **includes** a **service** for **automated HTTPS encryption** using Lets Encrypt, or self-signed certificates. Run `nextcloud.enable-https -h` for more information.
 
@@ -27,7 +27,7 @@ The device should be available at system boot and mounted by `/etc/fstab`.
 
 Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
 
-## Set network monitoring
+## Network monitoring
 
 The System application requires a bit more access to the system than the snap uses by default (e.g. the ability to monitor network hardware, etc.). If you'd like to utilize those features, you'll need to connect the interface that allows that kind of access:
 
@@ -73,7 +73,7 @@ To disable it, run:
 
     sudo snap set nextcloud http.compression=false
 
-## Set trusted domains
+## Trusted domains configuration
 
 By default, Nextcloud snap will accept HTTP requests addressed to localhost from the server itself. But when you're setting things up on a remote or virtual server (like an AWS EC2 instance) you’ll need to tell Nextcloud to expect remote browser requests made to your IP address or domain name. Note how you assign a separate ID number (iterating values 0, 1, 2...) for each domain. See [multiple trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-domains) for `config.php` configuration options
 
@@ -85,7 +85,7 @@ Set trusted domains (iterating values 0, 1, 2...):
 
 See [setting trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-domains).
 
-## Set trusted proxy
+## Trusted proxy configuration
 
 When you're running Nextcloud snap behind a proxy the snap needs to know about the proxy. Add [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) to trusted proxies. See [Nextcloud reverse proxy documentation](https://docs.nextcloud.com/server/27/go.php?to=admin-reverse-proxy).
 
@@ -106,7 +106,7 @@ or edit `config.php` and add/edit section
 ```
 See [setting trusted proxies](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies)
 
-## Set default phone region
+## Default phone region configuration
 
 Find your [country code](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience) and replace `'US'` with your country code e.g. `'DE'`, `'GB'` or `'UK'`  etc.
 
@@ -120,7 +120,7 @@ or issue command on host:
 
 See [setting default phone region](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-default_phone_region)
 
-## Configure Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap
+## Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap
 
 See [Built-in CODE Server and Nextcloud office on Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
 
