@@ -120,9 +120,9 @@ or issue command on host:
 
 See [setting default phone region](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-default_phone_region)
 
-## Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap
+## Built-in CODE Server and Nextcloud office configuration
 
-See [Built-in CODE Server and Nextcloud office on Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
+See [configure Collabora Online - Built-in CODE Server and Nextcloud office on Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
 
 ## Configuration options
 
