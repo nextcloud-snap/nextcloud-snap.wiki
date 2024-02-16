@@ -39,11 +39,11 @@ Not having a backup makes a bad situation worse. There is nothing anyone can do 
 Depending on the type of failure, there is a good chance of recovering your raw data. By default all the stuff you care about is in the `/var/snap/nextcloud` directory. So just copy the entire directory to another drive (or machine). In the worst case you lose your database, but at least you'll preserve your raw data. Your raw data can be found in `/var/snap/nextcloud/common/nextcloud/data` if you haven't changed your data directory.
 
 ----
-## **Q: Which apps are included in the default installation of Nextcloud snap?**
+## **Q: Recommended apps in the default installation of Nextcloud snap?**
 
-The following list of apps are included and functional in the default Nextcloud snap [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#install-nextcloud-snap). 
+The following list of recommended apps are included and functional in the default Nextcloud snap [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#install-nextcloud-snap). 
 
-Note some of the default apps are 3rd party apps, such as `Collabora CODE` and `Nextcloud Office`. These apps are included in the default Nextcloud initialisation routine and need some extra [cofiguration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap).
+Note some of the recommended default apps are 3rd party apps, such as `Collabora CODE` and `Nextcloud Office`. These apps are included in the default Nextcloud initialisation routine and need some extra [cofiguration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap).
 
 ```
 Enabled:
