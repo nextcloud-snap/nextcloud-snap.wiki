@@ -43,7 +43,7 @@ Depending on the type of failure, there is a good chance of recovering your raw 
 
 The following list of recommended apps are included and functional in the default Nextcloud snap [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#install-nextcloud-snap). 
 
-Note some of the recommended default apps are 3rd party apps, such as `Collabora CODE` and `Nextcloud Office`. These apps are included in the default Nextcloud initialisation routine and need some extra [cofiguration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap).
+Note some of the recommended default apps are 3rd party apps, such as `Collabora CODE` and `Nextcloud Office`. Some extra [cofiguration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap) is required.
 
 ```
 Enabled:
