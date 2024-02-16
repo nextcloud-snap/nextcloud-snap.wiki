@@ -28,7 +28,7 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 ----
 ## **Q: My Nextcloud snap stopped working, I have no Backup, where is my data?**
 
-There are plenty possibilities why your Nextcloud snap instance suddenly stopped working. Your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) could help figure out a probable cause. Depending on the scenario there is a good chance someone has had a similar issue and knows how to resolve it. That depends on how you ask the community for assistance. Demanding immediate support is not going to get you very far.
+There are various factors that could cause an issue with your Nextcloud snap instance. Your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) may help find a probable cause. There is a good chance someone in the community has had a similar issue and knows how to resolve it. That depends on how you request assistance. So read your request for tone, avoiding hyperbole and assuming good intentions.
 
 Most importantly don't panic! Relax, take a deep breath, get a cup of tea and consider your options. Recollect all steps taken and note recent changes and then structure that information. Do the basics and try to get a grasp of the situation. 
 
