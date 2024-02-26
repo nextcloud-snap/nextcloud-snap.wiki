@@ -6,7 +6,7 @@
 
 Follow the [instructions here](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap).
 
-# Installation
+# Install
 
 ## A. Install the Nextcloud app
 Install the "Client Push" app via the App Store or via the cli: \
