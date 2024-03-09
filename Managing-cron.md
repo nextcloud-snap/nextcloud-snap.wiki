@@ -1,4 +1,3 @@
-# Managing `cron` in Nextcloud snap
 
 ### View `cron` configuration with "get"
 ```
