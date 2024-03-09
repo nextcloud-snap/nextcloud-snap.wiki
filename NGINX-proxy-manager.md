@@ -1,4 +1,4 @@
-# NGINX Proxy Manager reverse proxy with termination
+# Reverse proxy with termination
 
 Let NGINX proxy manager handĺe encryption and certificate management for Nextcloud snap.
 This setup will assume that SSL termination and certificate management is handled by NGINX proxy manager.
