@@ -10,7 +10,7 @@
 ## Configure Nextcloud snap
 
 * [**HTTP/HTTPS port configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
-* [**PHP configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)
+* [**PHP configuration options**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)
 * [**Reverse proxy configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
 * [**Hosts & FQDN configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
 * [**CODE & Nextcloud Office configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
