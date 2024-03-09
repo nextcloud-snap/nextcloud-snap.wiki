@@ -20,20 +20,20 @@ snap <command> <option> --help
 
 **Documentation and further reading:**
 
-+ [Introduction to Snap](https://ubuntu.com/core/services/guide/snaps-intro)
++ [Introduction to snaps](https://ubuntu.com/core/services/guide/snaps-intro)
 
 + [Snap Documentation](https://snapcraft.io/docs)
 
 + [Nextcloud snap on Ubuntu](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro)
 
-## View installed enabled Snaps on host
+## View installed enabled snaps on host
 List enabled snaps on host
 ```
 sudo snap list
 ```
 ![grafik](https://user-images.githubusercontent.com/54933878/235135007-1a0b8e50-1718-4c71-a243-f7994bff86f4.png)
 
-## View all Snaps on host
+## View all snaps on host
 List **all** Snaps and revisions on host
 ```
 sudo snap list --all
