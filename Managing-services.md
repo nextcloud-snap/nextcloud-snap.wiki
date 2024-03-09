@@ -1,4 +1,4 @@
-# Managing Nextcloud snap services
+## Documentation
 
 [Snapcraft documentation](https://snapcraft.io/docs/service-management)
 
