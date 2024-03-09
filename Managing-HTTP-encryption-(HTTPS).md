@@ -1,4 +1,4 @@
-# Managing HTTP encryption (HTTPS) with Lets Encrypt
+# Lets Encrypt
 
 Nextcloud snap includes a service for automated HTTPS encryption using Lets Encrypt, self-signed certificates, or custom certificates. 
 
