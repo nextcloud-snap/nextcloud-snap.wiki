@@ -118,6 +118,8 @@ See [configure Collabora Online - Built-in CODE Server and Nextcloud office on N
 
 ## Configuration options
 
+* [PHP configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)
+
 * [Port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
 
 * [Change data directory](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
