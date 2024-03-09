@@ -1,5 +1,3 @@
-# Managing Nextcloud snap
-
 ## Snap manual pages
 ```
 man snap
