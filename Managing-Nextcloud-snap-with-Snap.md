@@ -1,4 +1,4 @@
-# Managing Nextcloud snap with Snap
+# Managing Nextcloud snap
 
 ## Snap manual pages
 ```
