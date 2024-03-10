@@ -1,13 +1,15 @@
 
-Nextcloud snap includes a CLI utility for exporting and importing data, apps, configuration and database. Issuing the command as root `sudo nextcloud.export` will backup the entire instance into a timestamped folder e.g. `202x0x0x-235959`, inside `/var/snap/nextcloud/common/backups/`.
+Nextcloud snap includes a CLI utility for exporting and importing data, apps, configuration and database. Issuing the command `sudo nextcloud.export` will backup the entire instance into a timestamped folder.
 
 This works fine as weekly automatic cronjob (as root) and for random backups. Compressed backup may be moved wherever. 0 downtime.
 
 [Example rotating Nextcloud snap export script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_nextcloud-export.md)
 
-## Export Nextcloud snap with `nextcloud.export`
+## Procedure
 
-### View export options
+### Export Nextcloud snap with `nextcloud.export`
+
+#### View export options
 ```
 sudo nextcloud.export -h
 ```
@@ -25,21 +27,20 @@ Available options:
     -c: Include the config
     -d: Include the data (can be quite large)
 ```
-### Procedure
 
-1\. Issue command: `sudo nextcloud.export`. 
-The export is created in the backup directory `/var/snap/nextcloud/common/backups`
+1\. Issue command: `sudo nextcloud.export -[options]`. 
+Export will backup the entire instance into a timestamped folder in the backup directory `/var/snap/nextcloud/common/backups/`
 
-2\. Move/copy export from backup directory: `/var/snap/nextcloud/common/backups` to wherever
+2\. Move, copy or archive the timestamped folder in the backup directory: `/var/snap/nextcloud/common/backups/`
 
 > After the export is complete the Snap will forget about it, so feel free to do whatever you like with it; one option could be to `tar` it, with a command like this:
 `sudo tar -cvf 202x0x0x-235959_nextcloud-backup.tar /var/snap/nextcloud/common/backups/202x0x0x-235959`**
 
 > This works as an automatic cronjob (as root) or for random backups. The backup may be moved/copied from `/var/snap/nextcloud/common/backups` to wherever. Basically there is no downtime. But it is recommended to enable maintenance mode while exporting to freeze the state of your data. Downtime will depend on your system resources and data volume.
 
-## Import Nextcloud snap with `nextcloud.import`
+### Import Nextcloud snap with `nextcloud.import`
 
-### View import options
+#### View import options
 ```
 sudo nextcloud.import -h
 ```
