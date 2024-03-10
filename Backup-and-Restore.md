@@ -7,7 +7,7 @@ Snapshots of Nextcloud snap can be created with the snap snapshot utility. This 
 
 ## Backup Nextcloud snap with snap snapshot
 
-Snap snapshot will backup the entire Nextcloud snap including configuration, apps, certificates, database and data into a compressed file (*.zip) located in `/var/lib/snapd/snapshots`. See what's [inside a snapshot](https://snapcraft.io/docs/snapshots#heading--anatomy)
+Snap snapshot will backup the entire Nextcloud snap including configuration, apps, certificates, database and data into a compressed file (*.zip) located in `/var/lib/snapd/snapshots`. See what's [inside a snapshot](https://snapcraft.io/docs/snapshots#heading--anatomy).
 
 See documentation in `man snap` and [snap snapshot documentation](https://snapcraft.io/docs/snapshots#heading--generating)
 
