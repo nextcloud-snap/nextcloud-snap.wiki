@@ -1,6 +1,6 @@
 # Snap snapshot backup & restore
 
-Snapshots of Nextcloud snap can be created with the snap snapshot utility. This works for random snapshots or as an automated backup script/cronjob and has the added convenience of easy Nextcloud snap migration. 
+Snap snapshot is a snap utility to create and manage snap snapshots. It may be used for random snapshots or automated scripted cronjob and has the added convenience of easy snap migration. 
 
 [Snap snapshot documentation](https://snapcraft.io/docs/snapshots) \
 [Example rotating backup script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_snap-snapshot.md#rotating-nextcloud-snap-snapshots-script-to-media-incl-logging)
@@ -18,13 +18,13 @@ See documentation in `man snap` and [snap snapshot documentation](https://snapcr
 * start Nextcloud snap `sudo snap start nextcloud`
 * copy/move snapshot (*.zip) in `/var/lib/snapd/snapshots` to wherever
 
-> Note: `stop` and `start` is optional, but highly recommended.
+> Note: `stop` and `start` is optional, but recommended
 
 ## Restore or migrate Nextcloud snap with snap restore
 
-When migrating be sure that Nextcloud snap is installed on the target device. \
-Snap restore restores the entire Nextcloud snap including configuration, apps, certificates, database and data.
-> Note: snap restore is not incremental and will completely replace existing installation.
+> * When migrating be sure that Nextcloud snap is installed on the target device.
+> * Snap restore restores the entire Nextcloud snap including configuration, apps, certificates, database and data.
+> * Note: snap restore is not incremental and will completely replace existing installation.
 
 See documentation in `man snap` and [snap snapshot documentation](https://snapcraft.io/docs/snapshots#heading--restoring)
 
