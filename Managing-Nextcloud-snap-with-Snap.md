@@ -116,6 +116,8 @@ sudo snap refresh --channel=25/stable nextcloud
 
 ## Backup Nextcloud snap using snap snapshots
 
+> Note: `stop` and `start` is optional, but recommended.
+
  1. **Stop Nextcloud** (optional but recommended)
 ```
 sudo snap stop nextcloud
@@ -124,15 +126,13 @@ sudo snap stop nextcloud
 ```
 sudo snap save nextcloud
 ```
- 3. **Start Nextcloud** (optional see 1.)
+ 3. **Start Nextcloud** (optional but recommended)
 ``` 
 sudo snap start nextcloud#
 ```
  4. **Find snapshot** (`*.zip`) in `/var/lib/snapd/snapshots` and copy/move to backup media
 
 The above procedure may be scripted ([example script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_snap-snapshot.md))
-
-> Note: `stop` and `start` is optional, but highly recommended.
 
 ## Restore Nextcloud snap using snap snapshots 
 
