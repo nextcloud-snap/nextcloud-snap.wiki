@@ -116,8 +116,6 @@ sudo snap refresh --channel=25/stable nextcloud
 
 ## Backup Nextcloud snap using snap snapshots
 
-> Note: `stop` and `start` is optional, but recommended.
-
  1. **Stop Nextcloud** (optional but recommended)
 ```
 sudo snap stop nextcloud
