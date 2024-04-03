@@ -130,7 +130,7 @@ sudo snap start nextcloud#
 ```
  4. **Find snapshot** (`*.zip`) in `/var/lib/snapd/snapshots` and copy/move to backup media
 
-The above procedure may be skripted ([example script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_snap-snapshot.md))
+The above procedure may be scripted ([example script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_snap-snapshot.md))
 
 > Note: `stop` and `start` is optional, but highly recommended.
 
