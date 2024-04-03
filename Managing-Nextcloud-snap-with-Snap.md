@@ -116,6 +116,8 @@ sudo snap refresh --channel=25/stable nextcloud
 
 ## Backup Nextcloud snap using snap snapshots
 
+### Backup procedure
+
  1. **Stop Nextcloud** (optional but recommended)
 ```
 sudo snap stop nextcloud
@@ -124,7 +126,7 @@ sudo snap stop nextcloud
 ```
 sudo snap save nextcloud
 ```
- 3. **Start Nextcloud** (optional but recommended)
+ 3. **Start Nextcloud** (see 1.)
 ``` 
 sudo snap start nextcloud#
 ```
@@ -137,6 +139,8 @@ The above procedure may be scripted ([example script](https://github.com/scubamu
 > * When moving to new device, be sure to install Nextcloud snap first
 > * Snap restore replaces previous installation incl. certs, DB and data
 > * See documentation in `snap restore --help` and [snapcraft](https://snapcraft.io/docs/snapshots#heading--restoring)
+
+### Restore procedure
 
 1. **Copy snapshot** (`*.zip`) from backup media to `/var/lib/snapd/snapshots`
 
