@@ -34,7 +34,7 @@ sudo snap list
 ![grafik](https://user-images.githubusercontent.com/54933878/235135007-1a0b8e50-1718-4c71-a243-f7994bff86f4.png)
 
 ## View all snaps on host
-List **all** Snaps and revisions on host
+List **all** snaps and revisions on host
 ```
 sudo snap list --all
 ```
