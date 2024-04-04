@@ -1,7 +1,9 @@
 
 Nextcloud snap includes a CLI utility for exporting and importing data, apps, configuration and database. Issuing the command `sudo nextcloud.export` will backup the entire instance into a timestamped folder.
 
-This works fine as weekly automatic cronjob (as root) and for random backups. Compressed backup may be moved wherever. 0 downtime.
+> Note: SSL Certificates are not included in the backup!
+
+This works fine as weekly automatic cronjob (as root) and for random backups. Compressed backup may be moved wherever.
 
 [Example rotating Nextcloud snap export script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_nextcloud-export.md)
 
@@ -69,6 +71,8 @@ Available options:
 
 > The path needs to be available from within [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap), so copy/move the export into `/var/snap/nextcloud/common/` or `/var/snap/nextcloud/current/` somewhere. User **root** needs to be the owner.
 
+> SSL Certificates are not included. See [managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)) to get SSL certificate.
+
 ----
-See also [Snap snapshot backup, restore & migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
+See alternative backup, restore method [snap snapshot backup, restore & migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
 
