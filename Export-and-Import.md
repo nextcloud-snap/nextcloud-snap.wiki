@@ -71,7 +71,7 @@ Available options:
 
 > The path needs to be available from within [confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#snap-confinement-in-nextcloud-snap), so copy/move the export into `/var/snap/nextcloud/common/` or `/var/snap/nextcloud/current/` somewhere. User **root** needs to be the owner.
 
-> SSL Certificates are not included. See [managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)) to get SSL certificate.
+> Renew/Re encrypt SSL Certificates. See [managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)) to get SSL certificate.
 
 ----
 See alternative backup, restore method [snap snapshot backup, restore & migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
