@@ -151,7 +151,7 @@ See [Configure CODE & Nextcloud office](https://github.com/nextcloud-snap/nextcl
 ----
 ## **Q: Lets Encrypt failed. What can I do?**
 
-So you've tried to encrypt your Nextcloud snap with [Lets Encrypt](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)#lets-encrypt) and something went wrong after entering incorrect data (sh1t happens 🙄), you'll need to correct that data. 
+So you've tried to encrypt your Nextcloud snap with [Lets Encrypt](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)#lets-encrypt) and something went wrong after entering incorrect data, you'll need to correct that data. 
 
 You may run into a `... permission error` because only root may overwrite the incorrect data in the file. Simply switch user to root `sudo -i` and try again as root `# nextcloud.enable-https lets-encrypt`. 
 
