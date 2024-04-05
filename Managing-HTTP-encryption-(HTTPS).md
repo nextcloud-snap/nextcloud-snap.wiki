@@ -20,7 +20,7 @@ sudo nextcloud.enable-https lets-encrypt
 Enter email address and domain/subdomain.
 If you need to setup multiple domains then seperate them with a comma.
 
-> NOTE: if you don't succeed at first entering incorrect data (sh1t happens 🙄), you'll need to correct that data. You may run into a `... permission error` because only root may overwrite the incorrect data in the file. Simply switch user to root `sudo -i` and try again as root `# nextcloud.enable-https lets-encrypt`. If that doesn't work, you'll need to [start from scratch](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)#change-lets-encrypt-domain----lets-encrypt-from-scratch). 
+> NOTE: if you don't succeed at first entering incorrect data, you'll need to correct that data. You may run into a `... permission error` because only root may overwrite the incorrect data in the file. Simply switch user to root `sudo -i` and try again as root `# nextcloud.enable-https lets-encrypt`. If that doesn't work, you'll need to [start from scratch](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)#change-lets-encrypt-domain----lets-encrypt-from-scratch). 
 
 ## Disable Lets Encrypt in Nextcloud snap
 
