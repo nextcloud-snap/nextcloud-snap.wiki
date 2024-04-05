@@ -155,7 +155,7 @@ So you've tried to encrypt your Nextcloud snap with [Lets Encrypt](https://githu
 
 You may run into a `... permission error` because only root may overwrite the incorrect data in the file. Simply switch user to root `sudo -i` and try again as root `# nextcloud.enable-https lets-encrypt`. 
 
-If that doesn't work, you'll need to [start from scratch](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-%28HTTPS%29/_edit#change-lets-encrypt-domain----lets-encrypt-from-scratch). 
+If that doesn't work, you'll need to [start from scratch](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)#change-lets-encrypt-domain----lets-encrypt-from-scratch). 
 
 ----
 ## **Q: Nextcloud snap is in **maintenance mode**. What can I do?**
