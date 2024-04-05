@@ -149,6 +149,15 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 See [Configure CODE & Nextcloud office](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
 
 ----
+## **Q: Lets Encrypt failed. What can I do?**
+
+So you've tried to encrypt your Nextcloud snap with [Lets Encrypt](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)#lets-encrypt) and something went wrong after entering incorrect data (sh1t happens 🙄), you'll need to correct that data. 
+
+You may run into a `... permission error` because only root may overwrite the incorrect data in the file. Simply switch user to root `sudo -i` and try again as root `# nextcloud.enable-https lets-encrypt`. 
+
+If that doesn't work, you'll need to [start from scratch](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-%28HTTPS%29/_edit#change-lets-encrypt-domain----lets-encrypt-from-scratch). 
+
+----
 ## **Q: Nextcloud snap is in **maintenance mode**. What can I do?**
 
 Disable maintenance mode:
