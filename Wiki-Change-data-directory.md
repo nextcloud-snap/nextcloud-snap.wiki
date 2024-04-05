@@ -3,7 +3,7 @@
 #### [Change data directory to use another disk partition](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition)
 
 Removable media can be any device (e.g. external-disk-partition, NFS-network mount, SSHFS-network mount etc.). 
-The device should be available at system boot and mounted by `/etc/fstab`.
+The device should be available at system boot and mounted to `/media/` or `/mnt/` via `/etc/fstab`.
 
 >**Tipp**: Ensure USB-boot is disabled in BIOS or use the `--nofail` option in `/etc/fstab` for headless boot, especially when connecting an external USB-device.
 >
@@ -55,7 +55,7 @@ Example: `/var/snap/nextcloud/current/nextcloud/config/autoconfig.php`
 
 # Path to data directory
 
-By default, the data directory in Nextcloud-snap is
+By default, the data directory in Nextcloud snap is `.../data`!
 ````
 'datadirectory' => '/var/snap/nextcloud/common/nextcloud/data'
 ```` 
