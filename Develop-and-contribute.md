@@ -123,7 +123,7 @@ Example script:
 # backup working config.php
         sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
 # set default phone region
-        sudo nextcloud.occ config:system:set default_phone_region --value="US" ;
+        sudo nextcloud.occ config:system:set default_phone_region --value="GB" ;
 # set http compression (optional)
         sudo snap set nextcloud http.compression=true ;
 # set maintenance window
@@ -150,6 +150,8 @@ Example script:
 # This section is optional for recommended apps and may be completely omitted!  #
 #################################################################################
 ## CODE & Office settings
+# install required packages on host
+  sudo apt install fontconfig glibc-source ;
 # Set overwrite-cli
   sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.my.domain.xyz" ;
 # 1. Disable CODE
