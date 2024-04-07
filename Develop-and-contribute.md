@@ -178,7 +178,13 @@ Once you're done testing, you can completely remove the snap:
 
 ## Existing installs
 
-It's **not recommended** to test out half-baked pull requests on running instances. If you wish to disregard this warning, you can update an existing instance with:
+It's **not recommended** to test half-baked pull requests on productive instances. Although snap is robust and the revert process stable, don't swap channels on a productive instance. Prefer to stay on stable channel. 
+
+* Managing Nextcloud snap [managing Nextcloud snap with snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap)
+
+* Backup or migrate your productive instance see [Backup, Restore & Migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
+
+If you wish to disregard this warning, you can update an existing instance with:
 
     sudo snap refresh nextcloud --channel=latest/beta/pr-<number>
 
