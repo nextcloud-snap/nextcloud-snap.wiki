@@ -95,15 +95,15 @@ or
 ----
 ### Setup testing environment per script (optional)
 
-Create your testing environment on a dedicated machine, VM or container e.g. [LXD](https://github.com/scubamuc/scubamuc.github.io#21-install-nextcloud-snap-in-lxc-container-on-lxd-server).
+Create your testing environment on a dedicated machine, VM or container e.g. [LXD](https://github.com/scubamuc/scubamuc.github.io#21-install-nextcloud-snap-in-lxc-container-on-lxd-server). More infos for [LXD/LXC and system specs](https://github.com/scubamuc/scubamuc.github.io).
 
-You may want to to automate installation for testing, thus maintaining a reproducible environment. 
+You may want to to automate installation for testing, thus maintaining a reproducible environment. No need to do repetitive stuff if you can automate that.
 
 Assuming you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
 
 * install nextcloud snap latest/beta on testing host see [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
 * complete nextcloud initialisation see [first start](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#first-start). this should be done manually and test if "upstream" issues are resolved.
-* run automated testing script (see example below). no need to do repetitive stuff if you can automate.
+* run automated testing script (see example below). 
 * check logs or run the [debugging script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script)
 
 Example script: 
