@@ -103,7 +103,7 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 
 * install nextcloud snap latest/beta on testing host see [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap).
 * complete nextcloud initialisation see [first start](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#first-start). this should be done manually and test if "upstream" issues are resolved.
-* run automated testing script (see example below).
+* run automated configuration script (see example below).
 * check logs or run the [debugging script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script).
 
 Example script: 
