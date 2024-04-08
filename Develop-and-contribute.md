@@ -95,7 +95,7 @@ or
 ----
 ### Setup testing environment per script (optional)
 
-Create your testing environment on a dedicated machine, VM or container e.g. [LXD](https://github.com/scubamuc/scubamuc.github.io#21-install-nextcloud-snap-in-lxc-container-on-lxd-server). More infos for [LXD/LXC and system specs](https://github.com/scubamuc/scubamuc.github.io).
+Create your testing environment on a dedicated machine, VM or container. 
 
 You may want to to automate installation for testing, thus maintaining a reproducible environment. No need to do repetitive stuff if you can automate that.
 
@@ -193,3 +193,4 @@ Make sure to revert back to where you were once you've completed your testing:
     sudo snap revert nextcloud
 
 ----
+Example LXD/LXC: [guide and system specs](https://scubamuc.github.io/).
