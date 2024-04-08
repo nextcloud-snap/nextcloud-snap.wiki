@@ -97,7 +97,7 @@ or
 
 Create your testing environment on a dedicated machine, VM or container. Example LXD/LXC [guide and specs](https://scubamuc.github.io/).
 
-You may want to to automate installation for testing, thus maintaining a reproducible environment. No need to do repetitive stuff if you can automate that.
+You may want to to automate installation for testing, thus maintaining a reproducible environment. No need to do repetitive stuff if you can automate it.
 
 Assuming you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
 
