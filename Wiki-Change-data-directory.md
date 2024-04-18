@@ -2,7 +2,7 @@
 
 #### [Change data directory to use another disk partition](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition)
 
-Removable media can be any device (e.g. external-disk-partition, NFS-network mount, SSHFS-network mount etc.). 
+Removable media can be any device (e.g. external-disk-partition, NFS-network mount, ZFS-device, SSHFS-network mount etc.). 
 The device should be available at system boot and mounted to `/media/` or `/mnt/` via `/etc/fstab`.
 
 >**Tipp**: Ensure USB-boot is disabled in BIOS or use the `--nofail` option in `/etc/fstab` for headless boot, especially when connecting an external USB-device.
