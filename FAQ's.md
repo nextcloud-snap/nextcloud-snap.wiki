@@ -198,18 +198,9 @@ See [Connect to USB device](https://github.com/nextcloud-snap/nextcloud-snap/wik
 
 ----
 
-## **Q: How can I connect a ZFS device?**
+## **Q: How can I can I change my data directory**
 
-Zpools may be bind mounted to accomplish data access by the snap 
-
-> For example, create a new directory (e.g. `mkdir -p /mnt/zpool_nc`)
->
-> Depending on where your zpool exists (e.g. `/pool/tank0`), you can create a
-  bind mount to allow the snap to acces/manage your data
-
-`mount -o bind   /pool/tank0 /var/snap/nextcloud/common/nextcloud/data`
-
-see also [path to data directory](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory#path-to-data-directory)
+see [change data directory](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
 
 ----
 
