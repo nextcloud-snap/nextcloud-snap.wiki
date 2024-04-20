@@ -198,7 +198,7 @@ See [Connect to USB device](https://github.com/nextcloud-snap/nextcloud-snap/wik
 
 ----
 
-## **Q: How can I can I change my data directory**
+## **Q: How can I change my data directory**
 
 see [change data directory](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
 
