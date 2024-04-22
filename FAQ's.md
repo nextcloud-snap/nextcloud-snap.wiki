@@ -221,7 +221,7 @@ or issue command on host replacing "GB" with your country code:
 
 See [Setting default maintenance window](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-default-maintenance-window)
 
-Set default maintenance window time 01:00 (1 a.m.)
+Set default maintenance window time 01:00 (1 a.m.) UTC
 
 edit `config.php` and add/edit line in `config.php`
 ```
