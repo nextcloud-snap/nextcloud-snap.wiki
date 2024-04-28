@@ -25,6 +25,13 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 > Imagick is a security concern, and as such isn't enabled on purpose. You see this warning if you enable the theming app, because the theming app uses it to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
 
 ----
+## **Q: Incorrect version displayed on [Nextcloud security scan](https://scan.nextcloud.com/)**
+
+If you have previously scanned your TLD via that scan page, it shows cached data from previous scan by default. There is a button called **Trigger Re-Scan** → Try hitting that button, then wait for 10/15 minutes to revisit that scan page to query your domain.
+
+The correct version should be visible after re-scan.
+
+----
 ## **Q: My Nextcloud snap stopped working, I have no Backup, where is my data?**
 
 There are various factors that could cause an issue with your Nextcloud snap instance. Your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) may help find a probable cause. There is a good chance someone in the community has had a similar issue and knows how to resolve it. That depends on how you request assistance. So read your request for tone, avoiding hyperbole and assuming good intentions.
