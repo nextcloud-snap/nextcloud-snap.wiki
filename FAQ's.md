@@ -29,8 +29,6 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 
 If you have previously scanned your TLD via that scan page, it shows cached data from previous scan by default. There is a button called **Trigger Re-Scan** → Try hitting that button, then wait for 10/15 minutes to revisit that scan page to query your domain.
 
-The correct version should be visible after re-scan.
-
 ----
 ## **Q: My Nextcloud snap stopped working, I have no Backup, where is my data?**
 
