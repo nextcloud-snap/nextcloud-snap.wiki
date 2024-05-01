@@ -1,5 +1,17 @@
 # FAQ's
 
+## **Q: Why is Nextcloud snap version out of sync with upstream Nextcloud?**
+
+Nextcloud snap is designed to be easy to install and administer. The ideal Nextcloud snap is an "install and forget" Nextcloud service that simply works on most architectures and updates itself without needing administrative or development skills. Combining Nextcloud with robust snapd makes it a perfect fit for IoT or scalable environments. Snapd is a secure and robust technology which the Nextcloud snap team has embraced.  
+
+The Nextcloud snap team packages a finished stable upstream Nextcloud, adds some snap magic, tests and releases that snap package. Since none of the Nextcloud snap team are upstream Nextcloud developers, they need to ensure that Nextcloud snap does what they set out to accomplish and the snap simply works. That entails testing fresh installs and automated upgrades and updates so that the Nextcloud snap community has peace of mind.
+
+Sometimes the Nextcloud snap team needs to wait for some Nextcloud issues to be resolved upstream before releasing the Nextcloud snap to the public. Major Nextcloud changes need to be integrated and tested by the Nextcloud snap team for the snap to simply work.
+
+That being the reason why it may happen that the Nextcloud version in the snap is not in sync with the upstream Nextcloud version.
+
+----
+
 ## **Q: Nextcloud snap stopped working after an update. What can I do?**
 
 See [What to do if an update breaks my Nextcloud](https://github.com/nextcloud-snap/nextcloud-snap/wiki/What-do-I-do-if-an-update-breaks-Nextcloud%3F)
