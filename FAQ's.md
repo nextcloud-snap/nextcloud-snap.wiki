@@ -2,7 +2,7 @@
 
 ## **Q: Why is Nextcloud snap version out of sync with upstream Nextcloud?**
 
-Nextcloud snap is designed to be easy to install and administer. The ideal Nextcloud snap is an "install and forget" Nextcloud service that simply works on most architectures and updates itself without needing administrative or development skills. Combining Nextcloud with robust snapd makes it a perfect fit for IoT or scalable environments. Snapd is a secure and robust technology which the Nextcloud snap team has embraced.  
+Nextcloud snap is designed to be easy to install and administer. The ideal Nextcloud snap is an "install and forget" Nextcloud service that simply works on most architectures and updates itself without needing administrative or development skills. Combining Nextcloud with snapd makes it a perfect fit for IoT or scalable environments. Snapd is a secure and robust technology which the Nextcloud snap team has embraced.  
 
 The Nextcloud snap team packages a finished stable upstream Nextcloud, adds some snap magic, tests and releases that snap package. Since none of the Nextcloud snap team are upstream Nextcloud developers, they need to ensure that Nextcloud snap does what they set out to accomplish and the snap simply works. That entails packaging and testing fresh installs as well as automated upgrades and updates so that the Nextcloud snap community has peace of mind.
 
