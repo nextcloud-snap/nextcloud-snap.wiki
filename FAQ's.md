@@ -30,11 +30,18 @@ With that command, you should be back up and running right at the moment before 
 
 This warning is **only** a warning. The theming app uses Imagick to generate favicons. The themeing app works fine without the Imagik PHP module enabled, but this may differ from system to system.
 
-<img src="https://user-images.githubusercontent.com/54933878/222382272-e264ee39-f632-464a-a112-1d4d2f816afa.png" width=50% height=50%>
+![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/1ac6050f-4371-4a87-ba5c-04ce5e8c7917)
 
 The Nextcloud snap does not ship the Imagick PHP module as imagick is a security concern.
 
 > Imagick is a security concern, and as such isn't enabled on purpose. You see this warning if you enable the theming app, because the theming app uses it to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
+
+----
+## **Q: Add missing indeces warning is displayed, how can I add missing indeces to the database?**
+
+![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/1fcd24eb-68c5-434f-a773-2da1b9e4bd47)
+
+Add missing indices: `sudo nextcloud.occ db:add-missing-indices`
 
 ----
 ## **Q: Incorrect version displayed on [Nextcloud security scan](https://scan.nextcloud.com/)**
