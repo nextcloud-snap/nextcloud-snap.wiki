@@ -1,5 +1,3 @@
-# Collabora Online - Built-in CODE Server and Nextcloud office for Nextcloud snap
-
 Built-in CODE Server and Nextcloud office are third party apps included in the default Nextcloud installation routine requiring individual configuration. We **cannot support** every scenario so you may need to do some research for your personal setup. 
 
 The following configurations were tested on a fresh Ubuntu Server 22.04 LTS for for x86_64 processor and Nextcloud snap `latest/stable` considering two scenarios:
