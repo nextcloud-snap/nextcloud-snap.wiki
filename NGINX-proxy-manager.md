@@ -43,7 +43,7 @@ sudo snap stop --disable nextcloud.renew-certs
 
 **Setting required!!**
 
-copy & paste in advanced settings
+copy & paste into advanced settings
 ```
 location = /.well-known/carddav {return 301 $scheme://$host:$server_port/remote.php/dav;}
 location = /.well-known/caldav {return 301 $scheme://$host:$server_port/remote.php/dav;}
