@@ -6,7 +6,7 @@ Nextcloud snap is designed to be easy to install and simple to maintain. The ide
 
 The Nextcloud snap team packages a finished stable upstream Nextcloud, adds some snap magic, tests and releases that snap package. Since none of the Nextcloud snap team are upstream Nextcloud developers, they need to ensure that Nextcloud snap does what they set out to accomplish. That entails packaging and testing fresh installs as well as automated upgrades and updates so that the Nextcloud snap community has peace of mind.
 
-Sometimes the Nextcloud snap team needs to wait for some Nextcloud issues to be resolved upstream before releasing the Nextcloud snap to the public. Major Nextcloud changes need to be integrated and tested by the Nextcloud snap team.
+Sometimes the Nextcloud snap team needs to wait for some Nextcloud issues to be resolved upstream before releasing a stable working Nextcloud snap to the public.
 
 That being the reason why it may happen that the Nextcloud version in the snap is not in sync with the upstream Nextcloud version.
 
