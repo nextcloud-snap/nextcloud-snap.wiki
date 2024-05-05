@@ -18,7 +18,9 @@ See [What to do if an update breaks my Nextcloud](https://github.com/nextcloud-s
 
 > First of all, let's get you back up and running. Snaps were designed to have a robust upgrade story. In the case of the Nextcloud snap, every time it refreshes (updates), it takes a snapshot of the database and other version-specific things (not the raw data though, e.g. pictures and documents) and holds them alongside the old revision of the snap.
 
-    sudo snap revert nextcloud
+```bash
+sudo snap revert nextcloud
+```
 
 With that command, you should be back up and running right at the moment before the refresh happened.
 
@@ -41,7 +43,11 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 
 ![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/1fcd24eb-68c5-434f-a773-2da1b9e4bd47)
 
-Add missing indices: `sudo nextcloud.occ db:add-missing-indices`
+Add missing indices: 
+
+```bash
+sudo nextcloud.occ db:add-missing-indices
+```
 
 ----
 ## **Q: Incorrect version displayed on [Nextcloud security scan](https://scan.nextcloud.com/)**
@@ -68,7 +74,7 @@ The following list of recommended apps are included and functional in the defaul
 
 Note some of the recommended default apps are 3rd party apps, such as `Collabora CODE` and `Nextcloud Office`. Some extra [cofiguration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap) is required.
 
-```
+```text
 Enabled:
   - activity:
   - announcementcenter:
@@ -138,15 +144,15 @@ Enabled:
 First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) to discover which **third party app** is causing an issue. Then disable the app in the Nextcloud apps interface. If your Nextcloud interface is not available or your Nextcloud is in "Maintenance mode", you can disable apps in the [management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line:
 
   * list apps: 
-```
+```bash
    sudo nextcloud.occ app:list
 ```
   * disable apps: 
-```
+```bash
    sudo nextcloud.occ app:disable appname
 ```
   * remove apps:
-```   
+```bash   
    sudo nextcloud.occ app:remove appname
 ```
 
@@ -184,15 +190,16 @@ If that doesn't work, you'll need to [start from scratch](https://github.com/nex
 ## **Q: Nextcloud snap is in **maintenance mode**. What can I do?**
 
 Disable maintenance mode:
-
-    sudo nextcloud.occ maintenance:mode --off
+```bash
+sudo nextcloud.occ maintenance:mode --off
+```
 ----
 ## **Q: Nextcloud snap `cron` fails after update. What can I do?**
 
 See [Managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
-
-    sudo nextcloud.occ background:cron
-
+```bash
+sudo nextcloud.occ background:cron
+```
 ----
 ## **Q: What permissions should external media have?**
 
@@ -201,25 +208,27 @@ See [Snap confinement](https://snapcraft.io/docs/snap-confinement)
 [Removable media](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap#removable-media) **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap!
 
 The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in /media or /mnt for data), you need to give the snap permission to access removable media by connecting that interface:
-
-    sudo snap connect nextcloud:removable-media
-
+```bash
+sudo snap connect nextcloud:removable-media
+```
 ----
 
 ## **Q: How can I connect local or external media?**
 
 See [Connect external media](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap#removable-media)
 
-    sudo snap connect nextcloud:removable-media
-
+```bash
+sudo snap connect nextcloud:removable-media
+```
 ----
 
 ## **Q: How can I connect a USB media device?**
 
 See [Connect to USB device](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap#removable-media)
 
-    sudo snap connect nextcloud:removable-media
-
+```bash
+sudo snap connect nextcloud:removable-media
+```
 ----
 
 ## **Q: How can I change my data directory**
@@ -238,8 +247,9 @@ Find your [country code](https://docs.nextcloud.com/server/latest/admin_manual/c
 ```
 or issue command on host replacing "GB" with your country code:
 
-    $ sudo nextcloud.occ config:system:set default_phone_region --value="GB"
-
+```bash
+sudo nextcloud.occ config:system:set default_phone_region --value="GB"
+```
 ----
 ## **Q: How can I set default maintenance window in Nextcloud snap?**
 
@@ -248,13 +258,14 @@ See [Setting default maintenance window](https://github.com/nextcloud-snap/nextc
 Set default maintenance window time 01:00 (1 a.m.) UTC
 
 edit `config.php` and add/edit line in `config.php`
-```
+```text
 'maintenance_window_start' => 1,
 ```
 or issue command on host:
 
-    sudo nextcloud.occ config:system:set maintenance_window_start --value="1"
-
+```bash
+sudo nextcloud.occ config:system:set maintenance_window_start --value="1"
+```
 ----
 
 ## **Q: What is Snap confinement?**
