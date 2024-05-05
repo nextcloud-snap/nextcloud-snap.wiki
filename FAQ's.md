@@ -159,19 +159,25 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 **Known incompatible third party apps:**
 
 * [Recognize](https://apps.nextcloud.com/apps/recognize)
-    `sudo nextcloud.occ app:disable recognize`
-   * **INFO**: Recognize app path to `node.js` is reset by the app after an Nextcloud snap update. The admin would need to configure the path to be `/var/snap/nextcloud/current/nextcloud/extra-apps/recognize/bin/node`.
-   * **Workaroud**: uninstall Recognize app before an update and reinstall after update -- if the Snap will not start after update, [revert](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#revert-nextcloud-snap) and remove Recognize, then [update manually](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#update-nextcloud-snap) and reinstall Recognize
-
-* Face Recognition [PDlib - A PHP extension for Dlib](https://github.com/goodspb/pdlib#pdlib---a-php-extension-for-dlib)
-  *  [#2611](https://github.com/nextcloud-snap/nextcloud-snap/issues/2611)
-  *  [#1458](https://github.com/nextcloud-snap/nextcloud-snap/issues/1458)
+   * Disable **recognize**: 
+```bash
+sudo nextcloud.occ app:disable recognize
+```
+   > **INFO**: Recognize app path to `node.js` is reset by the app after an Nextcloud snap update. The admin would need to configure the path to be `/var/snap/nextcloud/current/nextcloud/extra-apps/recognize/bin/node`.
+   
+   > **Workaroud**: uninstall Recognize app before an update and reinstall after update -- if the Snap will not start after update, [revert](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#revert-nextcloud-snap) and remove Recognize, then [update manually](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#update-nextcloud-snap) and reinstall Recognize
 
 * [Preview generator](https://apps.nextcloud.com/apps/previewgenerator)
-  * Remove **previewgenerator**  `sudo nextcloud.occ app:disable previewgenerator`
+  * Disable **previewgenerator**:  
+```bash
+sudo nextcloud.occ app:disable previewgenerator
+```
 
 * [Memories](https://apps.nextcloud.com/apps/memories)
-  * Remove **memories**  `sudo nextcloud.occ app:disable memories`
+  * Disable **memories**:  
+```bash
+sudo nextcloud.occ app:disable memories
+```
 ----
 ## **Q: Nextcloud office is not working in Nextcloud snap. What can I do?**
 
@@ -182,7 +188,9 @@ See [Configure CODE & Nextcloud office](https://github.com/nextcloud-snap/nextcl
 
 So you've tried to encrypt your Nextcloud snap with [Lets Encrypt](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)#lets-encrypt) and something went wrong after entering incorrect data, you'll need to correct that data. 
 
-You may run into a `... permission error` because only root may overwrite the data. Simply switch user to root `sudo -i` and try entering the correct data as root `# nextcloud.enable-https lets-encrypt`. 
+You may run into a `... permission error` because only root may overwrite the data. 
+
+Simply switch user to root `sudo -i` and try entering the correct data as root `# nextcloud.enable-https lets-encrypt`. 
 
 If that doesn't work, you'll need to [start from scratch](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)#change-lets-encrypt-domain----lets-encrypt-from-scratch). 
 
