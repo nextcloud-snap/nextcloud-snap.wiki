@@ -5,7 +5,7 @@ Nextcloud snap includes a CLI utility for exporting and importing data, apps, co
 
 This works fine as a cronjob (as root) and for random backups. Compressed backup may be moved wherever.
 
-[Example rotating Nextcloud snap export script](https://github.com/scubamuc/scubamuc.github.io/blob/scubamuc/wiki-md/NEXTCLOUD.snap--backup_nextcloud-export.md)
+[Example rotating Nextcloud snap export script](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--backup_nextcloud-export.md)
 
 ## Procedure
 
