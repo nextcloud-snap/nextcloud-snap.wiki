@@ -10,7 +10,7 @@
 - `$SNAP_COMMON` (`/var/snap/nextcloud/common/` by default)
     - Nextcloud data
 
-## Permissions and confinement?**
+## Permissions and confinement?
 
 See [Snap confinement](https://snapcraft.io/docs/snap-confinement)
 
