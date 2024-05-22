@@ -34,11 +34,11 @@ More details can be found in the server log.
 
 See [editing configuration file `config.php`](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#nextcloud-snap-editing-configuration-file)
 
-### Change data directory
+### Change data directory procedure a) [**move**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-have-already-created-an-admin-user) or b) [**define**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-just-installed-the-snap-and-havent-created-an-admin-user-yet)
 
 The procedure to a) [**move**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-have-already-created-an-admin-user) or b) [**define**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-just-installed-the-snap-and-havent-created-an-admin-user-yet) the data directory in Nextcloud snap is different when an **admin-user** exists or an **admin-user** still needs to be created:
 
-a) [**Move**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-have-already-created-an-admin-user) data directory **after** installation (**admin-user** exists) in `/var/snap/nextcloud/current/nextcloud/config/config.php`
+**a)** [**Move**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-have-already-created-an-admin-user) data directory **after** installation (**admin-user** exists) in `/var/snap/nextcloud/current/nextcloud/config/config.php`
 
 Example: `/var/snap/nextcloud/current/nextcloud/config/config.php`
 ```
@@ -49,7 +49,7 @@ Example: `/var/snap/nextcloud/current/nextcloud/config/config.php`
 
 **OR** 
 
-b) [**Define**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-just-installed-the-snap-and-havent-created-an-admin-user-yet) data directory **before** installation (**admin-user** needs to be created) in `/var/snap/nextcloud/current/nextcloud/config/autoconfig.php`
+**b)** [**Define**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-just-installed-the-snap-and-havent-created-an-admin-user-yet) data directory **before** installation (**admin-user** needs to be created) in `/var/snap/nextcloud/current/nextcloud/config/autoconfig.php`
 
 Example: `/var/snap/nextcloud/current/nextcloud/config/autoconfig.php`
  ```
