@@ -75,6 +75,8 @@ Your data directory is invalid.
 
 Ensure there is a file called ".ocdata" in the root of the data directory.
 ```
+----
+
 ### Connecting a ZFS device?**
 
 Zpools may be bind mounted to accomplish data access by the snap 
