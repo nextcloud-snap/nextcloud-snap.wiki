@@ -2,7 +2,9 @@
 
 #### [Change data directory to use another disk partition](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition)
 
-Removable media can be any device (e.g. external-disk-partition, NFS-network mount, ZFS-device, SSHFS-network mount etc.). 
+## **1. Create and mount data directory**
+
+[Removable media](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#removable-media) can be any device (e.g. external-disk-partition, NFS-network mount, ZFS-device, SSHFS-network mount etc.). 
 The device should be available at system boot and mounted to `/media/` or `/mnt/` via `/etc/fstab`.
 
 >**Tipp**: Ensure USB-boot is disabled in BIOS or use the `--nofail` option in `/etc/fstab` for headless boot, especially when connecting an external USB-device.
@@ -10,10 +12,11 @@ The device should be available at system boot and mounted to `/media/` or `/mnt/
 >**Tipp**: Recommend creating a dedicated directory in `/media/MYDIRECTORY/` or `/mnt/MYDIRECTORY/` and mounting the dedicated directory in `/etc/fstab` instead of Ubuntu's "automount" `/media/$USER/DEVICE/` directory.
 
 
+## **2. Connect media to snap**
 
 #### [Connect removable media](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#removable-media)
 
-Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
+[Removable media](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#removable-media) **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
 
 ```
 sudo snap connect nextcloud:removable-media
@@ -26,11 +29,12 @@ The server encountered an internal error and was unable to complete your request
 Please contact the server administrator if this error reappears multiple times, please include the technical details below in your report.
 More details can be found in the server log.
 ```
-## Editing configuration file `config.php`
+
+## **3. Edit configuration file `config.php`**
 
 See [editing configuration file `config.php`](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#nextcloud-snap-editing-configuration-file)
 
-## Change data directory
+### Change data directory
 
 The procedure to a) [**move**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-have-already-created-an-admin-user) or b) [**define**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-just-installed-the-snap-and-havent-created-an-admin-user-yet) the data directory in Nextcloud snap is different when an **admin-user** exists or an **admin-user** still needs to be created:
 
@@ -55,7 +59,7 @@ Example: `/var/snap/nextcloud/current/nextcloud/config/autoconfig.php`
  ```
  >**Tip**: Ensure installation is completed and **admin-user** is created before rebooting
 
-# Path to data directory
+### Path to data directory
 
 By default, the data directory in Nextcloud snap is `.../data`!
 ````
@@ -70,7 +74,7 @@ Your data directory is invalid.
 
 Ensure there is a file called ".ocdata" in the root of the data directory.
 ```
-## Connecting a ZFS device?**
+### Connecting a ZFS device?**
 
 Zpools may be bind mounted to accomplish data access by the snap 
 
