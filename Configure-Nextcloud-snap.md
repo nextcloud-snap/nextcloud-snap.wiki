@@ -5,7 +5,11 @@ The only thing we recommend you do up front is enable HTTPS. Nextcloud snap **in
 
 Enable Lets Encrypt in Nextcloud snap:
 
-    sudo nextcloud.enable-https lets-encrypt
++ issue command in host shell
+
+```bash
+sudo nextcloud.enable-https lets-encrypt
+```
 
 Enter email address and domain/subdomain to get your SSL certificate
 
@@ -17,8 +21,10 @@ See [managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/
 
 The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in `/media` or `/mnt` for data), you need to give the snap permission to access removable media by connecting that interface:
 
-    sudo snap connect nextcloud:removable-media
-
++ issue command in host shell
+```bash
+sudo snap connect nextcloud:removable-media
+```
 Removable media can be any device (e.g. external-disk-partition, NFS-network mount, SSHFS-network mount etc.). 
 The device should be available at system boot and mounted by `/etc/fstab`.
 
@@ -34,8 +40,10 @@ Removable media **must** be mounted to either `/media` or `/mnt` as **root** wit
 
 The System application requires a bit more access to the system than the snap uses by default (e.g. the ability to monitor network hardware, etc.). If you'd like to utilize those features, you'll need to connect the interface that allows that kind of access:
 
-    sudo snap connect nextcloud:network-observe
-
++ issue command in host shell
+```bash
+sudo snap connect nextcloud:network-observe
+```
 ## PHP Memory limit configuration
 
 By default, PHP will use 128M as the memory limit. If you notice images not
