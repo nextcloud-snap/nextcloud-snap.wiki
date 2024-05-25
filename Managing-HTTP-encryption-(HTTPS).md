@@ -100,6 +100,7 @@ View Lets Encrypt log in Netxtcloud snap:
 > sudo lnav /var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.log
 > ```
 
+view letsencrypt log:
 ```
 sudo cat /var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.log
 ```
