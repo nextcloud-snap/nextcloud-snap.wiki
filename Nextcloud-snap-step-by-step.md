@@ -22,7 +22,7 @@ the routers public **IPv4** address must be available via DNS (**D**omain **N**a
 
 + static host **IPv4** from DHCP/router
 + enabled Ports **80** and **443** for **IPv4** address
-+ DNS provider connecting to public **IPv4** address
++ DNS entry pointing to public **IPv4** address
 
 ## 3. Domain name and DNS
 While some folks own a TLD (**T**op **L**evel **D**omain) and will create a subdomain pointing to the host, like `cloud.mydomain.com`, other folks may need a [DDNS provider](https://en.wikipedia.org/wiki/Dynamic_DNS) or [DNS provider](https://en.wikipedia.org/wiki/Domain_Name_System) to acquire a *domain name* pointing to the routers public **IPv4** address like `cloud.mydomain.mydnsprovider.xyz`. That will be the address you enter into the browser to reach your Nextcloud instance.
