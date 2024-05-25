@@ -33,11 +33,13 @@ Assuming a network where the host running Nextcloud snap acquires a static local
 + DNS entry pointing to public IPv4 address
 
 ## Domain name and DNS
-While some folks own a TLD (**T**op **L**evel **D**omain) and will probably create a subdomain pointing to the host like `cloud.mydomain.com`, other folks may require a [DNS provider](https://en.wikipedia.org/wiki/Domain_Name_System) or [DDNS provider](https://en.wikipedia.org/wiki/Dynamic_DNS) to acquire a *domain name* like `cloud.mydomain.mydnsprovider.xyz` pointing to your public IPv4 address. That will be the address you enter into the browser to reach your Nextcloud instance.
+While some folks own a TLD (**T**op **L**evel **D**omain) and will probably create a subdomain pointing to the host like `cloud.mydomain.com`, other folks may require a [DNS provider](https://en.wikipedia.org/wiki/Domain_Name_System) or [DDNS provider](https://en.wikipedia.org/wiki/Dynamic_DNS) to acquire a *domain name* like `cloud.mydomain.mydnsprovider.xyz` pointing to their public IPv4 address. 
+
+That will be the address you enter into the browser to reach the Nextcloud instance.
 
 There are plenty [DNS providers](https://en.wikipedia.org/wiki/List_of_managed_DNS_providers) out there to choose from. Some come at a fee, some are free. Often you will have a choice of domain names, sometimes you have to take what is available. Do some research and make the right choice for you.
 
-A DNS entry pointing to your public IPv4 address is a requirement for an SSL Certificate for HTTPS encryption. 
+A DNS entry pointing to the public IPv4 address is a requirement for an SSL Certificate for HTTPS encryption. 
 
 Continue with [**installation**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
 
