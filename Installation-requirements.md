@@ -33,7 +33,7 @@ Assuming a network where the host running Nextcloud snap acquires a static **IPv
 + DNS entry pointing to public **IPv4** address
 
 ## Domain name and DNS
-While some folks own a TLD (**T**op **L**evel **D**omain) and will create a subdomain pointing to the host, like `cloud.mydomain.com`, other folks may need a [DDNS provider](https://en.wikipedia.org/wiki/Dynamic_DNS) or [DNS provider](https://en.wikipedia.org/wiki/Domain_Name_System) to acquire a *domain name* pointing to the routers public **IPv4** address like `cloud.mydomain.mydnsprovider.xyz`. That will be the address you enter into the browser to reach your Nextcloud instance.
+While some folks own a TLD (**T**op **L**evel **D**omain) and will create a subdomain pointing to the host, like `cloud.mydomain.com`, other folks may need a [DDNS provider](https://en.wikipedia.org/wiki/Dynamic_DNS) or [DNS provider](https://en.wikipedia.org/wiki/Domain_Name_System) to acquire a *domain name* like `cloud.mydomain.mydnsprovider.xyz` pointing to the routers public **IPv4** address. That will be the address you enter into the browser to reach your Nextcloud instance.
 
 There are plenty [DNS providers](https://en.wikipedia.org/wiki/List_of_managed_DNS_providers) out there to choose from. Some come at a price, some are free. Often you will have a choice of domain names, sometimes you have to take what is available. Do some research and make the right choice for you.
 
