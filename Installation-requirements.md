@@ -13,13 +13,11 @@ Before getting started be aware of what you expect from your Nextcloud instance 
 Plan your setup. Do some research, read the [docs](https://github.com/nextcloud-snap/nextcloud-snap) and the [Wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki).
 
 ## Hardware
-
 Whether you're planning to run your Nextcloud snap on a bare metal server, a virtual server, a virtual machine, in a container or on a desktop PC, a notebook PC, a mini PC or on a single board computer like Raspberry Pi, you'll be up and running in no time.
 
 The folks at Ubuntu have made it really easy to [install Ubuntu](https://ubuntu.com/download/server) on almost any hardware out there.
 
 ## Operating system
-
 Since [snaps](https://ubuntu.com/core/services/guide/snaps-intro) are Ubuntu-centric, its no surprise that Nextcloud snap was designed to run on Ubuntu and the reason why [Ubuntu is the only supported distribution](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro) for Nextcloud snap.
 
 The Nextcloud snap is designed to offer a fully production-ready instance of Nextcloud with minimal setup and maintenance (it updates automatically). If you aren't a web developer and don't need to tweak Nextcloud like one, Nextcloud snap will probably work perfectly for you.
@@ -32,8 +30,8 @@ Assuming a home network where the host running Nextcloud snap acquires a static 
 the routers public **IPv4** address must be available via DNS (**D**omain **N**ame **S**ystem) request. 
 
 + static host **IPv4** from DHCP/router
-+ enabled Ports **80** and **443** for **IPv4** address
-+ DNS entry pointing to public **IPv4** address
++ enabled Ports **80** and **443**
++ DNS entry pointing to your public **IPv4** address
 
 ## Domain name and DNS
 While some folks own a TLD (**T**op **L**evel **D**omain) and will create a subdomain pointing to the host, like `cloud.mydomain.com`, other folks may need a [DDNS provider](https://en.wikipedia.org/wiki/Dynamic_DNS) or [DNS provider](https://en.wikipedia.org/wiki/Domain_Name_System) to acquire a *domain name* pointing to the routers public **IPv4** address like `cloud.mydomain.mydnsprovider.xyz`. That will be the address you enter into the browser to reach your Nextcloud instance.
