@@ -1,6 +1,6 @@
 # Installation requirements
 
-You have decided to set up your own Nextcloud snap as a safe and secure home for your data, **that's great!**
+You have decided to set up Nextcloud snap as a safe home for your data, **that's great!**
 
 Before getting started be aware of what you expect from your Nextcloud instance and what system requirements have to be met to fulfil your needs. There are various aspects you might consider;
 + number of users
