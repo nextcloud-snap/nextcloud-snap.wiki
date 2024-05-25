@@ -29,7 +29,7 @@ While some folks own a TLD (**T**op **L**evel **D**omain) and will create a subd
 
 There are plenty [DNS providers](https://en.wikipedia.org/wiki/List_of_managed_DNS_providers) out there to choose from. Some come at a price, some are free. Often you will have a choice of domain names, sometimes you have to take what is available. Do some research and make the right choice for you.
 
-A DNS entry forwarding to your public **IPv4** address is a requirement for getting an SSL Certificate for HTTPS encryption. 
+A DNS entry pointing to your public **IPv4** address is a requirement for getting an SSL Certificate for HTTPS encryption. 
 
 ## 4. HTTPS encryption with Lets Encrypt 
 
