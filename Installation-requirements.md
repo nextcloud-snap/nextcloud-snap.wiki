@@ -1,5 +1,17 @@
 # Installation requirements
 
+You have decided to set up your own Nextcloud snap as a safe and secure home for your data, **that's great!**
+
+Before getting started be aware of what you expect from your Nextcloud instance and what system requirements have to be met to fulfil your needs. There are various aspects you might consider;
++ number of users
++ storage & space requirements
++ power consuption & efficiency
++ network & connectivity
++ backup & redundancy
++ etc. ...
+
+Plan your setup. Do some research, read the [docs](https://github.com/nextcloud-snap/nextcloud-snap) and the [Wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki).
+
 ## Hardware
 
 Whether you're planning to run your Nextcloud snap on a bare metal server, a virtual server, a virtual machine, in a container or on a desktop PC, a notebook PC, a mini PC or on a single board computer like Raspberry Pi, you'll be up and running in no time.
