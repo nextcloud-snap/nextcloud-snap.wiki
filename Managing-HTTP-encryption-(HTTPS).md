@@ -91,16 +91,6 @@ sudo nextcloud.enable-https lets-encrypt
 
 View Lets Encrypt log in Netxtcloud snap:
 
-> **Tip:**
-> 
-> Apps for viewing logs:
-> `less` is `more`, from `head` to `tail` with `cat` or `bat` but `lnav` is the way to go!
->
-> ```
-> sudo lnav /var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.log
-> ```
-
-view letsencrypt log:
 ```
 sudo cat /var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.log
 ```
