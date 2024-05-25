@@ -26,8 +26,7 @@ The Nextcloud snap is designed to offer a fully production-ready instance of Nex
 * [Ubuntu IoT](https://ubuntu.com/download/iot) for Raspberry Pi
 
 ## Network
-Assuming a home network where the host running Nextcloud snap acquires a static **IPv4** address from DHCP/router and the required ports **80** and **443** are enabled and internet facing, 
-the routers public **IPv4** address must be available via DNS (**D**omain **N**ame **S**ystem) request. 
+Assuming a network where the host running Nextcloud snap acquires a static **IPv4** address from DHCP/router and the required ports **80** and **443** are enabled and internet facing, the routers' public **IPv4** address must be available via DNS (**D**omain **N**ame **S**ystem) request.
 
 + static host **IPv4** from DHCP/router
 + enabled Ports **80** and **443**
