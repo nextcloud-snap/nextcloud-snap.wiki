@@ -34,22 +34,22 @@ In the event of an issue the Nextcloud logs could help figure out a probable cau
 
 ### MySQL log
 ```
-snap logs -f nextcloud.mysql
+sudo snap logs -f nextcloud.mysql
 ```
 
 ### PHP log
 ```
-snap logs -f nextcloud.php-fpm
+sudo snap logs -f nextcloud.php-fpm
 ```
 
 ### Apache log
 ```
-snap logs -f nextcloud.apache
+sudo snap logs -f nextcloud.apache
 ```
 
 ### Nextcloud Fixer log
 ```
-snap logs -f nextcloud.nextcloud-fixer
+sudo snap logs -f nextcloud.nextcloud-fixer
 ```
 
 ## Issue debugging skript
