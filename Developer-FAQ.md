@@ -10,12 +10,6 @@ A: You can build on-device if you have enough memory (e.g. stick a USB drive in 
 
 ----
 
-**Q: Why are you patching MySQL?**
-
-A: Because MySQL uses `setpriority`, which is only covered by `process-control`, a privileged (i.e. not automatically connected) interface. We use a patch that disables the `setpriority` call instead of shipping a snap that doesn't work out of the box. More information is available in [this blog post](https://kyrofa.com/posts/snapping-nextcloud-mysql).
-
-----
-
 **Q: Why don't you use the distro packages for Apache?**
 
 A: Because it's far too complicated (and includes too much) for the tiny embedded web server we need in the snap. Not to mention it does a lot of work in the post-install hooks which aren't run when building the snap. More information is available in [this blog post](https://kyrofa.com/posts/snapping-nextcloud-the-web-server).
