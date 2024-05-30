@@ -41,13 +41,26 @@ sudo snap stop --disable nextcloud.renew-certs
 
 ![grafik](https://user-images.githubusercontent.com/54933878/219947752-5886d1a8-c7e0-4a82-9e31-7b72ba865b3f.png)
 
-**Setting required!!**
+**Setting required!! prior to NC29**
 
 copy & paste into advanced settings
 ```
 location = /.well-known/carddav {return 301 $scheme://$host:$server_port/remote.php/dav;}
 location = /.well-known/caldav {return 301 $scheme://$host:$server_port/remote.php/dav;}
 ```
+**Setting required!! from NC29**
+
+copy & paste into advanced settings
+```
+location /.well-known/carddav {
+    return 301 $scheme://$host/remote.php/dav/;
+}
+
+location /.well-known/caldav {
+    return 301 $scheme://$host/remote.php/dav/;
+}
+```
+
 ## Configure Nextcloud snap for reverse proxy
 
 edit [config.php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#nextcloud-snap-editing-configuration-file):
