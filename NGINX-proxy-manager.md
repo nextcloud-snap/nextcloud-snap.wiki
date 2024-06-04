@@ -52,13 +52,8 @@ location = /.well-known/caldav {return 301 $scheme://$host:$server_port/remote.p
 
 copy & paste into advanced settings
 ```
-location /.well-known/carddav {
-    return 301 $scheme://$host/remote.php/dav/;
-}
-
-location /.well-known/caldav {
-    return 301 $scheme://$host/remote.php/dav/;
-}
+location /.well-known/carddav {return 301 $scheme://$host/remote.php/dav/;}
+location /.well-known/caldav {return 301 $scheme://$host/remote.php/dav/;}
 ```
 
 ## Configure Nextcloud snap for reverse proxy
