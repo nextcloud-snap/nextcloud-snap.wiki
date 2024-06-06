@@ -99,3 +99,9 @@ sudo nextcloud.occ user:add USERNAME
 ```
 sudo nextcloud.occ maintenance:repair
 ```
+
+### Enable birthday calendar
+
+```
+sudo nextcloud.occ dav:sync-birthday-calendar
+```
