@@ -39,9 +39,6 @@ sudo nextcloud.occ app:enable appname
 ```
 
 ### Enable birthday calendar
-
-![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/00b428fc-aa4e-4d48-8a28-89babc287e4a)
-
 ```
 sudo nextcloud.occ dav:sync-birthday-calendar
 ```
