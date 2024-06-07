@@ -22,7 +22,7 @@ See [What to do if an update breaks my Nextcloud](https://github.com/nextcloud-s
 sudo snap revert nextcloud
 ```
 
-With that command, you should be back up and running right at the moment before the refresh happened.
+With that command, you should be back up and running right at the moment before the update happened.
 
 ----
 
@@ -42,6 +42,8 @@ The Nextcloud snap does not ship the Imagick PHP module as imagick is a security
 ## **Q: Add missing indeces warning is displayed, how can I add missing indeces to the database?**
 
 ![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/1fcd24eb-68c5-434f-a773-2da1b9e4bd47)
+
+The Nextcloud snap "fixer" service `nextcloud-fixer` handles these missing indices for you. Be patient this may take a couple of minutes depending on your architecture. If you're impatient you may want to add missing indices manually.
 
 Add missing indices: 
 
