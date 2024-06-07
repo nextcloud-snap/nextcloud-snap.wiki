@@ -1,4 +1,3 @@
-# Brute-force protection
 
 Nextcloud snap features brute-force protection app which will block an ip-address or disable a user after too many failed login attempts. 
 
