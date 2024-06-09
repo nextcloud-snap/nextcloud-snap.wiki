@@ -181,6 +181,14 @@ sudo nextcloud.occ app:disable previewgenerator
 sudo nextcloud.occ app:disable memories
 ```
 ----
+## **Q: How can I Enable birthday calendar for contacts?**
+
+enable birthday calendar for contacts:
+
+```
+sudo nextcloud.occ dav:sync-birthday-calendar
+```
+----
 ## **Q: Nextcloud office is not working in Nextcloud snap. What can I do?**
 
 See [Configure CODE & Nextcloud office](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
