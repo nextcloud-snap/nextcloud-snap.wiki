@@ -181,7 +181,7 @@ sudo nextcloud.occ app:disable previewgenerator
 sudo nextcloud.occ app:disable memories
 ```
 ----
-## **Q: How can I Enable birthday calendar for contacts?**
+## **Q: How can I enable birthday calendar for contacts?**
 
 enable birthday calendar for contacts:
 
