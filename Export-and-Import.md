@@ -9,8 +9,6 @@ This works fine as a cronjob (as root) and for random backups. Compressed backup
 
 Alternative backup method: [Backup, restore & migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
 
-[Example rotating Nextcloud snap export script](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--backup_nextcloud-export.md)
-
 ## Procedure
 
 ### Export Nextcloud snap with `nextcloud.export`
@@ -79,4 +77,7 @@ Available options:
 
 ----
 See alternative backup, restore method [snap snapshot backup, restore & migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
+
+
+[Example rotating Nextcloud snap export script](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--backup_nextcloud-export.md)
 
