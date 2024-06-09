@@ -3,7 +3,7 @@ Nextcloud snap includes a CLI utility for exporting and importing data, apps, co
 
 > Note: SSL Certificates are not included in the backup!
 >
-> Note: `nextcloud.export` will **ignore** data in **custom** data directories!
+> Note: `nextcloud.export` will **ignore** data in **custom** [data directories](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)!
 
 This works fine as a cronjob (as root) and for random backups. Compressed backup may be moved wherever.
 
