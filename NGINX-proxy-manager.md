@@ -24,9 +24,9 @@ sudo snap stop --disable nextcloud.renew-certs
 
 ![grafik](https://user-images.githubusercontent.com/54933878/219947858-9756dc45-1c29-4145-b8c4-cc080b4147d1.png)
 
-* **Cache Assets** (optional)
-* **Websockets Support** (optional)
-* **Block Common Exploits** (optional)
+* **Cache Assets** (_optional_) --> *_suggest disable_*
+* **Websockets Support** (_optional_)
+* **Block Common Exploits** (_optional_)
 
 
 ----
@@ -34,26 +34,33 @@ sudo snap stop --disable nextcloud.renew-certs
 
 ![grafik](https://user-images.githubusercontent.com/54933878/219947921-f4373ba0-3e3b-4f35-92e5-d894da396a1e.png)
 
-* **HSTS Subdomains** (optional)
+* **HSTS Subdomains** (_optional_)
 
 ----
 * ### *Advanced* settings for Nextcloud snap
 
 ![grafik](https://user-images.githubusercontent.com/54933878/219947752-5886d1a8-c7e0-4a82-9e31-7b72ba865b3f.png)
 
-**Setting required!! prior to NC29**
+### Setting required!! prior to NC29
 
 copy & paste into advanced settings
 ```
 location = /.well-known/carddav {return 301 $scheme://$host:$server_port/remote.php/dav;}
 location = /.well-known/caldav {return 301 $scheme://$host:$server_port/remote.php/dav;}
 ```
-**Setting required!! from NC29**
+### Setting required!! from NC29
 
 copy & paste into advanced settings
 ```
 location /.well-known/carddav {return 301 $scheme://$host/remote.php/dav/;}
 location /.well-known/caldav {return 301 $scheme://$host/remote.php/dav/;}
+```
+**_optional setting from NC29_**
+* _resolve webfinger error in logs_
+* _resolve nodeinfo error in logs_
+```
+location /.well-known/webfinger {return 301 $scheme://$host/index.php/.well-known/webfinger;}
+location /.well-known/nodeinfo {return 301 $scheme://$host/index.php/.well-known/nodeinfo;}
 ```
 
 ## Configure Nextcloud snap for reverse proxy
