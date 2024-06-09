@@ -76,8 +76,9 @@ Available options:
 > Renew HTTPS encryption, renew SSL Certificates. See [managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)) to renew SSL certificate.
 
 ----
-See alternative backup, restore method [snap snapshot backup, restore & migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
+
+Alternative backup method: [Backup, restore & migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
 
 
-[Example rotating Nextcloud snap export script](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--backup_nextcloud-export.md)
+Script Example: [rotating Nextcloud snap export script](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--backup_nextcloud-export.md)
 
