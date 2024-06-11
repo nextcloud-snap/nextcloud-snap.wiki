@@ -68,18 +68,14 @@ location /.well-known/nodeinfo {return 301 $scheme://$host/index.php/.well-known
 
 ## Configure Nextcloud snap for reverse proxy
 
-edit [config.php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#nextcloud-snap-editing-configuration-file):
-
-```
-sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php. 
-```
-add the following lines (iterating values 0, 1, 2...):
-
+### Trusted proxies in Nextcloud snap
+ * Set [**trusted proxies**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies) in [config-php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php) if your Nextcloud snap instance is behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy#nginx-optional-custom-path-location-for-reverse-proxy). 
 ```
   'trusted_proxies' => 
   array (
     0 => 'your.reverse.proxy.ip',
-   ), 
+    1 => 'your.other.proxy.ip',
+   ),
 ```
 or issue command on host (iterating values 0, 1, 2...):
 
