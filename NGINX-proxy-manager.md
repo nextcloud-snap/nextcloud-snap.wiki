@@ -24,7 +24,8 @@ sudo snap stop --disable nextcloud.renew-certs
 
 ![grafik](https://user-images.githubusercontent.com/54933878/219947858-9756dc45-1c29-4145-b8c4-cc080b4147d1.png)
 
-* **Cache Assets** (_optional_) --> *_suggest disable_*
+* **Cache Assets** (_optional_) --> *_recommend disabled_*
+>Tip: caching assets may be required in some cases, disabling caching assets is recommended for most
 * **Websockets Support** (_optional_)
 * **Block Common Exploits** (_optional_)
 
@@ -49,6 +50,7 @@ location = /.well-known/carddav {return 301 $scheme://$host:$server_port/remote.
 location = /.well-known/caldav {return 301 $scheme://$host:$server_port/remote.php/dav;}
 ```
 ### Setting required!! from NC29
+>Ref: [upstream issue](https://github.com/nextcloud/server/issues/45033)
 
 copy & paste into advanced settings
 ```
@@ -56,6 +58,7 @@ location /.well-known/carddav {return 301 $scheme://$host/remote.php/dav/;}
 location /.well-known/caldav {return 301 $scheme://$host/remote.php/dav/;}
 ```
 **_optional setting from NC29_**
+>Tip: recommend only if recurring errors appear in logs
 * _resolve webfinger error in logs_
 * _resolve nodeinfo error in logs_
 ```
@@ -70,7 +73,7 @@ edit [config.php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configur
 ```
 sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php. 
 ```
-add the following lines:
+add the following lines (iterating values 0, 1, 2...):
 
 ```
   'trusted_proxies' => 
@@ -78,7 +81,7 @@ add the following lines:
     0 => 'your.reverse.proxy.ip',
    ), 
 ```
-or issue command on host:
+or issue command on host (iterating values 0, 1, 2...):
 
     sudo nextcloud.occ config:system:set trusted_proxies 0 --value="your.reverse.proxy.ip"
 
@@ -90,10 +93,11 @@ edit [`/etc/hosts`](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-
 sudo nano /etc/hosts 
 ```
 add the second line:
+>Tip: enter IP-address of reverse proxy!
 
 ```
 127.0.0.1       localhost
-your.reverse.proxy.ip       your.domain.xyz hostname
+<your.reverse.proxy.ip>   <your.domain.xyz>   <hostname>
 
 ## The following lines are desirable for IPv6 capable hosts
 ::1     ip6-localhost ip6-loopback
