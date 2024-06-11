@@ -81,15 +81,29 @@ or issue command on host (iterating values 0, 1, 2...):
 
     sudo nextcloud.occ config:system:set trusted_proxies 0 --value="your.reverse.proxy.ip"
 
-## [Configure FQDN for Nextcloud snap instance behind reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-for-nextcloud-snap-instance-vm-or-container-behind-reverse-proxy-with-termination)
+## FQDN for Nextcloud snap instance, vm or container behind reverse proxy with termination
 
-edit [`/etc/hosts`](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap):
+Setting FQDN (fully qualified domain name) is **best practice** and is **optional** on self-hosted Nextcloud snap instances running on vm or container behind reverse proxy **with termination** and may improve site response. 
 
+* Discover hostname: 
+  - issue command 
 ```
-sudo nano /etc/hosts 
+ hostnamectl
+``` 
+ or 
 ```
-add the second line:
->Tip: enter IP-address of reverse proxy!
+ hostname
+```
+
+* Set or change hostname: 
+  - issue command 
+``` 
+hostnamectl set-hostname NEW-HOSTNAME
+```
+
+* Set FQDN on instance behind reverse proxy **with** termination: 
+  - edit `/etc/hosts` in vm or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line
+ replacing `<your.reverse.proxy.ip> <your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
 
 ```
 127.0.0.1       localhost
