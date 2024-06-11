@@ -23,7 +23,7 @@ hostname
   - edit `/etc/hosts` on internet facing host using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
 ```
 127.0.0.1       localhost
-127.0.1.1       your.domain.xyz hostname
+127.0.1.1       <your.domain.xyz>   <hostname>
 
 ## The following lines are desirable for IPv6 capable hosts
 ::1     ip6-localhost ip6-loopback
@@ -57,7 +57,7 @@ hostnamectl set-hostname NEW-HOSTNAME
   - edit `/etc/hosts` in vm or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
 ```
 127.0.0.1       localhost
-127.0.1.1       your.domain.xyz hostname
+127.0.1.1       <your.domain.xyz>   <hostname>
 
 ## The following lines are desirable for IPv6 capable hosts
 ::1     ip6-localhost ip6-loopback
@@ -93,7 +93,7 @@ hostnamectl set-hostname NEW-HOSTNAME
 
 ```
 127.0.0.1       localhost
-your.reverse.proxy.ip       your.domain.xyz hostname
+<your.reverse.proxy.ip>   <your.domain.xyz>   <hostname>
 
 ## The following lines are desirable for IPv6 capable hosts
 ::1     ip6-localhost ip6-loopback
@@ -127,7 +127,7 @@ Setting FQDN (fully qualified domain name) is **best practice** and is **optiona
   - edit `/etc/hosts` in vm or container using your favourite editor as root `$ sudo nano /etc/hosts` and add second line replacing `<your.domain.xyz>` and `<hostname>` with your own **domain name** and **hostname**:
 ```
 127.0.0.1       localhost
-127.0.1.1       your.domain.xyz hostname
+127.0.1.1       <your.domain.xyz>   <hostname>
 
 ## The following lines are desirable for IPv6 capable hosts
 ::1     ip6-localhost ip6-loopback
