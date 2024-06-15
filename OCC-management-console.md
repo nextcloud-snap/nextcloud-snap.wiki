@@ -38,7 +38,7 @@ sudo nextcloud.occ app:list
 sudo nextcloud.occ app:enable appname
 ```
 
-### Enable birthday calendar
+### Enable contacts birthday calendar
 ```
 sudo nextcloud.occ dav:sync-birthday-calendar
 ```
