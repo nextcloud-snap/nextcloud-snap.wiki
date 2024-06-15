@@ -27,7 +27,7 @@
 
 ## Manage data
 
-* [**Default paths**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Default-path)
+* [**Default path**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Default-path)
 * [**Change data directory**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
 * [**Export & import**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Export-and-Import)
 * [**Backup, restore & migrate**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
