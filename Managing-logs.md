@@ -57,5 +57,5 @@ sudo snap logs -f nextcloud.apache
 sudo snap logs -f nextcloud.nextcloud-fixer
 ```
 
-## Issue debugging skript
-[Debugging skript](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script)
+## Issue debugging script
+[Debugging script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script)
