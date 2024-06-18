@@ -16,6 +16,11 @@ In the event of an issue the Nextcloud logs could help figure out a probable cau
 sudo nextcloud.occ log:watch
 ```
 
+## Truncate logs
+```
+sudo truncate -s 0 /var/snap/nextcloud/current/logs/nextcloud.log
+```
+
 ## Nextcloud snap log locations:
 
 * Logs for Nextcloud: `/var/snap/nextcloud/current/logs/nextcloud.log`
