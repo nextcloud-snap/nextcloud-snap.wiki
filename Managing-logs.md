@@ -21,10 +21,11 @@ sudo nextcloud.occ log:watch
 sudo truncate -s 0 /var/snap/nextcloud/current/logs/nextcloud.log
 ```
 
-## Nextcloud snap log locations:
+## Nextcloud snap log locations
 
 * Logs for Nextcloud: `/var/snap/nextcloud/current/logs/nextcloud.log`
-* Logs for Apache2:   `/var/snap/nextcloud/current/logs/apache...`
+  * _Note that this won't be the case if you've configured a custom_ `data` _directory, for example somewhere in _`/media`_. The nextcloud logs will be stored on that same directory._
+* Logs for Apache2:   `/var/snap/nextcloud/current/logs/apache_access.log`
 * Logs for Redis:     `/var/snap/nextcloud/current/logs/redis.log`
 * Logs for PHP-FPM:   `/var/snap/nextcloud/current/logs/php-fpm_errors.log`
 * Logs for PHP:       `/var/snap/nextcloud/current/logs/php_errors.log`
