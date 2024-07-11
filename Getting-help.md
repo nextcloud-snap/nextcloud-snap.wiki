@@ -14,7 +14,7 @@ If you're having a Nextcloud snap issue and you've come this far, then you're on
    * check [configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap)
    * consult the [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's)
    * check for similar [issues](https://github.com/nextcloud-snap/nextcloud-snap/issues?q=is%3Aissue+is%3Aclosed)
-   * check upstream [issues](https://help.nextcloud.com)
+   * check upstream [issues](https://help.nextcloud.com/tag/snap)
 2. Having an issue with a [**third party app**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#q-nextcloud-snap-is-not-working-because-of-third-party-app-incompatibility-what-can-i-do)? Please Log an issue against the app
 3. Run the [**debugging script**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script) before raising an issue
 4. Create an [**issue**](https://github.com/nextcloud-snap/nextcloud-snap/issues) and complete the bug report (the more information the better)
