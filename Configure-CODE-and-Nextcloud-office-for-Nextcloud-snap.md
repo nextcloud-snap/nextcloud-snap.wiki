@@ -15,7 +15,7 @@ sudo apt install fontconfig glibc-source
 
 Set host in `/etc/hosts` on host, see [**Hosts & FQDN**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
 
-**Example for internet facing instance:**
+**Example for internet facing instance with automated (SSL):**
 ```
 127.0.0.1       localhost
 127.0.1.1       <your.domain.xyz>   <hostname>
@@ -28,7 +28,7 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ```
 
-**Example for instance behind reverse proxy:**
+**Example for instance behind reverse proxy with termination:**
 ```
 127.0.0.1       localhost
 <your.reverse.proxy.ip>   <your.domain.xyz>   <hostname>
