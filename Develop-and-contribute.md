@@ -117,9 +117,6 @@ Example script:
 # This script assumes you are running your test instance behind a reverse proxy  
 # managing encryption
 #################################################################################
-## Setup admin account
-##        sudo nextcloud.manual-install adminuser yousecretpassword
-#################################################################################
 # backup working config.php
         sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
 # set default phone region
@@ -167,11 +164,6 @@ Example script:
 
 exit
 ```
-
-Once you're done testing, you can completely remove the snap:
-
-    sudo snap remove --purge nextcloud
-
 ----
 
 ## Existing installs
