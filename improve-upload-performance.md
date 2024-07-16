@@ -1,14 +1,17 @@
 # Nextcloud upload chunk size
 
+> **not recommended** for limited memory devices like Raspi2, Raspi3 and Raspi4 under 2Gib RAM and limited internet Bandwidth
+
 ## Adjust chunk size on Nextcloud side
 [Nextcloud docs](https://docs.nextcloud.com/server/latest/admin_manual/configuration_files/big_file_upload_configuration.html#adjust-chunk-size-on-nextcloud-side)
 
-For upload performance improvements in environments with high upload bandwidth, the server’s upload chunk size may be adjusted:
+For upload performance improvements in environments with high upload bandwidth, the server’s upload chunk size may be adjusted to double the default chunk size to (20MiB):
+
+>Default is 10485760 (10 MiB).
 
 ```
 sudo nextcloud.occ config:app:set files max_chunk_size --value 20971520
 ```
->Default is 10485760 (10 MiB).
 
 Changing max_chunk_size will **not** have any performance impact on files uploaded through **File Drop shares** as unauthenticated file uploads are not chunked.
 
@@ -20,7 +23,3 @@ Changing max_chunk_size will **not** have any performance impact on files upload
 >Tip
 >
 >In more recent versions of Nextcloud Server, when uploading to S3 in Primary Storage mode, we use S3 MultipartUpload.  This allows chunked upload streaming of the chunks directly to S3 so  that the final MOVE request no longer needs to assemble the final file  on the Nextcloud server. This requires your memcache.distributed  to be set to use Redis (or Memcached), otherwise we fall back on the  prior behavior which consumes space on the Nextcloud Server for file  assembly (as described above).
-
->Note
->
-> **not recommended** for limited memory devices like Raspi2, Raspi3 and Raspi4 under 2Gib RAM and limited internet Bandwidth
