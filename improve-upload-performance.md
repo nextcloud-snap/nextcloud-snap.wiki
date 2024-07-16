@@ -20,3 +20,7 @@ Changing max_chunk_size will **not** have any performance impact on files upload
 >Tip
 >
 >In more recent versions of Nextcloud Server, when uploading to S3 in Primary Storage mode, we use S3 MultipartUpload.  This allows chunked upload streaming of the chunks directly to S3 so  that the final MOVE request no longer needs to assemble the final file  on the Nextcloud server. This requires your memcache.distributed  to be set to use Redis (or Memcached), otherwise we fall back on the  prior behavior which consumes space on the Nextcloud Server for file  assembly (as described above).
+
+>Note
+>
+> **not recommended** or limited memory devices like Raspi2, Raspi3 and Raspi4 under 2Gib RAM and limited internet Bandwidth
