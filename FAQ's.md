@@ -189,6 +189,11 @@ enable birthday calendar for contacts:
 sudo nextcloud.occ dav:sync-birthday-calendar
 ```
 ----
+## **Q: How can I improve upload performance?**
+
+See [Improve upload performance](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Improve-upload-performance#nextcloud-upload-chunk-size)
+ 
+----
 ## **Q: Nextcloud office is not working in Nextcloud snap. What can I do?**
 
 See [Configure CODE & Nextcloud office](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
