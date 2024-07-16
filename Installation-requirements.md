@@ -24,14 +24,14 @@ Since [snaps](https://ubuntu.com/core/services/guide/snaps-intro) are Ubuntu-cen
 * [Ubuntu IoT](https://ubuntu.com/download/iot) for Raspberry Pi
 
 ## Network
-Assuming a network where the host running Nextcloud snap acquires a static local IPv4 address from DHCP/router and the required ports 80 and 443 are enabled and internet facing, the public IPv4 address must be available via DNS (**D**omain **N**ame **S**ystem) request.
+Assuming a network where the host running Nextcloud snap acquires a static local IPv4 address from DHCP/router and the required ports 80 and 443 are enabled and internet facing for that IPv4 address, the routers public IPv4 address must be available via DNS (**D**omain **N**ame **S**ystem) request.
 
-+ static local IPv4 from DHCP/router
-+ enabled Ports 80 and 443
-+ DNS entry pointing to public IPv4 address
++ static local IPv4 address from DHCP/router
++ internet facing Ports 80 and 443 for local IPv4 address 
++ DNS entry pointing to routers public IPv4 address
 
 ## Domain name and DNS
-While some folks own a TLD (**T**op **L**evel **D**omain) and will probably have a subdomain pointing to the host like `cloud.mydomain.com`, others may require a [DNS provider](https://en.wikipedia.org/wiki/Domain_Name_System) or [DDNS provider](https://en.wikipedia.org/wiki/Dynamic_DNS) for a *domain name* like `cloud.mydomain.mydnsprovider.xyz` pointing to their routers' public IPv4 address. That will be the domain name you enter into the browser to reach your Nextcloud instance.
+While some folks own a TLD (**T**op **L**evel **D**omain) and will probably have a subdomain pointing to the host like `cloud.mydomain.com`, others may require a [DNS provider](https://en.wikipedia.org/wiki/Domain_Name_System) or [DDNS provider](https://en.wikipedia.org/wiki/Dynamic_DNS) for a *domain name* like `cloud.mydomain.mydnsprovider.xyz` pointing to their routers public IPv4 address. That will be the domain name you enter into the browser to reach your Nextcloud instance.
 
 There are plenty [DNS providers](https://en.wikipedia.org/wiki/List_of_managed_DNS_providers) out there to choose from. Some come at a fee, some are free. Often you will have a choice of domain names, sometimes you have to take what is available. Do some research and make the right choice for you.
 
