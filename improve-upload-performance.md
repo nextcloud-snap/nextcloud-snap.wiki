@@ -23,4 +23,4 @@ Changing max_chunk_size will **not** have any performance impact on files upload
 
 >Note
 >
-> **not recommended** or limited memory devices like Raspi2, Raspi3 and Raspi4 under 2Gib RAM and limited internet Bandwidth
+> **not recommended** for limited memory devices like Raspi2, Raspi3 and Raspi4 under 2Gib RAM and limited internet Bandwidth
