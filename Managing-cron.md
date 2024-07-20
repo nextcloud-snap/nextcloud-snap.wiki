@@ -56,7 +56,7 @@ example:
 
 * preview generator `* * * * * nextcloud.occ preview:generate-all -vvv`
 
-* clean trash*  `* * * * * nextcloud.occ trashbin:cleanup --all-users`
+* clean trash  `* * * * * nextcloud.occ trashbin:cleanup --all-users`
 
 ### add root cronjob as user 
 ```bash
