@@ -1,3 +1,4 @@
+## Managing Nextcloud snap cron
 
 ### View `cron` configuration with "get"
 ```
@@ -31,3 +32,36 @@ value =10 in minutes
 ```
 sudo snap set nextcloud nextcloud.cron-interval=10
 ```
+----
+
+## Managing cron on the host
+
+[The complete cron job guide](https://cronitor.io/guides/cron-jobs?utm_source=crontabguru&utm_campaign=cron_reference&utm_content=21)
+
+### View root crontab on host 
+```bash
+sudo crontab -l
+```
+### Edit root crontab on host 
+```bash
+sudo crontab-e
+```
+### Add root cronjob as root 
+```bash
+* * * * * nextcloud.occ <function>:<command> <--option>
+```
+example:
+
+* scan files `* * * * * nextcloud.occ files:scan --all`
+
+* preview generator `* * * * * nextcloud.occ preview:generate-all -vvv`
+
+* clean trash*  `* * * * * nextcloud.occ trashbin:cleanup --all-users`
+
+### add root cronjob as user 
+```bash
+* * * * * su <USER> /home/<USER>/path/to/script.sh
+```
+
+## required schedule expression
+see https://crontab.guru/ 
