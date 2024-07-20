@@ -59,7 +59,7 @@ example:
 * clean trash  `* * * * * nextcloud.occ trashbin:cleanup --all-users`
 
 ### Add root cronjob as user 
-best practice for user scripts requiring root privileges as cronjob
+>best practice to run user scripts requiring root privileges as cronjob
 ```bash
 * * * * * su <USER> /home/<USER>/path/to/script.sh
 ```
