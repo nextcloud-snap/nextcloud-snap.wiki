@@ -58,10 +58,10 @@ example:
 
 * clean trash  `* * * * * nextcloud.occ trashbin:cleanup --all-users`
 
-### add root cronjob as user 
+### Add root cronjob as user 
 ```bash
 * * * * * su <USER> /home/<USER>/path/to/script.sh
 ```
 
-## required schedule expression
+## Required schedule expression
 see https://crontab.guru/ 
