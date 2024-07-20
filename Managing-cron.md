@@ -44,7 +44,7 @@ sudo crontab -l
 ```
 ### Edit root crontab on host 
 ```bash
-sudo crontab-e
+sudo crontab -e
 ```
 ### Add root cronjob as root 
 ```bash
