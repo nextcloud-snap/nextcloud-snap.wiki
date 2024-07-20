@@ -50,13 +50,14 @@ sudo crontab-e
 ```bash
 * * * * * nextcloud.occ <function>:<command> <--option>
 ```
-example:
 
-* scan files `* * * * * nextcloud.occ files:scan --all`
-
-* preview generator `* * * * * nextcloud.occ preview:generate-all -vvv`
-
-* clean trash  `* * * * * nextcloud.occ trashbin:cleanup --all-users`
+>**Examples**:
+>
+>* scan files `* * * * * nextcloud.occ files:scan --all`
+>
+>* preview generator `* * * * * nextcloud.occ preview:generate-all -vvv`
+>
+>* clean trash  `* * * * * nextcloud.occ trashbin:cleanup --all-users`
 
 ### Add root cronjob as user 
 >best practice to run user scripts requiring root privileges as cronjob
