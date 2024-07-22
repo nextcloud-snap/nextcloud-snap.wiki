@@ -169,12 +169,6 @@ sudo nextcloud.occ app:disable recognize
    
    > **Workaroud**: uninstall Recognize app before an update and reinstall after update -- if the Snap will not start after update, [revert](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#revert-nextcloud-snap) and remove Recognize, then [update manually](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#update-nextcloud-snap) and reinstall Recognize
 
-* [Preview generator](https://apps.nextcloud.com/apps/previewgenerator)
-  * Disable **previewgenerator**:  
-```bash
-sudo nextcloud.occ app:disable previewgenerator
-```
-
 * [Memories](https://apps.nextcloud.com/apps/memories)
   * Disable **memories**:  
 ```bash
