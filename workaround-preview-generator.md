@@ -15,7 +15,7 @@ assuming the [preview generator app]( https://apps.nextcloud.com/apps/previewgen
  ),
 ```
 
-see these are the available options in the helpfile
+available options in the helpfile
 ![grafik](https://github.com/user-attachments/assets/a0fb6d53-672d-473b-aa77-46962807c1f1)
 
 according to https://apps.nextcloud.com/apps/previewgenerator use the command:
