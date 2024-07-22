@@ -1,6 +1,6 @@
-assuming the preview generator app is installed in your instance
+assuming the [preview generator app]( https://apps.nextcloud.com/apps/previewgenerator) is installed in your instance
 
-edit config.php see [PHP configuration options](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)
+[edit config.php](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#nextcloud-snap-editing-configuration-file) see also [PHP configuration options](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)
 
 ```
 'enable_previews' => true,
