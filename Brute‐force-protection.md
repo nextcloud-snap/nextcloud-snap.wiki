@@ -6,7 +6,7 @@ See [Brute-force settings app](https://apps.nextcloud.com/apps/bruteforcesetting
 
 See [Nextcloud documentation](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/bruteforce_configuration.html)
 
-## Unblock an ip-address
+## Unblock / reset an ip-address
 
 issue command on host:
 ```
