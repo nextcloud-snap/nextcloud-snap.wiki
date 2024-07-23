@@ -1,6 +1,10 @@
-# Brute-force protection app
+# Brute-force protection
 
-Nextcloud snap features brute-force protection app which will block an ip-address or disable a user after too many failed login attempts. 
+Nextcloud features brute-force protection which will block an ip-address or disable a user after too many failed login attempts. 
+
+See [Brute-force settings app](https://apps.nextcloud.com/apps/bruteforcesettings)
+
+See [Nextcloud documentation](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/bruteforce_configuration.html)
 
 ## Unblock an ip-address
 
