@@ -227,6 +227,13 @@ sudo nextcloud.occ maintenance:mode --off
 ## **Q: Nextcloud snap `cron` fails after update. What can I do?**
 
 See [Managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
+
+restart cron:
+```bash
+sudo snap restart nextcloud.nextcloud-cron
+```
+
+enable cron:
 ```bash
 sudo nextcloud.occ background:cron
 ```
