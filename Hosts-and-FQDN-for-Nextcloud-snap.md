@@ -1,6 +1,6 @@
 ## FQDN for Nextcloud snap on internet facing instance
 
-Setting FQDN (fully qualified domain name) is **best practice** and is **optional** on self-hosted internet facing Nextcloud snap instance and may improve site response. 
+Setting FQDN (**F**ully **Q**ualified **D**omain **N**ame) is **best practice** and is **optional** on self-hosted internet facing Nextcloud snap instance and may improve site response. 
 
 * Discover hostname: 
   - issue command 
@@ -35,7 +35,7 @@ ff02::2 ip6-allrouters
 
 ## FQDN for Nextcloud snap instance on internet facing vm or container
 
-Setting FQDN (fully qualified domain name) is **best practice** and may be required on some hosted vm's or containers, but **optional** on self-hosted vm's or containers running Nextcloud snap instance and may improve site response. 
+Setting FQDN (**F**ully **Q**ualified **D**omain **N**ame) is **best practice** and may be required on some hosted vm's or containers, but **optional** on self-hosted vm's or containers running Nextcloud snap instance and may improve site response. 
 
 * Discover hostname: 
   - issue command 
@@ -69,7 +69,7 @@ ff02::2 ip6-allrouters
 
 ## FQDN for Nextcloud snap instance, vm or container behind reverse proxy with termination
 
-Setting FQDN (fully qualified domain name) is **best practice** and is **optional** on self-hosted Nextcloud snap instances running on vm or container behind reverse proxy **with termination** and may improve site response. 
+Setting FQDN (**F**ully **Q**ualified **D**omain **N**ame) is **best practice** and is **optional** on self-hosted Nextcloud snap instances running on vm or container behind reverse proxy **with termination** and may improve site response. 
 
 * Discover hostname: 
   - issue command 
@@ -105,7 +105,7 @@ ff02::2 ip6-allrouters
 
 ## FQDN for Nextcloud snap instance, vm or container behind "pass through" reverse proxy without termination 
 
-Setting FQDN (fully qualified domain name) is **best practice** and is **optional** on self-hosted Nextcloud snap instances running on vm or container behind **pass through** reverse proxy **without** termination and may improve site response.  
+Setting FQDN (**F**ully **Q**ualified **D**omain **N**ame) is **best practice** and is **optional** on self-hosted Nextcloud snap instances running on vm or container behind **pass through** reverse proxy **without** termination and may improve site response.  
 
 * Discover hostname: 
   - issue command 
