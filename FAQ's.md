@@ -43,7 +43,7 @@ With that command, you should be back up and running right at the moment before 
 
 ### Imagick PHP module not enabled
 
-This warning is **only** a suggestion. The theming app uses Imagick to generate favicons. The themeing app works fine without the Imagick PHP module enabled, but this may differ from system to system.
+This warning is **only** a suggestion. The theming app uses Imagick to generate favicons. The theming app works fine without the Imagick PHP module enabled, but this may differ from system to system.
 
 ![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/1ac6050f-4371-4a87-ba5c-04ce5e8c7917)
 
