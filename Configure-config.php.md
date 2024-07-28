@@ -152,6 +152,22 @@ or issue command on host:
 
     sudo nextcloud.occ config:system:set default_locale --value="en_US"
 
+## Setting default landing app
+
+edit `config.php` and add/edit line in `config.php`
+
+```
+  'defaultapp' => '<appname>',
+
+```
+or issue command on host:
+
+    sudo nextcloud.occ config:system:set defaultapp --value="<appname>"
+
+example: `sudo nextcloud.occ config:system:set defaultapp --value="mail"`
+
+>default value is `""` (empty)
+
 ## Setting default folder for shares
 
 edit `config.php` and add/edit line in `config.php`
