@@ -70,7 +70,7 @@ Restart Nextcloud snap manually
 sudo snap restart nextcloud
 ```
 
-## Managing updates
+## Managing automatic updates
 + [documentation](https://snapcraft.io/docs/managing-updates)
 
 The snap is designed to automatically update. 
