@@ -13,6 +13,7 @@ That is why it may happen that the Nextcloud version in the snap is not in sync 
 ----
 ## **Q: Why should I prefer snap over VM or Docker?**
 
+> [!NOTE]
 >Some people are wondering when they should prefer the snap over the VM or even Dockers which are available from other repositories.
 >
 >The snap is nice for getting up and running quickly with minimal space, and will work great if you're happy not messing with it. It's a quality, optimized LAMP stack that will scale just as well as a "normal" Nextcloud installation; it's made for production. Since it's a snap you also get the benefit of automatic updates and the ability to rollback without worrying about needing to take a snapshot, etc.
@@ -29,6 +30,7 @@ See also [Snap or VM](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Snap
 
 See [What to do if an update breaks my Nextcloud](https://github.com/nextcloud-snap/nextcloud-snap/wiki/What-do-I-do-if-an-update-breaks-Nextcloud%3F)
 
+> [!NOTE]
 > First of all, let's get you back up and running. Snaps were designed to have a robust upgrade story. In the case of the Nextcloud snap, every time it refreshes (updates), it takes a snapshot of the database and other version-specific things (not the raw data though, e.g. pictures and documents) and holds them alongside the old revision of the snap.
 
 ```bash
@@ -154,6 +156,7 @@ Enabled:
 ----
 ## **Q: Nextcloud snap is not working because of **third party app** incompatibility. What can I do?**
 
+> [!IMPORTANT]
 > Some **third party apps** are incompatible with Nextcloud snap. We do not maintain these apps and thus we can't fix anything within them to make them work, nor do we have the manpower to do so. If you're having issues with a **third party app**, please log an issue against the app itself.
 
 First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) to discover which **third party app** is causing an issue. Then disable the app in the Nextcloud apps interface. If your Nextcloud interface is not available or your Nextcloud is in "Maintenance mode", you can disable apps in the [management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line:
