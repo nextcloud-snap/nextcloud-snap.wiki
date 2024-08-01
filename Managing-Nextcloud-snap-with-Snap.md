@@ -73,7 +73,7 @@ sudo snap restart nextcloud
 ## Managing automatic updates
 + [Snapcraft documentation](https://snapcraft.io/docs/managing-updates)
 
-**The snap is designed to automatically update.**
+**The snap is designed to update automatically.**
 
 > [!NOTE]
 > Snaps update automatically, and by default, the snapd daemon checks for updates 4 times a day. Each update check is called a refresh.
