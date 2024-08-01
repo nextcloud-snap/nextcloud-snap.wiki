@@ -195,13 +195,14 @@ sudo snap remove --purge nextcloud
 ----
 # Remove snapd from host
 
-**WARNING!!** 
+> [!WARNING]
+>
+> Be sure you want to remove snapd completely
+>
+> **This is final! All snaps, revisions, backups and settings will be removed** 
 
-Be sure you want to remove snapd completely
-
-**This is final! All snaps, revisions, backups and settings will be removed** 
-
-This will completely remove snapd including all installed enabled/disabled snaps and all revisions from your system 
+> [!CAUTION]
+> This will completely remove snapd including all installed enabled/disabled snaps and all revisions from your system 
 ```
 sudo apt remove snapd
 ```
