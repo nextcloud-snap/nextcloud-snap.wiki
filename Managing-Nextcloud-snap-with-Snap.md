@@ -71,15 +71,18 @@ sudo snap restart nextcloud
 ```
 
 ## Managing automatic updates
-+ [documentation](https://snapcraft.io/docs/managing-updates)
++ [Snapcraft documentation](https://snapcraft.io/docs/managing-updates)
 
-The snap is designed to automatically update. 
+**The snap is designed to automatically update.**
 
->Snaps update automatically, and by default, the snapd daemon checks for updates 4 times a day. Each update check is called a refresh.
->Updates can be set to occur on Friday at midnight, or for specific days of the month, such as only the third Monday, or even the last Friday of the >month, between 23:00 to 01:00 the next day. They can even be postponed indefinitely, or for a set period of time.
->When, if, and how often, these updates occur is the job of the snap refresh command.
+> [!NOTE]
+> Snaps update automatically, and by default, the snapd daemon checks for updates 4 times a day. Each update check is called a refresh.
+> Updates can be set to occur on Friday at midnight, or for specific days of the month, such as only the third Monday, or even the last Friday of the month, between 23:00 to 01:00 the next day. They can even be postponed indefinitely, or for a set period of time.
+> When, if, and how often, these updates occur is the job of the snap refresh command.
 
-You can [control if/how you want that to happen](https://snapcraft.io/docs/keeping-snaps-up-to-date) via snapd.
+> [!TIP]
+> You can [control if/how you want that to happen](https://snapcraft.io/docs/keeping-snaps-up-to-date) via snapd.
+
 
 ## Update Nextcloud snap
 Update Nextcloud snap manually
