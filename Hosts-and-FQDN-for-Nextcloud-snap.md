@@ -149,17 +149,18 @@ or issue command on host (iterating values 0, 1, 2...):
 
     sudo nextcloud.occ config:system:set trusted_proxies 0 --value="your.reverse.proxy.ip"
 
-## Local DNS
-
-Make your Nextcloud snap instance known to your local DNS or Pihole by adding the instance IP and hostname to `/etc/hosts` on local DNS. This may improve site response as well as local up/download in your local network.
+> [!NOTE]
+> ## Local DNS
+> 
+> Make your Nextcloud snap instance known to your local DNS or Pihole by adding the instance IP and hostname to `/etc/hosts` on local DNS. This may improve site response as well as local up/download in your local network.
 
 ----
-**Tipp**
-
-Be aware of differences between reverse proxy configurations where;
-* the reverse proxy **manages** encryption and **handles termination** (see [instance behind reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-for-nextcloud-snap-instance-behind-reverse-proxy)) and ([letting reverse proxy handle encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager))
-* the reverse proxy **passes through** encryption **without termination** (see [internet facing vm or container](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-for-nextcloud-snap-instance-on-internet-facing-vm-or-container)) and ([putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy))
-
-Also be aware of port configuration;
-* see [HTTP and HTTPS port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration#http-and-https-port-configuration)
+> [!TIP]
+>
+> Be aware of differences between reverse proxy configurations where;
+> * the reverse proxy **manages** encryption and **handles termination** (see [instance behind reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-for-nextcloud-snap-instance-behind-reverse-proxy)) and ([letting reverse proxy handle encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager))
+> * the reverse proxy **passes through** encryption **without termination** (see [internet facing vm or container](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-for-nextcloud-snap-instance-on-internet-facing-vm-or-container)) and ([putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy))
+>
+> Also be aware of port configuration;
+> * see [HTTP and HTTPS port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration#http-and-https-port-configuration)
 
