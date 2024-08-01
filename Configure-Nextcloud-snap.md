@@ -25,7 +25,8 @@ The interface providing the ability to access removable media is not automatical
 ```bash
 sudo snap connect nextcloud:removable-media
 ```
-Removable media can be any device (e.g. external-disk-partition, NFS-network mount, SSHFS-network mount etc.). 
+> [!NOTE]
+>Removable media can be any device (e.g. external-disk-partition, NFS-network mount, SSHFS-network mount etc.). 
 The device should be available at system boot and mounted by `/etc/fstab`.
 
 > [!TIP]
@@ -33,7 +34,8 @@ The device should be available at system boot and mounted by `/etc/fstab`.
 >
 >Recommend creating a dedicated directory in `/media/MYDIRECTORY/` or `/mnt/MYDIRECTORY/` and mounting the dedicated directory in `/etc/fstab` instead of Ubuntu's "automount" `/media/$USER/DEVICE/` directory.
 
-Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
+> [!IMPORTANT]
+> Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
 
 ----
 
