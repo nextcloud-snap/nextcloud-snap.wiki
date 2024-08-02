@@ -93,20 +93,6 @@ sudo nextcloud.occ config:system:set overwritehost --value="my.domain.com"
 
 ```
 
-## **Skeleton** for default Nextcloud documents, files and folders etc.
-
-Default documents, files and folders for new users may be placed in a "skeleton" directory. Thus new users will find documents files an folders in their Nextcloud upon first login.
-Create a skeleton directory ` /var/snap/nextcloud/common/skeleton `
-```
-sudo mkdir /var/snap/nextcloud/common/skeleton
-```
-Add your default files folders here. You may also add group folders here. See [Group folders app](https://apps.nextcloud.com/apps/groupfolders)
-
-edit `config.php` and add skeleton directory path
-```
-'skeletondirectory' => '/var/snap/nextcloud/common/skeleton',
-```
-
 ## Setting default maintenance window
 Set default maintenance window time 01:00 (1 a.m.)
 
@@ -191,6 +177,21 @@ or issue command on host:
 ```
 sudo nextcloud.occ config:system:set share_folder --value="/SHARED_with_me"
 ```
+
+## **Skeleton** for default Nextcloud documents, files and folders etc.
+
+Default documents, files and folders for new users may be placed in a "skeleton" directory. Thus new users will find documents files an folders in their Nextcloud upon first login.
+Create a skeleton directory ` /var/snap/nextcloud/common/skeleton `
+```
+sudo mkdir /var/snap/nextcloud/common/skeleton
+```
+Add your default files folders here. You may also add group folders here. See [Group folders app](https://apps.nextcloud.com/apps/groupfolders)
+
+edit `config.php` and add skeleton directory path
+```
+'skeletondirectory' => '/var/snap/nextcloud/common/skeleton',
+```
+
 
 ## Remove signup link
 
