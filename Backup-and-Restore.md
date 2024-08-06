@@ -18,13 +18,15 @@ See documentation in `man snap` and [snap snapshot documentation](https://snapcr
 * start Nextcloud snap `sudo snap start nextcloud`
 * copy/move snapshot (*.zip) in `/var/lib/snapd/snapshots` to wherever
 
-> Note: `stop` and `start` is optional, but recommended
+> [!NOTE]
+> `stop` and `start` is optional, but recommended
 
 ## Restore or migrate Nextcloud snap with snap restore
 
+> [!IMPORTANT]
 > * When migrating be sure that Nextcloud snap is installed on the target device.
 > * Snap restore restores the entire Nextcloud snap including configuration, apps, certificates, database and data.
-> * Note: snap restore is not incremental and will completely replace existing installation.
+> * **CAUTION!**: snap restore is not incremental and will completely replace existing installation.
 
 See documentation in `man snap` and [snap snapshot documentation](https://snapcraft.io/docs/snapshots#heading--restoring)
 
