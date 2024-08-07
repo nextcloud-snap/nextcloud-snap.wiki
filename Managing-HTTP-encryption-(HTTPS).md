@@ -18,7 +18,7 @@ sudo nextcloud.enable-https lets-encrypt
 ```
 
 Enter email address and domain/subdomain.
-If you need to setup multiple domains then seperate them with a comma.
+If you need to setup multiple domains then separate the domains/subdomains with a comma.
 
 ## Lets Encrypt failed after entering incorrect data.
 
