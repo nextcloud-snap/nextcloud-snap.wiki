@@ -52,7 +52,7 @@ This warning is **only** a suggestion. The theming app uses Imagick to generate 
 > You'll have to live with that warning... The Nextcloud snap does not ship the Imagick PHP module as imagick is a security concern.
 
 > [!IMPORTANT]
-> Imagick is a security concern, and as such isn't enabled on purpose. You see this warning if you enable the theming app, because the theming app uses it to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
+> Imagick is a security concern, and as such isn't enabled on purpose. You see this warning because the theming app uses it to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
 
 ----
 ## **Q: Add missing indeces warning is displayed, how can I add missing indeces to the database?**
