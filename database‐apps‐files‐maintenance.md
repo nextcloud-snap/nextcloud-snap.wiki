@@ -27,16 +27,6 @@ sudo nextcloud.occ files:scan-app-data
 sudo nextcloud.occ files:cleanup
 ```
 
-> [!NOTE]
->An example is the preview generator app which may be install to generate previws for all sorts of media files. 
-Installing the app and generating previews takes up space and slows down system increasing cpu load. In such a 
-case, the "cached" files will need to be removed from the system drive to free up space. You can safely remove
-the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` directory after uninstalling the app. 
-Default previews will be regenerated without the need of the preview generator app taking up much less space.
-
-> [!IMPORTANT]
-> Be patient, regenerating previews may take a while, especially when external media needs to be scanned
-
 > [!TIP]
 > Create a bash script and run all maintenance actions. This could be automated with `crontab`. This is **optional** and **not** a **recommendation**!! As Nextcloud has its own maintenance routines.
 > ```bash
@@ -50,18 +40,30 @@ Default previews will be regenerated without the need of the preview generator a
 >```
 
 
+> [!NOTE]
+>An example is the preview generator app which may be installed to generate previews for all sorts of media files. 
+Installing the app and generating previews gobbles up space and slows down system increasing CPU load. In such a 
+case, the "cached" files may need to be removed from the system drive to free up space. You can safely delete
+the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` directory **after uninstalling** the app. 
+Default file previews will be regenerated without the need of the preview generator app taking up much less disk space.
+
+> [!IMPORTANT]
+> Be patient, regenerating default previews may take a while depending on resources and when external media needs to be scanned!
+
 # Database clear undo history
 
 Nextcloud Snap MySQL keeps an 'undo' history ('temp_undo_00x.ibu') which may grow over time and gobble up disk space. The MySQL undo files in `/var/snap/nextcloud/current/mysql` may needed clearing too... if they seem to be too big.
 
-> [!CAUTION]
-> this is like doing open heart surgery... so be sure backup your database!
+> [!WARNING]
+> This is like doing open heart surgery... so be **safe** and **backup** your database!
 > ```
 > sudo nextcloud.export -d
 > ```
 > 
-> then access the database with the mysql clinet 
-> `sudo nextcloud.mysql-client to enter the mysql client`
+> Then access the database with the mysql client:
+> ```bash 
+> sudo nextcloud.mysql-client
+>```
 >
 > and run the below commands
 > 
