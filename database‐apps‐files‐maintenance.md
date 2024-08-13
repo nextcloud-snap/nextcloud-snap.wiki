@@ -38,7 +38,7 @@ Default previews will be regenerated without the need of the preview generator a
 > Be patient, regenerating previews may take a while, especially when external media needs to be scanned
 
 > [!TIP]
-> Simply create a bash script and run all maintenance actions. May be used as `crontab`. This is **optional** and **not** a **recommendation**!! 
+> Simply create a bash script and run all maintenance actions. May be used as `crontab`. This is **optional** and **not** a **recommendation**!! As Nextcloud has its own maintenance routines.
 > ```bash
 >#!/bin/bash
 >echo "SCRIPT TO MAKE NEXTCLOUD FILE SCAN NEW EXTERNAL STORAGE AND PERFORM SOME MAINTENANCE";
@@ -48,5 +48,39 @@ Default previews will be regenerated without the need of the preview generator a
 >sudo nextcloud.occ files:scan-app-data -n -vvv;
 >sudo nextcloud.occ files:cleanup -n -vvv;
 >```
+
+
+# Database clear undo history
+
+As Nextcloud Snap MySQL keeps an 'undo' history ('temp_undo_00x.ibu') which may grow over time and gobble up disk space. The MySQL undo files in `/var/snap/nextcloud/current/mysql` may needed clearing too... especially if they seem to be too big.
+
+> [!CAUTION]
+> this is like doing open heart surgery... so be sure backup your database!
+> ```
+> sudo nextcloud.export -d
+> ```
+> 
+> then access the database with the mysql clinet 
+> `sudo nextcloud.mysql-client to enter the mysql client`
+>
+> and run the below commands
+> 
+> ```bash
+> use nextcloud;
+> 
+> CREATE UNDO TABLESPACE temp_undo_003 ADD DATAFILE 'temp_undo_003.ibu';
+> 
+> ALTER UNDO TABLESPACE innodb_undo_001 SET INACTIVE;
+> SELECT NAME, STATE FROM INFORMATION_SCHEMA.INNODB_TABLESPACES WHERE NAME = 'innodb_undo_001';
+> ALTER UNDO TABLESPACE innodb_undo_001 SET ACTIVE;
+> 
+> ALTER UNDO TABLESPACE innodb_undo_002 SET INACTIVE;
+> SELECT NAME, STATE FROM INFORMATION_SCHEMA.INNODB_TABLESPACES WHERE NAME = 'innodb_undo_002';
+> ALTER UNDO TABLESPACE innodb_undo_002 SET ACTIVE;
+> 
+> ALTER UNDO TABLESPACE temp_undo_003 SET INACTIVE;
+> DROP UNDO TABLESPACE temp_undo_003;
+> ```
+
 
 
