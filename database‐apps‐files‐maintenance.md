@@ -38,7 +38,7 @@ Default previews will be regenerated without the need of the preview generator a
 > Be patient, regenerating previews may take a while, especially when external media needs to be scanned
 
 > [!TIP]
-> Simply create a bash script and run all maintenance actions. May be used as `crontab`. This is **optional** and **not** a **recommendation**!! As Nextcloud has its own maintenance routines.
+> Create a bash script and run all maintenance actions. This could be automated with `crontab`. This is **optional** and **not** a **recommendation**!! As Nextcloud has its own maintenance routines.
 > ```bash
 >#!/bin/bash
 >echo "SCRIPT TO MAKE NEXTCLOUD FILE SCAN NEW EXTERNAL STORAGE AND PERFORM SOME MAINTENANCE";
@@ -52,7 +52,7 @@ Default previews will be regenerated without the need of the preview generator a
 
 # Database clear undo history
 
-As Nextcloud Snap MySQL keeps an 'undo' history ('temp_undo_00x.ibu') which may grow over time and gobble up disk space. The MySQL undo files in `/var/snap/nextcloud/current/mysql` may needed clearing too... especially if they seem to be too big.
+Nextcloud Snap MySQL keeps an 'undo' history ('temp_undo_00x.ibu') which may grow over time and gobble up disk space. The MySQL undo files in `/var/snap/nextcloud/current/mysql` may needed clearing too... if they seem to be too big.
 
 > [!CAUTION]
 > this is like doing open heart surgery... so be sure backup your database!
