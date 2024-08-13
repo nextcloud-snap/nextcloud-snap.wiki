@@ -50,7 +50,7 @@ Default file previews will be regenerated without the need of the preview genera
 > [!IMPORTANT]
 > Be patient, regenerating default previews may take a while depending on resources and when external media needs to be scanned!
 
-# Database clear undo history
+# Database, clear undo history
 
 Nextcloud Snap MySQL keeps an 'undo' history ('temp_undo_00x.ibu') which may grow over time and gobble up disk space. The MySQL undo files in `/var/snap/nextcloud/current/mysql` may needed clearing too... if they seem to be too big.
 
@@ -59,8 +59,9 @@ Nextcloud Snap MySQL keeps an 'undo' history ('temp_undo_00x.ibu') which may gro
 > ```
 > sudo nextcloud.export -d
 > ```
-> 
-> Then access the database with the mysql client:
+
+> [!CAUTION]
+> Access the database with the mysql client:
 > ```bash 
 > sudo nextcloud.mysql-client
 >```
