@@ -32,9 +32,13 @@ sudo nextcloud.occ files:cleanup
 Installing the app and generating previews takes up space and slows down system increasing cpu load. In such a 
 case, the "cached" files will need to be removed from the system drive to free up space. You can safely remove
 the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` directory after uninstalling the app. 
-Default previews will be regenerated withou the need of the preview generator app taking up much less space.
+Default previews will be regenerated without the need of the preview generator app taking up much less space.
+
+> [!IMPORTANT]
+> Be patient, regenerating previews may take a while, especially when external media needs to be scanned
 
 > [!TIP]
+> Simply create a bash script and run all maintenance actions. May be used as `crontab`. This is **optional** and **not** a **recommendation**!! 
 > ```bash
 >#!/bin/bash
 >echo "SCRIPT TO MAKE NEXTCLOUD FILE SCAN NEW EXTERNAL STORAGE AND PERFORM SOME MAINTENANCE";
