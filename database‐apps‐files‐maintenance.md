@@ -1,6 +1,6 @@
-# Database, Apps and Files maintenance
+# Database, apps and files maintenance
 
-at times it may be nesessary to tidy up files, apps and the database in your Nextcloud snap.
+at times it may be necessary to tidy up files, apps and the database in your Nextcloud snap.
 Especially when some third party app has caused issues with the snap and left a "mess" behind. 
 These commands in sequence will free up space and shrink the database, see [comment](https://github.com/nextcloud-snap/nextcloud-snap/issues/2758#issuecomment-2143605231)
 
@@ -28,7 +28,7 @@ sudo nextcloud.occ files:cleanup
 ```
 
 > [!TIP]
-> Create a bash script and run all maintenance actions. This could be automated with `crontab`. This is **optional** and **not** a **recommendation**!! As Nextcloud has its own maintenance routines.
+> Maintenance actions can be scripted. This is **optional** as Nextcloud has maintenance routines which work fine.
 > ```bash
 >#!/bin/bash
 >echo "SCRIPT TO MAKE NEXTCLOUD FILE SCAN NEW EXTERNAL STORAGE AND PERFORM SOME MAINTENANCE";
@@ -39,23 +39,14 @@ sudo nextcloud.occ files:cleanup
 >sudo nextcloud.occ files:cleanup -n -vvv;
 >```
 
+----
 
-> [!NOTE]
->An example is the preview generator app which may be installed to generate previews for all sorts of media files. 
-Installing the app and generating previews gobbles up space and slows down system increasing CPU load. In such a 
-case, the "cached" files may need to be removed from the system drive to free up space. You can safely delete
-the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` directory **after uninstalling** the app. 
-Default file previews will be regenerated without the need of the preview generator app taking up much less disk space.
+# Database, clear 'undo' history
 
-> [!IMPORTANT]
-> Be patient, regenerating default previews may take a while depending on resources and when external media needs to be scanned!
-
-# Database, clear undo history
-
-Nextcloud Snap MySQL keeps an 'undo' history ('temp_undo_00x.ibu') which may grow over time and gobble up disk space. The MySQL undo files in `/var/snap/nextcloud/current/mysql` may needed clearing too... if they seem to be too big.
+Nextcloud Snap MySQL keeps an 'undo' history (`temp_undo_00x.ibu`) which may become duplicated and grow over time gobbling up disk space. The MySQL 'undo' files in `/var/snap/nextcloud/current/mysql` may needed clearing...
 
 > [!WARNING]
-> This is like doing open heart surgery... so be **safe** and **backup** your database!
+> This is like open heart surgery... be **safe** and **backup** your database!
 > ```
 > sudo nextcloud.export -d
 > ```
