@@ -22,6 +22,9 @@ according to https://apps.nextcloud.com/apps/previewgenerator use the command:
 ```bash
 sudo nextcloud.occ preview:generate-all -vvv
 ```
+see also:
+
+[**Database, apps and files maintenance**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/database%E2%80%90apps%E2%80%90files%E2%80%90maintenance#database-apps-and-files-maintenance)
 
 
 
