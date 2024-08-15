@@ -31,8 +31,9 @@ The device should be available at system boot and mounted by `/etc/fstab`.
 
 > [!TIP]
 > Ensure USB-boot is disabled in BIOS or use the `--nofail` option in `/etc/fstab` for headless boot (i.e. server install), especially when connecting an external USB-device.
->
->Recommend creating a dedicated directory in `/media/MYDIRECTORY/` or `/mnt/MYDIRECTORY/` and mounting the dedicated directory in `/etc/fstab` instead of Ubuntu's "automount" `/media/$USER/DEVICE/` directory.
+
+> [!TIP]
+> Recommend creating a dedicated directory in `/media/MYDIRECTORY/` or `/mnt/MYDIRECTORY/` and mounting the dedicated directory in `/etc/fstab` instead of Ubuntu's "automount" `/media/$USER/DEVICE/` directory.
 
 > [!IMPORTANT]
 > Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
