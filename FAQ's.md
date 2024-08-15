@@ -13,6 +13,9 @@ That is why it may happen that the Nextcloud version in the snap is not in sync 
 ----
 ## **Q: Why should I prefer snap over VM or Docker?**
 
+> [!NOTE]
+>See [Snap or VM](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Snap-or-VM%3F)
+>
 >Some people are wondering when they should prefer the snap over the VM or even Dockers which are available from other repositories.
 >
 >The snap is nice for getting up and running quickly with minimal space, and will work great if you're happy not messing with it. It's a quality, optimized LAMP stack that will scale just as well as a "normal" Nextcloud installation; it's made for production. Since it's a snap you also get the benefit of automatic updates and the ability to rollback without worrying about needing to take a snapshot, etc.
@@ -21,7 +24,6 @@ That is why it may happen that the Nextcloud version in the snap is not in sync 
 >
 >The VM is much more flexible. It's a full version of Ubuntu server edition, allowing you to tweak whatever you need and it comes with many apps which are not that easy to configure for inexperienced administrators. This of course makes it larger. You'll also need to make sure you maintain it and keep the OS up-to-date. Since it's virtualized you can assign disk, CPU, memory, and network quotas to it (you'd need to install the snap in an lxc container or a VM to get the same abilities).
 
-See also [Snap or VM](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Snap-or-VM%3F)
 
 ----
 
@@ -49,19 +51,19 @@ This warning is **only** a suggestion. The theming app uses Imagick to generate 
 ![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/1ac6050f-4371-4a87-ba5c-04ce5e8c7917)
 
 > [!NOTE]
-> You'll have to live with that warning... The Nextcloud snap does not ship the Imagick PHP module as imagick is a security concern.
+> You'll have to live with that warning... Nextcloud snap does not ship the Imagick PHP module!
 
-> [!IMPORTANT]
-> Imagick is a security concern, and as such isn't enabled on purpose. You see this warning because the theming app uses it to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
+> [!CAUTION]
+> Imagick is a security concern, and as such **isn't enabled on purpose**! You see this warning because the theming app uses Imagick to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
 
 ----
 ## **Q: Add missing indeces warning is displayed, how can I add missing indeces to the database?**
 
 ![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/1fcd24eb-68c5-434f-a773-2da1b9e4bd47)
 
-The Nextcloud snap "fixer" service `nextcloud-fixer` handles these missing indices for you. Be patient this may take a couple of minutes depending on your architecture. If you're impatient you may want to add missing indices manually.
+The Nextcloud snap "fixer" service `nextcloud-fixer` handles these missing indices for you. Be patient this may take a couple of minutes depending on your architecture. 
 
-Add missing indices: 
+If you're impatient you can add missing indices manually:
 
 ```bash
 sudo nextcloud.occ db:add-missing-indices
@@ -70,7 +72,7 @@ sudo nextcloud.occ db:add-missing-indices
 ----
 ## **Q: Incorrect version displayed on [Nextcloud security scan](https://scan.nextcloud.com/)**
 
-If you have previously scanned your TLD via that scan page, it shows cached data from previous scan by default. There is a button called **Trigger Re-Scan** → Try hitting that button, then wait for 10/15 minutes to revisit that scan page to query your domain.
+If you have previously scanned your domain or subdomain via that scan page, it shows **cached data from previous scan** by default. There is a button called **Trigger Re-Scan** → Try hitting that button, then wait for 10/15 minutes to revisit that scan page to query your domain or subdomain.
 
 ----
 ## **Q: My Nextcloud snap stopped working, I have no Backup, where is my data?**
