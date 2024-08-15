@@ -20,6 +20,6 @@ Changing max_chunk_size will **not** have any performance impact on files upload
 
 [Chunked file uploads](https://docs.nextcloud.com/server/latest/developer_manual/client_apis/WebDAV/chunking.html) do have a larger space consumption on the temporary folder when processing those uploads on object storage as the individual chunks get downloaded from the storage and will be assembled to the actual file on the Nextcloud servers temporary directory. It is recommended to increase the size of your temp directory accordingly and also ensure that request timeouts are high enough for PHP, webservers or any load balancers involved.
 
->Tip
+>[!TIP]
 >
 >In more recent versions of Nextcloud Server, when uploading to S3 in Primary Storage mode, we use S3 MultipartUpload.  This allows chunked upload streaming of the chunks directly to S3 so  that the final MOVE request no longer needs to assemble the final file  on the Nextcloud server. This requires your memcache.distributed  to be set to use Redis (or Memcached), otherwise we fall back on the  prior behavior which consumes space on the Nextcloud Server for file  assembly (as described above).
