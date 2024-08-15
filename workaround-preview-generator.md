@@ -22,6 +22,17 @@ according to https://apps.nextcloud.com/apps/previewgenerator use the command:
 ```bash
 sudo nextcloud.occ preview:generate-all -vvv
 ```
+
+## Known issues, 'preview generator app'
+
+> [!NOTE]
+> The 'preview generator app' which is sometimes installed manually to generate previews for all sorts of media files gobbles up disk space blowing up the database and increasing CPU load. The "cached" files will want to be removed from the system drive to free up space. You can safely delete the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` directory **after uninstalling** the 'preview generator app'. The file previews will be regenerated with 'default nextcloud previews' without requiring the 'preview generator app' saving disk space and CPU load.
+
+> [!IMPORTANT]
+> Be patient, regenerating default previews may take a while depending on system resources, files quantity or external media to be scanned!
+
+----
+
 see also:
 
 [**Database, apps and files maintenance**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/database%E2%80%90apps%E2%80%90files%E2%80%90maintenance#database-apps-and-files-maintenance)
