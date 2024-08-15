@@ -178,22 +178,37 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
    sudo nextcloud.occ app:remove appname
 ```
 
-**Known incompatible third party apps:**
+### Known incompatible third party apps
+
+#### 'Recognize app'
 
 * [Recognize](https://apps.nextcloud.com/apps/recognize)
    * Disable **recognize**: 
 ```bash
 sudo nextcloud.occ app:disable recognize
 ```
-   > **INFO**: Recognize app path to `node.js` is reset by the app after an Nextcloud snap update. The admin would need to configure the path to be `/var/snap/nextcloud/current/nextcloud/extra-apps/recognize/bin/node`.
+   >[!NOTE]
+   > Recognize app path to `node.js` is reset by the app after an Nextcloud snap update. The admin would need to configure the path to be `/var/snap/nextcloud/current/nextcloud/extra-apps/recognize/bin/node`.
    
-   > **Workaroud**: uninstall Recognize app before an update and reinstall after update -- if the Snap will not start after update, [revert](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#revert-nextcloud-snap) and remove Recognize, then [update manually](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#update-nextcloud-snap) and reinstall Recognize
+   > [!TIP]
+   > uninstall Recognize app before an update and reinstall after update -- if the Snap will not start after update, [revert](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#revert-nextcloud-snap) and remove Recognize, then [update manually](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#update-nextcloud-snap) and reinstall Recognize
+
+#### 'Memories app'
 
 * [Memories](https://apps.nextcloud.com/apps/memories)
   * Disable **memories**:  
 ```bash
 sudo nextcloud.occ app:disable memories
 ```
+
+#### 'Preview generator app'
+
+> [!NOTE]
+> The 'preview generator app' which is sometimes installed manually to generate previews for all sorts of media files gobbles up disk space blowing up the database and increasing CPU load. The "cached" files will want to be removed from the system drive to free up space. You can safely delete the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` directory **after uninstalling** the 'preview generator app'. The file previews will be regenerated with 'default nextcloud previews' without requiring the 'preview generator app' saving disk space and CPU load.
+
+> [!IMPORTANT]
+> Be patient, regenerating default previews may take a while depending on system resources, files quantity or external media to be scanned!
+
 ----
 ## **Q: How can I enable birthday calendar for contacts?**
 
