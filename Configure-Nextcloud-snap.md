@@ -10,12 +10,15 @@ Enable Lets Encrypt in Nextcloud snap:
 ```bash
 sudo nextcloud.enable-https lets-encrypt
 ```
+> [!TIP]
+> Read the resulting response carefully and ensure the requirements are met.
+> 
+> ![grafik](https://github.com/user-attachments/assets/01d50359-fa8c-40fa-8033-547bfd652457)
+> 
+> - [x] [domain name and DNS](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements#domain-name-and-dns)
+> - [x] [network requirements](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements#network)
 
-Enter email address and domain/subdomain to get your SSL certificate
-
-- [network requirements](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements#network)
-- [domain name and DNS](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements#domain-name-and-dns)
-- [managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS))
+Enter email address and domain/subdomain to get your SSL certificate.
 
 ----
 
