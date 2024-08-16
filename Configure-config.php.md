@@ -1,13 +1,17 @@
 
 Some Nextcloud snap settings may need to be done directly in the `config.php` configuration file. Whilst the default configurations are mostly fine, it may be necessary to fine tune Nextcloud snap.
 
-## Nextcloud documentation
-
-[Nextcloud configuration parameters](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#configuration-parameters)
+> [!TIP]
+> **Nextcloud documentation**
+> 
+> [Nextcloud configuration parameters](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#configuration-parameters)
 
 ## Nextcloud snap, editing configuration file
 
-The configuration file can be edited manually. Take good care to preserve the syntax and special characters, as incorrect formatting or misplaced characters and spaces may render your Nextcloud unusable. So be sure to backup the original `config.php` file before editing.
+The configuration file can be edited manually. 
+
+> [!IMPORTANT]
+> Take good care to preserve the syntax and special characters, as incorrect formatting or misplaced characters and spaces may render your Nextcloud unusable. So be sure to **backup** the original `config.php` file **before editing**.
 
 * **Backup** `config.php`
 ```
@@ -20,10 +24,6 @@ sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php
 ```
 
 ## Setting **trusted domains**
-
-View trusted domains (iterating values 0, 1, 2...):
-
-    sudo nextcloud.occ config:system:get trusted_domains 0
 
 Set trusted domains (iterating values 0, 1, 2...):
 
