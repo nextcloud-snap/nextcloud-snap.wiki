@@ -12,7 +12,6 @@ Sometimes the Nextcloud snap team needs to wait for some Nextcloud issues to be 
 ## **Q: Why should I prefer snap over VM or Docker?**
 
 > [!NOTE]
-> See [Snap or VM](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Snap-or-VM%3F)
 >
 > Some people are wondering when they should prefer the snap over the VM or even Dockers which are available from other repositories.
 >
@@ -217,7 +216,7 @@ sudo nextcloud.occ app:disable memories
 #### 'Preview generator app'
 
 > [!NOTE]
-> The 'preview generator app' which is sometimes installed manually to generate previews for all sorts of media files gobbles up disk space blowing up the database and increasing CPU load. The "cached" files will want to be removed from the system drive to free up space. You can safely delete the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` directory **after uninstalling** the 'preview generator app'. The file previews will be regenerated with 'default nextcloud previews' without requiring the 'preview generator app' saving disk space and CPU load.
+> The 'preview generator app' which is sometimes installed manually to generate previews for all sorts of media files, gobbles up disk space blowing up the database and increasing CPU load. The "cached" files will want to be removed from the system drive to free up space. You can safely delete the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` directory **after uninstalling** the 'preview generator app'. The file previews will be regenerated with 'default nextcloud previews' without requiring the 'preview generator app' saving disk space and CPU load.
 
 You will need to [rescan and cleanup](https://github.com/nextcloud-snap/nextcloud-snap/wiki/database%E2%80%90apps%E2%80%90files%E2%80%90maintenance#rescan-and-cleanup) files and apps after removing the 'Preview generator app'
 
