@@ -24,6 +24,21 @@ That is why it may happen that the Nextcloud version in the snap is not in sync 
 >
 >The VM is much more flexible. It's a full version of Ubuntu server edition, allowing you to tweak whatever you need and it comes with many apps which are not that easy to configure for inexperienced administrators. This of course makes it larger. You'll also need to make sure you maintain it and keep the OS up-to-date. Since it's virtualized you can assign disk, CPU, memory, and network quotas to it (you'd need to install the snap in an lxc container or a VM to get the same abilities).
 
+----
+
+## **Q: How can I manage automatic updates??**
+
++ [Snapcraft documentation](https://snapcraft.io/docs/managing-updates)
+
+Nextcloud snap is designed to update automatically. [**You have full control!**](https://snapcraft.io/docs/managing-updates)
+
+> [!NOTE]
+> Snaps update automatically, and by default, the snapd daemon checks for updates 4 times a day. Each update check is called a refresh.
+> Updates can be set to occur on Friday at midnight, or for specific days of the month, such as only the third Monday, or even the last Friday of the month, between 23:00 to 01:00 the next day. They can even be postponed indefinitely, or for a set period of time.
+> When, if, and how often, these updates occur is the job of the snap refresh command.
+
+> [!TIP]
+> [Manage **if** and **how** your Nextcloud snap is updated](https://snapcraft.io/docs/managing-updates).
 
 ----
 
