@@ -48,6 +48,8 @@ The System application requires a bit more access to the system than the snap us
 ```bash
 sudo snap connect nextcloud:network-observe
 ```
+----
+
 ## PHP Memory limit configuration
 
 By default, PHP will use 128M as the memory limit. If you notice images not
