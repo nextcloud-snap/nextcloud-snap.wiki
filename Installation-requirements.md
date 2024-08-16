@@ -1,6 +1,6 @@
 You have decided to set up Nextcloud snap as a safe home for your data, **that's great!**
 
-Nextcloud snap is designed to be easy to install and simple to maintain. The ideal Nextcloud snap is an "install and forget" Nextcloud instance that works on most architectures and updates itself without needing administrative skills. Combining Nextcloud with snapd makes it a perfect fit for IoT or scalable environments. Snapd is a secure and robust technology which the Nextcloud snap team has embraced.  
+Nextcloud snap is designed to be easy to install and simple to maintain. The ideal Nextcloud snap is an "install and forget" Nextcloud instance that works on most architectures and [updates itself](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#managing-automatic-updates) without needing administrative skills. Combining Nextcloud with snapd makes it a perfect fit for IoT or scalable environments. [Snapd](https://ubuntu.com/core/services/guide/snaps-intro) is a secure and robust technology which the Nextcloud snap team has embraced.  
 
 > [!NOTE]
 > However, the snap is very opinionated. Don't want to use Apache? Sorry, the snap uses it. Don't want to use MySQL? Sorry, that's what the snap uses. Something other than PHP whatever-we're-using? We picked the version we feel gives the best results. In other words, it's not very tinker-friendly. We don't do this to be mean, we do this so that we can reliably update it without your needing to worry about it.
@@ -18,7 +18,7 @@ Plan your setup. Do some research, read the [docs](https://github.com/nextcloud-
 ## Hardware
 Whether you plan to run Nextcloud snap on a bare-metal server, a virtual server, a virtual machine, in a container or on a desktop PC, a notebook PC, a mini PC or on a single board computer like Raspberry Pi, you'll be up and running in no time.
 
-The folks at Ubuntu have made it really easy to [install Ubuntu](https://ubuntu.com/download/server) on almost any hardware out there.
+The folks at [Canonical](https://ubuntu.com/community/governance/canonical) have made it really easy to [install Ubuntu](https://ubuntu.com/download/server) on almost any hardware out there.
 
 ## Operating system
 Since [snaps](https://ubuntu.com/core/services/guide/snaps-intro) are Ubuntu-centric, its no surprise that Nextcloud snap was designed to run on Ubuntu and the reason why [Ubuntu is the only supported distribution](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro) for Nextcloud snap.
