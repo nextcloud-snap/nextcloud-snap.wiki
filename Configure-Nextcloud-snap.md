@@ -91,7 +91,9 @@ See [managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managi
 
 ## HTTP compression configuration
 
-By default, the snap does not enable HTTP compression. To enable it, run:
+By default, the snap does not enable HTTP compression. HTTP compression may improve site response where bandwidth and device resources are limited.
+
+To enable it, run:
 
     sudo snap set nextcloud http.compression=true
 
