@@ -4,11 +4,9 @@
 
 Nextcloud snap is designed to be easy to install and simple to maintain. The ideal Nextcloud snap is an "install and forget" Nextcloud instance that works on most architectures and updates itself without needing administrative skills. Combining Nextcloud with snapd makes it a perfect fit for IoT or scalable environments. Snapd is a secure and robust technology which the Nextcloud snap team has embraced.  
 
-The Nextcloud snap team packages a finished stable upstream Nextcloud, adds some snap magic, tests and releases that snap package. Since none of the Nextcloud snap team are upstream Nextcloud developers, they need to ensure that the Nextcloud snap does what it should. That entails packaging and testing fresh installs as well as automated upgrades and updates so that the Nextcloud snap community has peace of mind.
+The Nextcloud snap team packages a finished stable upstream Nextcloud, adds some snap magic, tests and releases that snap package. Since none of the Nextcloud snap team are upstream Nextcloud developers, they need to ensure that the Nextcloud snap does what it should. That entails packaging and testing fresh installs as well as automated updates so that the Nextcloud snap community has peace of mind.
 
 Sometimes the Nextcloud snap team needs to wait for some Nextcloud issues to be resolved upstream before releasing a stable working Nextcloud snap to the public. Some upstream changes may need more snap magic to ensure that it simply works, which requires careful configuration and testing.
-
-That is why it may happen that the Nextcloud version in the snap is not in sync with the upstream Nextcloud version.
 
 ----
 ## **Q: Why should I prefer snap over VM or Docker?**
@@ -28,8 +26,6 @@ That is why it may happen that the Nextcloud version in the snap is not in sync 
 
 ## **Q: How can I manage automatic updates??**
 
-+ [Snapcraft documentation](https://snapcraft.io/docs/managing-updates)
-
 Nextcloud snap is designed to update automatically. [**You have full control!**](https://snapcraft.io/docs/managing-updates)
 
 > [!NOTE]
@@ -38,13 +34,13 @@ Nextcloud snap is designed to update automatically. [**You have full control!**]
 > When, if, and how often, these updates occur is the job of the snap refresh command.
 
 > [!TIP]
-> [Manage **if** and **how** your Nextcloud snap is updated](https://snapcraft.io/docs/managing-updates).
+> Manage **if** and **how** your Nextcloud snap is updated! See [Snapcraft documentation](https://snapcraft.io/docs/managing-updates).
 
 ----
 
 ## **Q: Nextcloud snap stopped working after an update. What can I do?**
 
-See [What to do if an update breaks my Nextcloud](https://github.com/nextcloud-snap/nextcloud-snap/wiki/What-do-I-do-if-an-update-breaks-Nextcloud%3F)
+See [what to do if an update breaks my Nextcloud](https://github.com/nextcloud-snap/nextcloud-snap/wiki/What-do-I-do-if-an-update-breaks-Nextcloud%3F)
 
 > [!NOTE]
 > First of all, let's get you back up and running. Snaps were designed to have a robust upgrade story. In the case of the Nextcloud snap, every time it refreshes (updates), it takes a snapshot of the database and other version-specific things (not the raw data though, e.g. pictures and documents) and holds them alongside the old revision of the snap.
@@ -59,14 +55,14 @@ With that command, you should be back up and running right at the moment before 
 
 ## **Q: Nextcloud snap shows security & setup warnings. What can I do?**
 
-### Imagick PHP module not enabled
-
-This warning is **only** a suggestion. The theming app uses Imagick to generate favicons. The theming app works fine without the Imagick PHP module enabled, but this may differ from system to system.
+### "Imagick PHP module is not enabled"
 
 ![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/1ac6050f-4371-4a87-ba5c-04ce5e8c7917)
 
+This warning is **only** a suggestion. The "theming app" uses Imagick to generate favicons. The theming app works fine without the Imagick PHP module enabled, but this may differ from system to system. 
+
 > [!NOTE]
-> You'll have to live with that warning... Nextcloud snap does not ship the Imagick PHP module!
+> You will have to live with that warning... Nextcloud snap does not ship the Imagick PHP module!
 
 > [!CAUTION]
 > Imagick is a security concern, and as such **isn't enabled on purpose**! You see this warning because the theming app uses Imagick to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
