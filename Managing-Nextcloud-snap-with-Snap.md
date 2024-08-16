@@ -81,7 +81,7 @@ sudo snap restart nextcloud
 > When, if, and how often, these updates occur is the job of the snap refresh command.
 
 > [!TIP]
-> You can [control if/how you want snap updates to happen](https://snapcraft.io/docs/keeping-snaps-up-to-date) via snapd.
+> You can [control if / how you want snap updates to happen](https://snapcraft.io/docs/keeping-snaps-up-to-date) via snapd.
 
 
 ## Update Nextcloud snap
