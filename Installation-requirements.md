@@ -31,8 +31,8 @@ Since [snaps](https://ubuntu.com/core/services/guide/snaps-intro) are Ubuntu-cen
 ## Network
 Assuming a network where the host running Nextcloud snap acquires a static local IPv4 address from DHCP/router and the required ports 80 and 443 are enabled and internet facing for that IPv4 address, the routers public IPv4 address must be available via DNS (**D**omain **N**ame **S**ystem) request.
 
-- [x] static local host IPv4 address from DHCP/router
-- [x] internet facing Ports 80 and 443 for local host IPv4 address 
+- [x] static local IPv4 address from DHCP/router
+- [x] internet facing Ports 80 and 443 for local IPv4 address 
 - [X] DNS entry pointing to routers public IPv4 address
 
 > [!NOTE]
