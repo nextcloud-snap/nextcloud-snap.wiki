@@ -36,7 +36,7 @@ Assuming a network where the host running Nextcloud snap acquires a static local
 - [X] DNS entry pointing to routers public IPv4 address
 
 > [!NOTE]
-> **CG-NAT** or *CGN* (**C**arrier **G**rade **N**etwork **A**ddress **T**ranslation) commonly known as *DSLite* does not make a public IPv4 address available and is not supported! Contact your ISP or do some research for alternative IPv6 to IPv4 routing... see [carrier-grade NAT](https://en.wikipedia.org/wiki/Carrier-grade_NAT)
+> [**CG-NAT**](https://en.wikipedia.org/wiki/Carrier-grade_NAT) or *CGN* (**C**arrier **G**rade **N**etwork **A**ddress **T**ranslation) commonly known as [*DSLite*](https://en.wikipedia.org/wiki/Dual-Stack_Lite) (**D**ual **S**tack **L**ite) does not make a public IPv4 address available and is not supported! Contact your ISP or do some research for alternative IPv6 to IPv4 routing.
 
 ## Domain name and DNS
 While some folks own a TLD (**T**op **L**evel **D**omain) and will probably have a subdomain pointing to the host like `cloud.mydomain.com`, others may require a [DNS provider](https://en.wikipedia.org/wiki/Domain_Name_System) or [DDNS provider](https://en.wikipedia.org/wiki/Dynamic_DNS) for a *domain name* like `cloud.mydomain.mydnsprovider.xyz` pointing to their routers public IPv4 address. That will be the domain name required by the client to reach your Nextcloud instance.
@@ -46,4 +46,4 @@ There are plenty [DNS providers](https://en.wikipedia.org/wiki/List_of_managed_D
 A DNS entry pointing to your public IPv4 address is a requirement for an SSL Certificate for HTTPS encryption. 
 
 Continue with [**installation**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
-
+**
