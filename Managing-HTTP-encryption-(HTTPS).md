@@ -4,18 +4,28 @@ Nextcloud snap includes a service for automated HTTPS encryption using Lets Encr
 
 Enable HTTPS via Lets Encrypt. HTTP will redirect to HTTPS. Non-custom certificates will automatically be kept up-to-date. See `nextcloud.enable-https -h` for more information. Note that this requires `sudo` or root privileges.
 
-Run `nextcloud.enable-https -h` for more information.
+Run `nextcloud.enable-https -h` for more information:
++ issue command in host shell
 
 ```
 sudo nextcloud.enable-https -h
 ```
 ![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/59bee2ab-92fe-479d-a97f-6d192d1d8419)
 
-## Enable Lets Encrypt in Nextcloud snap
+## Enable Lets Encrypt in Nextcloud snap:
++ issue command in host shell
 
 ```
 sudo nextcloud.enable-https lets-encrypt
 ```
+
+> [!TIP]
+> Read the resulting response carefully and ensure the requirements are met.
+> 
+> ![grafik](https://github.com/user-attachments/assets/01d50359-fa8c-40fa-8033-547bfd652457)
+> 
+> - [x] [domain name and DNS](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements#domain-name-and-dns)
+> - [x] [network requirements](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements#network)
 
 Enter email address and domain/subdomain.
 If you need to setup multiple domains then separate the domains/subdomains with a comma.
@@ -37,6 +47,7 @@ sudo nextcloud.disable-https lets-encrypt
 ```
 
 ## Disable renew service in Nextcloud snap
+
 Due to a snapd [issue](https://forum.snapcraft.io/t/cant-mask-or-disable-snap-services-why-etc-systemd-instead-of-lib-systemd/33385) it may be necessary to disable the renewal-service manually.
 ```
 sudo snap stop --disable $SERVICE
@@ -47,7 +58,7 @@ Example:
 sudo snap stop --disable nextcloud.renew-certs
 ```
 
-### Check renew service in Nextcloud snap
+## Check renew service in Nextcloud snap
 
 Renew service `renew-certs.service` is automated in Nextcloud-snap.
 
@@ -104,6 +115,6 @@ sudo cat /var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.log
 ```
 
 ----
-#### [HTTP/HTTPS port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
-#### [Putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
-#### [Let NGINX proxy manager handle encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
+- [HTTP/HTTPS port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
+- [Putting Nextcloud snap behind a reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
+- [Let NGINX proxy manager handle encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
