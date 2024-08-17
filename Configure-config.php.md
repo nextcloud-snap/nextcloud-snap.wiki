@@ -26,24 +26,27 @@ sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php
 ## Setting **trusted domains**
 
 Set trusted domains (iterating values 0, 1, 2...):
-
-    sudo nextcloud.occ config:system:set trusted_domains 0 --value=cloud.mydomain.xyz
-
+```bash
+sudo nextcloud.occ config:system:set trusted_domains 0 --value=cloud.mydomain.xyz
+```
 Adding multiple trusted domains manually in `config.php`:
 
-edit `config.php` and add/edit section
-
-    sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php 
-
+* edit `config.php` 
+```bash
+sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php 
+``` 
+and add/edit section
 ```
  'trusted_domains' =>
   array (
-    0 => 'cloud.mydomain.xyz',
-    1 => 'another.mydomain.xyz',
+    0 => 'cloud.yourdomain.com',
+    1 => 'cloud.yourotherdomain.com',
     2 => 'localhost',
     3 => 'nextcloud.local',
   ),
 ```
+> [!CAUTION]
+> it is inadmissible to enter an IP address in the array!
 
 ## Setting trusted proxies
 
