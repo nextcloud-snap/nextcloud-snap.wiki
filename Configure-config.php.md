@@ -46,7 +46,7 @@ and add/edit section
   ),
 ```
 > [!CAUTION]
-> it is inadmissible to enter an IP address in the array!
+> it is inadmissible to enter an IP address in the "trusted domains" array! see [hosts & FQDN configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
 
 ## Setting trusted proxies
 
