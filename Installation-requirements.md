@@ -41,6 +41,6 @@ While some folks own a TLD (**T**op **L**evel **D**omain) and will probably have
 
 There are plenty [DDNS providers](https://en.wikipedia.org/wiki/Dynamic_DNS) out there to choose from. Some come at a fee, some are free. Often you will have a choice of domain names, sometimes you have to take what is available. Do some research and make the right choice for you.
 
-A DNS entry pointing to your public IPv4 address is a requirement for an SSL Certificate for HTTPS encryption. 
+A DNS entry pointing to your public IPv4 address is a requirement for an SSL Certificate for [HTTPS encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#https-encryption-with-lets-encrypt). 
 
 Continue with [**installation**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
