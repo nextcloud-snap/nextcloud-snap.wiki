@@ -34,7 +34,7 @@ Assuming a network where the host running Nextcloud snap acquires a static local
 - [X] DNS entry pointing to routers public IPv4 address
 
 > [!NOTE]
-> [**CG-NAT**](https://en.wikipedia.org/wiki/Carrier-grade_NAT) (**C**arrier **G**rade **N**etwork **A**ddress **T**ranslation) commonly known as [**DSLite**](https://en.wikipedia.org/wiki/Dual-Stack_Lite) (**D**ual **S**tack **L**ite) will not make a public IPv4 address available and is not supported! Contact your *service provider* and request a public IPv4 address (comp. DS **F**ull **S**tack) or do some research for alternative [IPv6 to IPv4](https://en.wikipedia.org/wiki/6in4) tunneling.
+> [**CG-NAT**](https://en.wikipedia.org/wiki/Carrier-grade_NAT) (**C**arrier **G**rade **N**etwork **A**ddress **T**ranslation) commonly known as [**DSLite**](https://en.wikipedia.org/wiki/Dual-Stack_Lite) (**D**ual **S**tack **L**ite) will not make a public IPv4 address available and is not supported! Contact your *service provider* and request a public IPv4 address (comp. **F**ull **D**ual **S**tack) or do some research for alternative [IPv6 to IPv4](https://en.wikipedia.org/wiki/6in4) tunneling.
 
 ## Domain name and DNS
 While some folks own a TLD (**T**op **L**evel **D**omain) and will probably have a subdomain pointing to the host like `cloud.mydomain.com`, others may require a [DDNS provider](https://en.wikipedia.org/wiki/Dynamic_DNS) for a *domain name* like `cloud.mydomain.mydnsprovider.xyz` pointing to their routers public IPv4 address. Thus [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) (**D**omain **N**ame **S**ystem) resolves a "human readable domain name" to your public IPv4 address. That will be the domain name required by the client to reach your Nextcloud instance.
