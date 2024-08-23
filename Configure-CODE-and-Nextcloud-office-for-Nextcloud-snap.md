@@ -67,6 +67,9 @@ or issue command:
 
     sudo nextcloud.occ config:system:set trusted_proxies 0 --value="your.proxy.ip" ;
 
+>[!CAUTION]
+> Be aware that these values must be IPv4 address or IPv4 ranges in CIDR notation see [reverse proxy documentation](https://docs.nextcloud.com/server/stable/admin_manual/configuration_server/reverse_proxy_configuration.html)
+
 ###  5. Configure CODE
 
 **5a.** Configure CODE & Office for Nextcloud snap on **AMD64**: \
