@@ -46,7 +46,7 @@ and add/edit section
   ),
 ```
 > [!CAUTION]
-> it is inadmissible to enter an IP address in the "trusted domains" array! see [hosts & FQDN configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
+> Be aware that the values for `trusted_domains` must be domain names (see [FQDN](https://en.wikipedia.org/wiki/Fully_qualified_domain_name)). IPv4 addresses are not permitted! See [hosts & FQDN configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
 
 ## Setting trusted proxies
 
@@ -66,6 +66,9 @@ edit `config.php` and add/edit section
 or issue command on host (iterating values 0, 1, 2...):
 
     sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.reverse.proxy.ip"
+
+>[!CAUTION]
+> Be aware that these values must be IPv4 address or IPv4 ranges in CIDR notation see [reverse proxy documentation](https://docs.nextcloud.com/server/stable/admin_manual/configuration_server/reverse_proxy_configuration.html)
 
 ## Setting overwrite parameters
 
