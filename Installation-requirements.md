@@ -1,4 +1,4 @@
-You have decided to set up Nextcloud snap as a safe home for your data, **that's great!**
+You have decided to set up Nextcloud snap as a safe home for your data, that's great!
 
 Nextcloud snap is designed to be easy to install and simple to maintain. The ideal Nextcloud snap is an "install and forget" Nextcloud instance that works on most architectures and [updates itself](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#managing-automatic-updates) without needing administrative skills. Combining Nextcloud with snapd makes it a perfect fit for IoT or scalable environments. [Snapd](https://ubuntu.com/core/services/guide/snaps-intro) is a secure and robust technology which the Nextcloud snap team has embraced.  
 
