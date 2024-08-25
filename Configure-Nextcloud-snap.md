@@ -1,7 +1,7 @@
 
 ## HTTPS encryption with Lets Encrypt 
 
-The only thing we recommend you do up front is enable HTTPS. Nextcloud snap **includes** a **service** for **automated HTTPS encryption** using Lets Encrypt, or self-signed certificates. Run `nextcloud.enable-https -h` for more information.
+The only thing we recommend you do up front is enable HTTPS. Nextcloud snap **includes** a **service** for **automated HTTPS encryption** and **automated renewal** using Lets Encrypt, or self-signed certificates. Run `nextcloud.enable-https -h` for more information.
 
 Enable Lets Encrypt in Nextcloud snap:
 
