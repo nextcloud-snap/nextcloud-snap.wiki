@@ -41,7 +41,7 @@ Assuming a network where the host running Nextcloud acquires a static local IPv4
 ## Domain name and DNS
 While some folks own a domain name like `mydomain.com` connected to their static IPv4 address and will probably have a subdomain pointing to the host like `cloud.mydomain.com`. 
 
-Self-hosting users will have a dynamic IPv4 address which could change under certain circumstances. These users require a [DDNS provider](https://en.wikipedia.org/wiki/Dynamic_DNS) (**D**ynamic**DNS** provider) to keep track of their IPv4 address connecting a *domain name* like `cloud.mydomain.mydnsprovider.xyz` pointing to their routers (dynamic) public IPv4 address.
+Self-hosting users will have a dynamic IPv4 address which could change under certain circumstances. These users require a [DDNS provider](https://en.wikipedia.org/wiki/Dynamic_DNS) (**D**ynamic**DNS** provider) to keep track of their routers public IPv4 address connecting a *domain name* like `cloud.mydomain.mydnsprovider.xyz` pointing to their routers (dynamic) public IPv4 address.
 
 There are plenty [DDNS providers](https://en.wikipedia.org/wiki/Dynamic_DNS) out there to choose from. Some come at a fee, some are free, many offer domain names, others don't. Often you will have a choice of domain names, sometimes you have to take what is available. Do some research and make the right choice for you.
 
