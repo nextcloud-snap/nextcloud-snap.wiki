@@ -144,6 +144,7 @@ or issue command on host:
 
     sudo nextcloud.occ config:system:set default_locale --value="en_US"
 
+
 ## Setting default landing app
 
 edit `config.php` and add/edit line in `config.php`
