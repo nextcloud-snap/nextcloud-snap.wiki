@@ -161,6 +161,7 @@ example: `sudo nextcloud.occ config:system:set defaultapp --value="mail"`
 
 >default value is `""` (empty)
 
+
 ## Setting default folder for shares
 
 edit `config.php` and add/edit line in `config.php`
