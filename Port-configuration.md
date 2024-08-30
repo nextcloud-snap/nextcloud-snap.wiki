@@ -19,7 +19,7 @@ redirected to port 444. You can specify both of these simultaneously as well:
     sudo snap set nextcloud ports.http=81 ports.https=444
 
 > [!IMPORTANT]
-> Let's Encrypt will expect that Nextcloud is exposed on ports 80 and 443. If you change ports and _don't_ put Nextcloud behind a proxy such that ports 80 and 443 are sent to Nextcloud for that domain name, Let's Encrypt will be unable to verify ownership of your domain and will not grant certificates.
+> Let's Encrypt will expect that Nextcloud is exposed on ports 80 and 443. If you change ports and _don't_ put Nextcloud behind a reverse proxy such that ports 80 and 443 are sent to Nextcloud for that domain name, Let's Encrypt will be unable to verify ownership of your domain and will not grant certificates.
 
 > [!NOTE]
 > Nextcloud's automatic hostname detection can fail when behind a proxy; you might notice it redirecting incorrectly. If this happens, override the automatic detection (including the port if necessary), e.g.:
