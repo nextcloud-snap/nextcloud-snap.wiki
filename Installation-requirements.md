@@ -37,7 +37,8 @@ Assuming a network where the host running Nextcloud acquires a static local IPv4
 > [**CG-NAT**](https://en.wikipedia.org/wiki/Carrier-grade_NAT) (**C**arrier **G**rade **N**etwork **A**ddress **T**ranslation) commonly known as [**DSLite**](https://en.wikipedia.org/wiki/Dual-Stack_Lite) (**D**ual **S**tack **L**ite) will not make a public IPv4 address available! There are workarounds however. See also [detecting CG-NAT](https://help.nextcloud.com/t/what-cg-nat-is-how-to-detect-it-why-it-is-bad-what-can-you-do-about-it/201908).
 >
 > + Contact your *service provider* and request a public IPv4 address (comp. **F**ull **D**ual **S**tack) 
-> + Do some research for alternative [IPv6 to IPv4](https://en.wikipedia.org/wiki/6in4) tunnels/routing 
+> + Do some research about alternative [IPv6 to IPv4](https://en.wikipedia.org/wiki/6in4) tunnels/routing 
+> + Use a [free Cloudflare tunnel](https://blog.cloudflare.com/tunnel-for-everyone/)
 
 ## Domain name and DNS
 While some folks own a domain name like `mydomain.com` connected to their static IPv4 address and will probably have a subdomain pointing to the host like `cloud.mydomain.com`. 
