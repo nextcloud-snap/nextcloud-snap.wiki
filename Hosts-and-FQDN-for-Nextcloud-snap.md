@@ -1,3 +1,8 @@
+# FQDN (**F**ully **Q**ualified **D**omain **N**ame)
+
+A fully qualified domain name (FQDN) is a complete address that specifies its exact location in the internet’s domain name system (DNS). It includes the **hostname** and the **domain** name, which uniquely identify a specific computer or server on the internet. This specifies all domain levels, including the top-level domain (TLD), in **hostname**.**domain**.**tld** format.
+
+
 ## FQDN for Nextcloud snap on internet facing instance
 
 Setting FQDN (**F**ully **Q**ualified **D**omain **N**ame) is **best practice** and is **optional** on self-hosted internet facing Nextcloud snap instance and may improve site response. 
