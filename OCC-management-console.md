@@ -34,7 +34,7 @@ sudo nextcloud.occ app:list
 
 ### Enable apps
 ```
-sudo nextcloud.occ app:enable appname
+sudo nextcloud.occ app:enable <appname>
 ```
 
 ### Enable contacts birthday calendar
@@ -44,12 +44,12 @@ sudo nextcloud.occ dav:sync-birthday-calendar
 
 ### Disable apps
 ```
-sudo nextcloud.occ app:disable appname
+sudo nextcloud.occ app:disable <appname>
 ```
 
 ### Update apps
 ```
-sudo nextcloud.occ app:update appname
+sudo nextcloud.occ app:update <appname>
 ```
 
 ### Update all apps
@@ -59,7 +59,7 @@ sudo nextcloud.occ app:update --all
 
 ### Update/enable unstable apps (development)
 ```
-sudo nextcloud.occ app:update --allow-unstable news
+sudo nextcloud.occ app:update --allow-unstable <appname>
 ```
 
 ### List installed apps
