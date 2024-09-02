@@ -57,6 +57,11 @@ sudo nextcloud.occ app:update appname
 sudo nextcloud.occ app:update --all
 ```
 
+### Update/enable unstable apps (development)
+```
+sudo nextcloud.occ app:update --allow-unstable news
+```
+
 ### List installed apps
 ```
 sudo nextcloud.occ app:list
