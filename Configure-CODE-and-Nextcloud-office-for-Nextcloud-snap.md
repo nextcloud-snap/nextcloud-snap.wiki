@@ -1,4 +1,4 @@
-Built-in CODE Server and Nextcloud office are third party apps included in the default Nextcloud installation routine requiring individual configuration. We **cannot support** every scenario so you may need to do some research for your personal setup. 
+Built-in CODE Server (**C**ollabora **O**nline **D**evelopment **E**dition) and Nextcloud office are third party apps included in the default Nextcloud installation routine requiring individual configuration. We **cannot support** every scenario so you may need to do some research for your personal setup. 
 
 > [!NOTE]
 > The following configurations were tested on a fresh Ubuntu Server 22.04 LTS for x86_64 processor and Nextcloud snap `latest/stable` considering two > scenarios:
