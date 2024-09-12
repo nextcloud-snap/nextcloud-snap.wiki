@@ -80,6 +80,20 @@ sudo nextcloud.occ db:add-missing-indices
 ```
 
 ----
+## **Q: One or more mimetype migrations are available...:
+
+![grafik](https://github.com/user-attachments/assets/91ac3188-7409-4bc6-9f10-569e23ac3e3f)
+
+As of Nextcloud snap Version 29.0.5 there exists an upstream issue where a warning is displayed `One or more mimetype migrations are available. Occasionally new mimetypes are added to better handle certain file types. Migrating the mimetypes take a long time on larger instances so this is not done automatically during upgrades. Use the command `occ maintenance:repair --include-expensive` to perform the migrations.` which can be resolved by issuing command:
+
+```bash
+sudo nextcloud.occ maintenance:repair --include-expensive
+```
+
+> [!IMPORTANT]
+> The following mimetype migrations may take a while depending on system resources, so be patient!
+
+----
 ## **Q: Incorrect version displayed on [Nextcloud security scan](https://scan.nextcloud.com/)**
 
 If you have previously scanned your domain or subdomain via that scan page, it shows **cached data from previous scan** by default. There is a button called **Trigger Re-Scan** → Try hitting that button, then wait for 10/15 minutes to revisit that scan page to query your domain or subdomain.
