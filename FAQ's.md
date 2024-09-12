@@ -80,7 +80,7 @@ sudo nextcloud.occ db:add-missing-indices
 ```
 
 ----
-## **Q: One or more mimetype migrations are available...: warning is displayed, what can I do?**
+## **Q: "One or more mimetype migrations are available..." warning is displayed, what can I do?**
 
 ![grafik](https://github.com/user-attachments/assets/91ac3188-7409-4bc6-9f10-569e23ac3e3f)
 
