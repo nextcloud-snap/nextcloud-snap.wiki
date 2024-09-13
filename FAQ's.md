@@ -84,7 +84,7 @@ sudo nextcloud.occ db:add-missing-indices
 
 ![grafik](https://github.com/user-attachments/assets/91ac3188-7409-4bc6-9f10-569e23ac3e3f)
 
-As of Nextcloud snap Version 29.0.5 there exists an upstream issue where a warning is displayed `One or more mimetype migrations are available. Occasionally new mimetypes are added to better handle certain file types. Migrating the mimetypes take a long time on larger instances so this is not done automatically during upgrades.` which can be resolved by issuing command:
+After automatic upgrade the following upstream warning may be displayed `One or more mimetype migrations are available. Occasionally new mimetypes are added to better handle certain file types. Migrating the mimetypes take a long time on larger instances so this is not done automatically during upgrades.` which can be resolved by issuing command:
 
 ```bash
 sudo nextcloud.occ maintenance:repair --include-expensive
