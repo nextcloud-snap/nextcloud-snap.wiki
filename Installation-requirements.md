@@ -13,7 +13,7 @@ Before getting started be aware of what you expect from your Nextcloud instance 
 + backup & redundancy
 + etc. ...
 
-Plan your setup. Do some research, read the [docs](https://github.com/nextcloud-snap/nextcloud-snap) and the [Wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki).
+Plan your setup. Do some research, read the [docs](https://github.com/nextcloud-snap/nextcloud-snap) and the [wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki).
 
 ## Hardware
 Whether you plan to run Nextcloud snap on a bare-metal server, a virtual server, a virtual machine, in a container or on a desktop PC, a notebook PC, a mini PC or on a single board computer like Raspberry Pi, you'll be up and running in no time.
