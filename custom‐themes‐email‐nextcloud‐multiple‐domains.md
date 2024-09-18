@@ -1,5 +1,7 @@
 # Customizing Nextcloud Themes and Emails for Multiple Domains
 
+[Customizing Nextcloud Themes and Emails for Multiple Domains](https://www.codecicada.com/blog/custom-themes-email-nextcloud-multiple-domains)
+
 If you're managing a Nextcloud instance that caters to multiple brands or organizations, chances are
 you'd like to customize the user experience for each domain. Imagine providing distinct themes,
 logos, and email settings for each of the domains in your Nextcloud setup. This can enhance the
