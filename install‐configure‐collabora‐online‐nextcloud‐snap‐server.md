@@ -1,5 +1,7 @@
 # How to Install and Configure Collabora Online on a Separate Server for Nextcloud Snap
 
+[How to Install and Configure Collabora Online on a Separate Server for Nextcloud Snap](https://www.codecicada.com/blog/install-configure-collabora-online-nextcloud-snap-server)
+
 In this guide, we’ll walk through installing **Collabora Online** on a separate Ubuntu server and
 integrating it with a Nextcloud Snap instance. This setup allows both Nextcloud and Collabora to run
 on the same network without conflict. The process includes configuring Apache, setting up firewall
