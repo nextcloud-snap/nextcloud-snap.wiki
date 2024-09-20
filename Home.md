@@ -40,6 +40,6 @@
 ----
 
 ### [Develop and contribute](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Develop-and-contribute)
-### [Patrons wiki docs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Patrons%E2%80%90wiki%E2%80%90docs)
+### [Users wiki docs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Users%E2%80%90wiki%E2%80%90docs)
 
 
