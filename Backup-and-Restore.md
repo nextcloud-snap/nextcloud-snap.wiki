@@ -2,9 +2,9 @@
 
 Snap snapshot is a snap utility to create and manage snap snapshots. It may be used for random snapshots or automated as scripted cronjob and has the added convenience of easy snap migration. 
 
-[Snap snapshot documentation](https://snapcraft.io/docs/snapshots) \
-[Example rotating backup script](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--backup_snap-snapshot.md)
-[Example backup script](https://github.com/sbe-arg/snap-backups)
+[Snap snapshots official documentation](https://snapcraft.io/docs/snapshots) \
+[Example rotating backup script](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--backup_snap-snapshot.md) by [@scubamuc](https://github.com/scubamuc) \
+[Example backup script](https://github.com/sbe-arg/snap-backups) by [@sbe-arg](https://github.com/sbe-arg)
 
 ## Backup Nextcloud snap with snap snapshot
 
