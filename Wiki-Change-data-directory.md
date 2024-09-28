@@ -7,16 +7,6 @@
 [Removable media](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#removable-media) can be any device (e.g. external-disk-partition, NFS-network mount, ZFS-device, SSHFS-network mount etc.). 
 The device should be available at system boot and mounted to `/media/` or `/mnt/` via `/etc/fstab`.
 
-The interface providing the ability to access removable media is not automatically connected upon install, so if you'd like to use external storage (or otherwise use a device in `/media` or `/mnt` for data), you need to give the snap permission to access removable media by connecting that interface:
-
-+ issue command in host shell
-```bash
-sudo snap connect nextcloud:removable-media
-```
-> [!NOTE]
->Removable media can be any device (e.g. external-disk-partition, NFS-network mount, SSHFS-network mount etc.). 
-The device should be available at system boot and mounted by `/etc/fstab`.
-
 > [!TIP]
 > Ensure USB-boot is disabled in BIOS or use the `--nofail` option in `/etc/fstab` for headless boot (i.e. server install), especially when connecting an external USB-device.
 
