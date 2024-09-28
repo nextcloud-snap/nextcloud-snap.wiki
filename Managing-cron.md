@@ -8,7 +8,7 @@ sudo snap get nextcloud nextcloud.cron-interval
 
 value =10 in minutes
 ```
-sudo snap set nextcloud nextcloud.cron-interval=10
+sudo snap set nextcloud nextcloud.cron-interval=10m
 ```
 
 ### Restart `cron` manually 
