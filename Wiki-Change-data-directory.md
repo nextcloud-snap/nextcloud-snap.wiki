@@ -93,3 +93,4 @@ Zpools may be bind mounted to accomplish data access by the snap
 `mount -o bind   /pool/tank0 /var/snap/nextcloud/common/nextcloud/data`
 
 see also [path to data directory](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory#path-to-data-directory)
+
