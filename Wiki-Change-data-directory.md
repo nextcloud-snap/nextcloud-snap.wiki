@@ -94,3 +94,7 @@ Zpools may be bind mounted to accomplish data access by the snap
 
 see also [path to data directory](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory#path-to-data-directory)
 
+----
+
+[User r00ta's how-to](https://github.com/nextcloud-snap/nextcloud-snap/wiki/how%E2%80%90to_change_data_directory)
+
