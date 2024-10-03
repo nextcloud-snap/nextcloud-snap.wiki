@@ -11,10 +11,6 @@ then
 ```bash
 sudo nextcloud.occ maintenance:install --data-dir <YOUR PATH> --admin-user <YOUR USERNAME>
 ```
-then update the [trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-domains)
-```
-/var/snap/nextcloud/44391/nextcloud/config/config.php
-```
 depending on your setup and finally
 ```bash
 sudo nextcloud.occ maintenance:mode --off
