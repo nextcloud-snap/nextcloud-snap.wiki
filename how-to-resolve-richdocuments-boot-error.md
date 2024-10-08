@@ -1,4 +1,4 @@
-# Richdocuments "boot" error in Nextcloud snap logs
+# resolve richdocuments "boot" error in Nextcloud snap logs
 
 https://github.com/nextcloud/richdocuments/issues/3780
 
