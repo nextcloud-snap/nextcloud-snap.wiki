@@ -33,3 +33,6 @@ There are a few CLI utilities included:
       `nextcloud.export`). By default this imports the database, config, and
       data. See `nextcloud.import -h` for more information. Note that it
       requires `sudo`.
+- `redis-cli`:
+   - `/snap/nextcloud/current/bin/redis-cli -s /tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/redis.sock` Note that it
+      requires `sudo`.
