@@ -13,6 +13,10 @@ Resolution: https://github.com/nextcloud-snap/nextcloud-snap/issues/2901
 sudo /snap/nextcloud/current/bin/redis-cli -s /tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/redis.sock
 ```
 
+```
+FLUSHDB
+```
+
 ![grafik](https://github.com/user-attachments/assets/aa56960a-5726-4be0-b0a7-4a0220afd274)
 
 error in log disappears! ✔
