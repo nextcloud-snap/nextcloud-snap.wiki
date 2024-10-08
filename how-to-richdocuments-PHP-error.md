@@ -16,7 +16,6 @@ sudo /snap/nextcloud/current/bin/redis-cli -s /tmp/snap-private-tmp/snap.nextclo
 ```
 FLUSHDB
 ```
-
-![grafik](https://github.com/user-attachments/assets/aa56960a-5726-4be0-b0a7-4a0220afd274)
+![374545778-f1123ae3-68bf-4fbb-976d-6870958785b2](https://github.com/user-attachments/assets/3ca80b92-123f-4abd-b96e-bb148a08076e)
 
 error in log disappears! ✔
