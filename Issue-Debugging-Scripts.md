@@ -117,3 +117,9 @@ echo "\`\`\`"
 end_section
 EOF
 ```
+
+----
+
+- `redis-cli`:
+   - `/snap/nextcloud/current/bin/redis-cli -s /tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/redis.sock` Note that it
+      requires `sudo`.
