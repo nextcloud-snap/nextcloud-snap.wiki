@@ -119,7 +119,16 @@ EOF
 ```
 
 ----
+----
+
+# Advanced binaries
+
+## Redis
 
 - `redis-cli`:
    - `/snap/nextcloud/current/bin/redis-cli -s /tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/redis.sock` Note that it
-      requires `sudo`.
+      requires `sudo`
+
+## advanced maintenance
+
+- [database, apps & files maintenance](https://github.com/nextcloud-snap/nextcloud-snap/wiki/database%E2%80%90apps%E2%80%90files%E2%80%90maintenance)
