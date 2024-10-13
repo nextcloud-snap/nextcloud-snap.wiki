@@ -126,8 +126,10 @@ EOF
 ## Redis
 
 - `redis-cli`:
-   - `/snap/nextcloud/current/bin/redis-cli -s /tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/redis.sock` Note that it
-      requires `sudo`
+   - The Redis command line interface. To connect to the nextcloud snap redis instance run the following command:
+     ```
+     sudo /snap/nextcloud/current/bin/redis-cli -s /tmp/snap-private-tmp/snap.nextcloud/tmp/sockets/redis.sock
+     ```
 
 ## Advanced maintenance
 
