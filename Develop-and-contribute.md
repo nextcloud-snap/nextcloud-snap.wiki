@@ -164,6 +164,9 @@ Example script:
 
 exit
 ```
+
+This method enables quick PR testing (_10-15 minutes per test, depending on resources_). It is important to follow exactly the same procedure for every test so that any discrepancies are discovered immediately. even the smallest deviations could have an impact. the result of the test should be identical each time it is run.
+
 ----
 
 ## Existing installs
