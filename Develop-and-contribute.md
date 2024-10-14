@@ -99,6 +99,8 @@ Create your testing environment on a dedicated machine, VM or container. Example
 
 You may want to automate installation for testing, thus maintaining a reproducible environment. No need to do repetitive stuff if you can automate it.
 
+This method enables quick PR testing (_10-15 minutes per test, depending on resources_). It is important to follow exactly the same procedure for every test so that any discrepancies are discovered immediately. Even the smallest deviations could have an impact. The test result should be identical each time it is run.
+
 Assuming you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
 
 * install nextcloud snap latest/beta on testing host see [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap).
@@ -164,8 +166,6 @@ Example script:
 
 exit
 ```
-
-This method enables quick PR testing (_10-15 minutes per test, depending on resources_). It is important to follow exactly the same procedure for every test so that any discrepancies are discovered immediately. even the smallest deviations could have an impact. the result of the test should be identical each time it is run.
 
 ----
 
