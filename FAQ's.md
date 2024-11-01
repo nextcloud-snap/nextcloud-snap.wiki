@@ -218,6 +218,10 @@ sudo nextcloud.occ app:disable recognize
    
    > [!TIP]
    > uninstall Recognize app before an update and reinstall after update -- if the Snap will not start after update, [revert](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#revert-nextcloud-snap) and remove Recognize, then [update manually](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#update-nextcloud-snap) and reinstall Recognize
+   
+   > [!IMPORTANT]
+   > the required `node` version is not bundled in the snap yet 
+
 
 #### 'Memories app'
 
