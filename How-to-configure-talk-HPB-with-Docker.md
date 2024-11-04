@@ -43,14 +43,14 @@ services:
       - /conf
       - /tmp
 ```
-##Example Nextcloud TURN configuration
+## Example Nextcloud TURN configuration
 
 ![grafik](https://github.com/user-attachments/assets/b5e08e15-8ddc-42cf-bbf8-0292ca551821)
 
-##Example Nextcloud HPB configuration
+## Example Nextcloud HPB configuration
 
 ![grafik](https://github.com/user-attachments/assets/228206d8-11c7-47b8-ad02-b65f69214533)
 
-##Example NGINX proxy manager:
+## Example NGINX proxy manager:
 
 ![grafik](https://github.com/user-attachments/assets/254064a4-326f-4cdd-bc01-41298152a61e)
