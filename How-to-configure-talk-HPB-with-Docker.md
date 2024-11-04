@@ -40,3 +40,5 @@ services:
       - /conf
       - /tmp
 ```
+
+![grafik](https://github.com/user-attachments/assets/228206d8-11c7-47b8-ad02-b65f69214533)
