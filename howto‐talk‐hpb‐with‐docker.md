@@ -13,8 +13,8 @@ name: 'hpb'
 
 services:
 
-  nc-talk-1:
-    container_name: nc_talk_1
+  nc-talk:
+    container_name: nc_talk
     image: nextcloud/aio-talk:latest
     init: true
     ports:
@@ -24,11 +24,11 @@ services:
     environment:
       - NC_DOMAIN=cloud.yourdomain.tld
       - TALK_HOST=signal.somedomain.tld
-      - TURN_SECRET=secret
-      - SIGNALING_SECRET=secret
+      - TURN_SECRET=secretpassword
+      - SIGNALING_SECRET=secretpassword
       - TZ=Europe/Berlin
       - TALK_PORT=3478
-      - INTERNAL_SECRET=secret
+      - INTERNAL_SECRET=secretpassword
     restart: unless-stopped
     read_only: true
     tmpfs:
