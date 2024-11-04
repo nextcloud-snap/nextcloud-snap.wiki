@@ -1,4 +1,6 @@
-# Talk:HPB (High Performance Backend) for Talk on Nextcloud snap with Docker
+# High Performance Backend for Talk on Nextcloud snap with Docker
+
+## Talk:HPB
 
 This example will require Docker and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the signalling server forwarding HTTP port 8181 and encrypting to https://signal.yourdomain.tld
 
