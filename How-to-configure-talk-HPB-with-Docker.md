@@ -10,13 +10,16 @@ This example will require Docker and a [Reverse proxy](https://github.com/nextcl
 2. allow inbound bypass for TURN on port 3478 (your.domain.tld:3478) 
    - no encryption necessary for TURN as this will be managed by Nextcloud
 
+> [!TIP]
+> make sure you have a looong <secretpassword>
+
 ```
 name: 'hpb'
 
 services:
 
   nc-talk:
-    container_name: nc_talk
+    container_name: talk_hpb
     image: nextcloud/aio-talk:latest
     init: true
     ports:
@@ -26,11 +29,11 @@ services:
     environment:
       - NC_DOMAIN=cloud.yourdomain.tld
       - TALK_HOST=signal.somedomain.tld
-      - TURN_SECRET=secretpassword
-      - SIGNALING_SECRET=secretpassword
+      - TURN_SECRET=secretpassword #this must be a long password
+      - SIGNALING_SECRET=secretpassword #this must be a looong password
       - TZ=Europe/Berlin
       - TALK_PORT=3478
-      - INTERNAL_SECRET=secretpassword
+      - INTERNAL_SECRET=secretpassword #this must be a looong password
     restart: unless-stopped
     read_only: true
     tmpfs:
