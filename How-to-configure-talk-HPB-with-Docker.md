@@ -8,7 +8,7 @@ This example will require Docker and a [Reverse proxy](https://github.com/nextcl
 
 1. set reverse proxy signal domain to forward (http & WSS) to the endpoints ip:8181
 2. allow inbound bypass for TURN on port 3478 (your.domain.tld:3478) 
-   - no encryption necessary as this will be done by Nextcloud
+   - no encryption necessary for TURN as this will be managed by Nextcloud
 
 ```
 name: 'hpb'
@@ -40,5 +40,7 @@ services:
       - /conf
       - /tmp
 ```
+
+![grafik](https://github.com/user-attachments/assets/b5e08e15-8ddc-42cf-bbf8-0292ca551821)
 
 ![grafik](https://github.com/user-attachments/assets/228206d8-11c7-47b8-ad02-b65f69214533)
