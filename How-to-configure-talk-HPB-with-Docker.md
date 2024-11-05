@@ -9,7 +9,7 @@ This example will require [Docker](https://www.docker.com/) and a [Reverse proxy
    - no encryption necessary for TURN as this will be handled by encrypted Nextcloud snap
 
 > [!TIP]
-> make sure you have a long `secretpassword` (24 chars.)
+> make sure you have a long `secretpasswordkey` (min. 24 chars.)
 
 ### create a long password for;
 
@@ -30,7 +30,7 @@ openssl rand -hex 32
 ```bash
 openssl rand -hex 32
 ```
-## create Docker stack
+## create docker stack
 
 ```
 name: 'hpb'
