@@ -10,5 +10,6 @@ Listed below are some how to's which could help users getting apps to work. Thes
 6. [How to Backup your Instance](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-backup-your-instance)
 7. [How to configure Files:HPB for Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-HPB-client-push-for-Nextcloud-snap)
 
-# [Users wiki docs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Users-wiki-docs)
+# Users wiki docs
+[Users wiki docs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Users-wiki-docs)
 
