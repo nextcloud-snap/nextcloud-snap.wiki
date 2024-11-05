@@ -45,7 +45,7 @@ Removable media **must** be mounted to either `/media` or `/mnt` as **root** wit
 **smb/cifs** -- please ensure that **smb/cifs** FUSE-Module is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.  
 **sshfs** -- please ensure that **sshfs** FUSE-Module is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.  
 **davfs** -- please ensure that **davfs** and/or davfs2 is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.  
-**sftp/sshfs/ftps** -- please ensure that **FTP**/s and/or **SSH** is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.
+**sftp/ftps** -- please ensure that **FTP**/s and/or **SSH** is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.
 
 ### Configure external-storage app
 
