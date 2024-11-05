@@ -1,19 +1,18 @@
-# High Performance Backend for Talk on Nextcloud snap with Docker
+# High Performance Backend for Talk in Nextcloud snap with Docker
 
 ## Talk:HPB
 
 This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the signalling server, forwarding and encrypting HTTP port 8181 to `https://signal.yourdomain.tld`
 
 1. set reverse proxy to forward (http & WSS `Websockets support`) of endpoints ip:8181 to signal domain `https://signal.yourdomain.tld`
-2. allow inbound bypass (on router) for TURN on port 3478 (your.domain.tld:3478)  
+2. allow inbound bypass (on router/FW) for TURN on port 3478 (your.domain.tld:3478)  
    - no encryption necessary for TURN as this will be handled by encrypted Nextcloud snap
 
 > [!TIP]
 > make sure you have a long `secretpasswordkey` (min. 24 chars, better 32 chars)
 >
->##### create a long password for;
+>#### create a long random password each service;
 > 
->
 >
 > ![grafik](https://github.com/user-attachments/assets/ba52530d-ed98-4857-a224-fb969be28a8d)
 >
