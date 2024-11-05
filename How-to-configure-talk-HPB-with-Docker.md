@@ -4,14 +4,33 @@
 
 This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the signalling server, forwarding and encrypting HTTP port 8181 to `https://signal.yourdomain.tld`
 
-## Create Docker Stack
-
 1. set reverse proxy to forward (http & WSS `Websockets support`) of endpoints ip:8181 to signal domain `https://signal.yourdomain.tld`
 2. allow inbound bypass (on router) for TURN on port 3478 (your.domain.tld:3478)  
    - no encryption necessary for TURN as this will be handled by encrypted Nextcloud snap
 
 > [!TIP]
 > make sure you have a long `secretpassword` (24 chars.)
+
+### create a long password for;
+
+1. TURN_SECRET
+
+```bash
+openssl rand -hex 32
+```
+
+2. SIGNALING_SECRET  
+
+```bash
+openssl rand -hex 32
+```
+
+3.  INTERNAL_SECRET
+
+```bash
+openssl rand -hex 32
+```
+## create Docker stack
 
 ```
 name: 'hpb'
@@ -29,11 +48,11 @@ services:
     environment:
       - NC_DOMAIN=cloud.yourdomain.tld
       - TALK_HOST=signal.somedomain.tld
-      - TURN_SECRET=secretpassword #this must be a long password
-      - SIGNALING_SECRET=secretpassword #this must be a long password
+      - TURN_SECRET=secretpasswordkey #this must be a long password
+      - SIGNALING_SECRET=secretpasswordkey #this must be a long password
       - TZ=Europe/Berlin
       - TALK_PORT=3478
-      - INTERNAL_SECRET=secretpassword #this must be a long password
+      - INTERNAL_SECRET=secretpasswordkey #this must be a long password
     restart: unless-stopped
     read_only: true
     tmpfs:
