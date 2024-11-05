@@ -9,7 +9,7 @@ This example will require [Docker](https://www.docker.com/) and a [Reverse proxy
    - no encryption necessary for TURN as this will be handled by encrypted Nextcloud snap
 
 > [!TIP]
-> make sure you have a long `secretpasswordkey` (min. 24 chars.)
+> make sure you have a long `secretpasswordkey` (min. 24 chars, better 32 chars)
 
 ### create a long password for;
 
