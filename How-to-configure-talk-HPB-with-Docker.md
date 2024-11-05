@@ -6,12 +6,12 @@ This example will require [Docker](https://www.docker.com/) and a [Reverse proxy
 
 ## Create Docker Stack
 
-1. set reverse proxy signal domain to forward (http & WSS `Websockets support`) to the endpoints ip:8181
+1. set reverse proxy to forward (http & WSS `Websockets support`) of endpoints ip:8181 to signal domain `https://signal.yourdomain.tld`
 2. allow inbound bypass for TURN on port 3478 (your.domain.tld:3478) 
-   - no encryption necessary for TURN as this will be managed by Nextcloud
+   - no encryption necessary for TURN as this will be handled by encrypted Nextcloud snap
 
 > [!TIP]
-> make sure you have a looong `secretpassword` (24 chars.)
+> make sure you have a long `secretpassword` (24 chars.)
 
 ```
 name: 'hpb'
