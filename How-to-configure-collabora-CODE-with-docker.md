@@ -42,7 +42,9 @@ services:
 Each `aliasgroup` represents the allowed "client" domain, which will prevent unregistered clients from accessing the CODE server making WOPI clients obsolete. WOPI clients are registered per IP which makes it difficult if clients have dynamic/changing IP's. Thus using aliasgroups resolves the issue of allowed WOPI client IP's.
 
 > [!TIP]
-> disable the `- domain=` environment when using ``- aliasgroup=`
+> disable the `- domain=` environment when using `- aliasgroup=`
+>
+> take note of the domain formatting conventions using `\\`
 
 ```
 - aliasgroup1=https://cloud.mydomain.tld:443,https://cloud\\.mydomain\\.tld:443
