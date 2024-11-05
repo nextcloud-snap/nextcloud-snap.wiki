@@ -8,4 +8,5 @@ Listed below are some how to's which could help users getting apps to work. Thes
 4. [How to resolve richdocuments "boot error" in Nextcloud snap logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-resolve-richdocuments-boot-error)
 5. [How to database and files maintenance](https://github.com/nextcloud-snap/nextcloud-snap/wiki/database%E2%80%90apps%E2%80%90files%E2%80%90maintenance)
 6. [How to Backup your Instance](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-backup-your-instance)
+7. [How to configure Files:HPB for Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-HPB-client-push-for-Nextcloud-snap)
 
