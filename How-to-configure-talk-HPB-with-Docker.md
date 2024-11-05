@@ -53,5 +53,6 @@ services:
 
 ## Example NGINX proxy manager:
 
-![grafik](https://github.com/user-attachments/assets/458765d3-0214-4a5a-a0ca-b973b09f11c8)
+![grafik](https://github.com/user-attachments/assets/b4f55ad6-bfe9-4fde-8a9a-68b0320a73cc)
+
 
