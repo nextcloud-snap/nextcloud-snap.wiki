@@ -1,4 +1,4 @@
-# How to configure collabora CODE with Docker for Nextcloud snap
+# How to configure collabora CODE with docker for Nextcloud snap
 
 This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the CODE server.
 
