@@ -54,5 +54,5 @@ services:
 Nextcloud Office Statistics and Admin interface:
 
 ```
-https://office.mydomain.dedyn.io/browser/dist/admin/admin.html
+https://office.mydomain.tld/browser/dist/admin/admin.html
 ```
