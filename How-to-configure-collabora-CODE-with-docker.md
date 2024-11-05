@@ -31,13 +31,18 @@ services:
 >
 > `- aliasgroup` iterating 1,2,3 for multiple domains IMPORTANT: keep `\\`
 >
-> `- dictionaries` add or remove dictionaries
+> `- dictionaries` add or remove dictionaries comma seperated
 >
 > WOPI is not necessary when defining aliasgroups
 >
 
 
 ## Collabora Docker options (multiple nextcloud clients)
+
+Each `aliasgroup` represents the allowed "client" domain, which will prevent unregistered clients from accessing the CODE server making WOPI clients obsolete. WOPI clients are registered per IP which makes it difficult if clients have dynamic/changing IP's. Thus using aliasgroups resolves the issue of allowed WOPI client IP's.
+
+> [!TIP]
+> disable the `- domain=` environment when using ``- aliasgroup=`
 
 ```
 - aliasgroup1=https://cloud.mydomain.tld:443,https://cloud\\.mydomain\\.tld:443
