@@ -44,7 +44,7 @@ Each `aliasgroup` represents the allowed "client" domain, which will prevent unr
 > [!TIP]
 > disable the `- domain=` environment when using `- aliasgroup=`
 >
-> take note of the domain formatting conventions using `\\`
+> be aware of the domain formatting conventions using `\\` as separator before `.`
 
 ```
 - aliasgroup1=https://cloud.mydomain.tld:443,https://cloud\\.mydomain\\.tld:443
