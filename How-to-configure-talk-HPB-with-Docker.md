@@ -11,7 +11,7 @@ This example will require Docker and a [Reverse proxy](https://github.com/nextcl
    - no encryption necessary for TURN as this will be managed by Nextcloud
 
 > [!TIP]
-> make sure you have a looong `secretpassword`
+> make sure you have a looong `secretpassword` (24 chars.)
 
 ```
 name: 'hpb'
