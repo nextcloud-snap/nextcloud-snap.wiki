@@ -1,10 +1,15 @@
-# resolve richdocuments `boot error` in Nextcloud snap logs
+# resolve richdocuments `boot error` and `unklink` in Nextcloud snap logs
 
 https://github.com/nextcloud/richdocuments/issues/3780
 
 Error in Nextcloud logs:
 ```
 "Could not boot richdocuments: OCA\\Richdocuments\\Service\\CachedRequestService::get(): 
+```
+and
+```
+[PHP] Error: unlink(/var/www/nextcloud/data/appdata_ocgfs89mpg4c/richdocuments/remoteData/capabilities): No such file or directory at /var/www/nextcloud/lib/private/Files/Storage/Local.php#348
+	GET /ocs/v2.php/apps/notifications/api/v2/notifications?format=json
 ```
 
 Resolution: https://github.com/nextcloud-snap/nextcloud-snap/issues/2901
