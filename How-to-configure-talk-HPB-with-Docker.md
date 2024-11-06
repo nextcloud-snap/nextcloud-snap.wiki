@@ -11,7 +11,7 @@ This example will require [Docker](https://www.docker.com/) and a [Reverse proxy
 > [!TIP]
 > make sure you have a long `secretpasswordkey` (min. 24 chars, better 32 chars)
 >
->#### create a long random password for each service;
+>#### create a random 32 character password with `openssl` for each service;
 > 
 >
 > ![grafik](https://github.com/user-attachments/assets/ba52530d-ed98-4857-a224-fb969be28a8d)
