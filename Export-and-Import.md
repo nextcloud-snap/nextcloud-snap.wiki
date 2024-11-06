@@ -40,7 +40,7 @@ Export will backup the entire instance into a timestamped folder in the backup d
 > After the export is complete the Snap will forget about it, so feel free to do whatever you like with it; one option could be to `tar` it, with a command like this:
 `sudo tar -cvf 202x0x0x-235959_nextcloud-backup.tar /var/snap/nextcloud/common/backups/202x0x0x-235959`**
 
-> This works as an automatic cronjob (as root) or for random backups. The backup may be moved/copied from `/var/snap/nextcloud/common/backups` to wherever. Basically there is no downtime. But it is recommended to enable maintenance mode while exporting to freeze the state of your data. Downtime will depend on your system resources and data volume.
+> This works as an automatic cronjob (as root) or for random backups. The backup may be moved/copied from `/var/snap/nextcloud/common/backups` to wherever. Maintenance mode will be automatically turned on and off during the backup process. Downtime will depend on your system resources and data volume.
 
 ### Import Nextcloud snap with `nextcloud.import`
 
