@@ -19,9 +19,6 @@ See documentation in `man snap` and [snap snapshot documentation](https://snapcr
 * start Nextcloud snap `sudo snap start nextcloud`
 * copy/move snapshot (*.zip) in `/var/lib/snapd/snapshots` to wherever
 
-> [!NOTE]
-> `stop` and `start` is optional, but recommended
-
 ## Restore or migrate Nextcloud snap with snap restore
 
 > [!IMPORTANT]
