@@ -108,7 +108,7 @@ sudo nextcloud.enable-https lets-encrypt
 
 > [!NOTE]
 > You may run into a `... permission error` because only root may overwrite the data. 
-> Simply switch user to root `sudo -i` and try entering the correct data as root `# nextcloud.enable-https lets-encrypt`. 
+> Switch to root by issuing; `sudo -i` and try entering the correct data as root `# nextcloud.enable-https lets-encrypt`. 
 
 ## Lets Encrypt Log
 
