@@ -64,3 +64,6 @@ The export/import tools are mostly written from the perspective of wanting to mi
 - It won't be particularly helpful in migrating to the snap from a non-snap install
 - Likewise, it won't be particularly helpful in migrating away from the snap
 - It creates a copy of your config, trusted domains and all. If you're migrating to a new domain name, keep this in mind-- you'll need to update the trusted domains yourself.
+
+----
+See also [Backup, restore & migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
