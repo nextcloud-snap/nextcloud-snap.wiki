@@ -1,4 +1,4 @@
-# Nextcloud snap How to's
+# Nextcloud snap how to's
 
 Listed below are some how to's which could help users getting apps to work. 
 
