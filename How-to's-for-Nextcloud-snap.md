@@ -12,7 +12,11 @@ These are mostly users how to's and are **not** supported by the Nextcloud snap 
 * [How to Backup your Instance](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-backup-your-instance)
 * [How to configure Files:HPB for Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-HPB-client-push-for-Nextcloud-snap)
 
-# Users wiki docs
+# Users wiki docs and how-to's
 
-* [Users wiki docs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Users-wiki-docs)
+Specialised documentation made available by our users
+
+* **@sbe-arg** -- [Script, snap backups](https://github.com/sbe-arg/snap-backups)
+* **@scubamuc** -- [Nextcloud wiki docs](https://github.com/scubamuc/wiki-md)
+* **@yannicklescure** -- [Nextcloud wiki docs](https://github.com/codecicada/wiki-md/tree/main/nextcloud)
 
