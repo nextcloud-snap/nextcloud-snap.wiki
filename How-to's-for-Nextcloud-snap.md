@@ -1,6 +1,7 @@
 # Nextcloud snap How to's
 
-Listed below are some how to's which could help users getting apps to work. These are mostly users how to's and are **not** supported by the Nextcloud snap team.  
+Listed below are some how to's which could help users getting apps to work. 
+These are mostly users how to's and are **not** supported by the Nextcloud snap team.  
 
 * [How to configure Talk:HPB for Nextcloud snap with docker](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-talk-HPB-with-Docker)
 * [How to configure collabora CODE server for Nextcloud snap with docker](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-collabora-CODE-with-docker)
