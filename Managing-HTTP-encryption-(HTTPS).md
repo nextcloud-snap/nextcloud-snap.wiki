@@ -118,6 +118,16 @@ View Lets Encrypt log in Netxtcloud snap:
 ```
 sudo cat /var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.log
 ```
+----
+## Troubleshooting "Multi-Perspective Validation & Geoblocking"
+
+suddenly Lets Encrypt stops renewal with errors:
+
+![grafik](https://github.com/user-attachments/assets/6ad55ec2-b849-445c-a372-588a8d25f6c6)
+
+see [Lets Encrypt](https://community.letsencrypt.org/t/multi-perspective-validation-geoblocking-faq/218158)
+
+check firewall and allow validation from disallowed IP's (e.g. NL & GB)
 
 ----
 - [HTTP/HTTPS port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
