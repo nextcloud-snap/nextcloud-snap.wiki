@@ -123,7 +123,7 @@ sudo cat /var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.log
 
 suddenly Lets Encrypt stops renewal with errors:
 
-![grafik](https://github.com/user-attachments/assets/6ad55ec2-b849-445c-a372-588a8d25f6c6)
+![grafik](https://github.com/user-attachments/assets/0a1d8fba-0346-4ec8-b466-ef1722b23321)
 
 see [Lets Encrypt](https://community.letsencrypt.org/t/multi-perspective-validation-geoblocking-faq/218158)
 
