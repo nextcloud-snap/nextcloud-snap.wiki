@@ -121,7 +121,7 @@ sudo cat /var/snap/nextcloud/current/certs/certbot/logs/letsencrypt.log
 ----
 ## Troubleshooting "Multi-Perspective Validation & Geoblocking"
 
-suddenly Lets Encrypt stops renewal with errors:
+suddenly Lets Encrypt renewal requests fail with errors:
 
 ![grafik](https://github.com/user-attachments/assets/a26edfd5-8518-4156-bc41-7d5dfa0928af)
 
