@@ -292,6 +292,24 @@ enable cron:
 sudo nextcloud.occ background:cron
 ```
 ----
+
+## **Q: I'm experiencing periodically high CPU load, what can I do?**
+
+these regular peaks (every 15 minutes) could be caused by failing Nextcloud cron.
+
+see [managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron) especially [cron fails after upgrade](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron#if-cron-fails-after-update)
+
+restart cron:
+```bash
+sudo snap restart nextcloud.nextcloud-cron
+```
+
+enable cron:
+```bash
+sudo nextcloud.occ background:cron
+```
+
+----
 ## **Q: What permissions should external media have?**
 
 See [Snap confinement](https://snapcraft.io/docs/snap-confinement)
