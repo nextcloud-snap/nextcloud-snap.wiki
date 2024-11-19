@@ -125,7 +125,7 @@ suddenly Lets Encrypt renewal requests fail with errors:
 
 ![grafik](https://github.com/user-attachments/assets/a26edfd5-8518-4156-bc41-7d5dfa0928af)
 
-see [Lets Encrypt](https://community.letsencrypt.org/t/multi-perspective-validation-geoblocking-faq/218158)
+see [Lets Encrypt Multi-Perspective Validation & Geoblocking](https://community.letsencrypt.org/t/multi-perspective-validation-geoblocking-faq/218158)
 
 check firewall and allow validation from disallowed IP's (e.g. NL & GB)
 
