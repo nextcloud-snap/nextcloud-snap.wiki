@@ -142,7 +142,7 @@ sudo snap save nextcloud
 ```
  3. **Start Nextcloud** (see 1.)
 ``` 
-sudo snap start nextcloud#
+sudo snap start nextcloud
 ```
  4. **Find snapshot** (`*.zip`) in `/var/lib/snapd/snapshots` and copy/move to backup media
 
