@@ -4,7 +4,7 @@
 
 This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the signalling server, forwarding and encrypting HTTP port 8181 to `https://signal.yourdomain.tld`
 
-1. set reverse proxy to forward (http & WSS `Websockets support`) of endpoints ip:8181 to signal domain `https://signal.yourdomain.tld`
+1. set reverse proxy to forward (http & WSS `Websockets support`) of endpoints ip:8181 to signal domain `https://mysignal.mydomain.tld`
 2. allow inbound bypass (on router/FW) for TURN on port 3478 (your.domain.tld:3478)  
    - no encryption necessary for TURN as this will be handled by encrypted Nextcloud snap
 
@@ -56,7 +56,7 @@ services:
       - 8181:8081/tcp
     environment:
       - NC_DOMAIN=cloud.yourdomain.tld
-      - TALK_HOST=signal.somedomain.tld
+      - TALK_HOST=mysignal.mydomain.tld
       - TURN_SECRET=78f11b6e0f6a6cabd4d402872fe... #this must be a long password
       - SIGNALING_SECRET=d32a2258992a2abf3650cbdbceef... #this must be a long password
       - TZ=Europe/Berlin
