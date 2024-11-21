@@ -45,7 +45,7 @@ By default the cronjob interval up until Nextcloud 30.0.x was 15 minutes. Nextcl
 
 ![grafik](https://github.com/user-attachments/assets/ab194b56-300b-4575-91c5-65e154027163)
 
-To adjust it (say, 5 minutes) simply run:
+To adjust it (to 5 minutes) simply run:
 
     $ sudo snap set nextcloud nextcloud.cron-interval=5m
 
