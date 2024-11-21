@@ -6,9 +6,15 @@ sudo snap get nextcloud nextcloud.cron-interval
 ```
 ### Set `cron` configuration with "set"
 
-value =10m in minutes
+[Nextcloud documentation](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/background_jobs_configuration.html)
+
+Nextcloud recommends a 5 Minute interval:
+
+![grafik](https://github.com/user-attachments/assets/ab194b56-300b-4575-91c5-65e154027163)
+
+value =5m in minutes
 ```
-sudo snap set nextcloud nextcloud.cron-interval=10m
+sudo snap set nextcloud nextcloud.cron-interval=5m
 ```
 
 ### Restart `cron` manually 
