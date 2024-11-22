@@ -34,9 +34,9 @@ sudo snap set nextcloud nextcloud.cron-interval=-1
 
 ### Enable `cron`
 
-value =10m in minutes
+value =5m in minutes
 ```
-sudo snap set nextcloud nextcloud.cron-interval=10m
+sudo snap set nextcloud nextcloud.cron-interval=5m
 ```
 
 ### Cronjob interval configuration
