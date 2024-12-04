@@ -120,3 +120,5 @@ See also:
 * [**Putting Nextcloud snap behind a reverse proxy**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
 
 * [**Let reverse proxy handle encryption**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
+
+* [**How to configure collabora CODE server for Nextcloud snap with docker**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-collabora-CODE-with-docker)
