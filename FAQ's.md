@@ -206,7 +206,7 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 
 ### Known incompatible third party apps
 
-#### 'Recognize app'
+#### Recognize app
 
 * [Recognize](https://apps.nextcloud.com/apps/recognize)
    * Disable **recognize**: 
@@ -223,7 +223,7 @@ sudo nextcloud.occ app:disable recognize
    > Latest Recognize versions, when in WASM mode, require Node.js 20, which in turn requires a version of glibc >= 2.28 (more context [here](https://github.com/nextcloud/recognize/issues/1130)). The nextcloud snap is still using glibc 2.27 (from core18), so Recognize's WASM mode won't work with the snap till [this issue](https://github.com/nextcloud-snap/nextcloud-snap/issues/2908) is solved.
 
 
-#### 'Memories app'
+#### Memories app
 
    >[!NOTE]
    > Similar to [Recognize](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#recognize-app) the Memories app tries to load `tensorflow` in `node.js` and will bump into glibc 2.27 and fail, so the Memories app won't work with the snap until [this issue](https://github.com/nextcloud-snap/nextcloud-snap/issues/2908) is solved.
@@ -234,7 +234,7 @@ sudo nextcloud.occ app:disable recognize
 sudo nextcloud.occ app:disable memories
 ```
 
-#### 'Preview generator app'
+#### Preview generator app
 
 > [!NOTE]
 > The 'preview generator app' which is sometimes installed manually to generate previews for all sorts of media files, gobbles up disk space blowing up the database and increasing CPU load. The "cached" files will want to be removed from the system drive to free up space. You can safely delete the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` directory **after uninstalling** the 'preview generator app'. The file previews will be regenerated with 'default nextcloud previews' without requiring the 'preview generator app' saving disk space and CPU load.
