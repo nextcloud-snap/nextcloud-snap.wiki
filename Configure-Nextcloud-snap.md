@@ -15,8 +15,9 @@ sudo nextcloud.enable-https lets-encrypt
 > 
 > ![grafik](https://github.com/user-attachments/assets/01d50359-fa8c-40fa-8033-547bfd652457)
 > 
-> - [x] [domain name and DNS](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements#domain-name-and-dns)
 > - [x] [network requirements](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements#network)
+> - [x] [domain name and DNS](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements#domain-name-and-dns)
+
 
 Enter email address and domain/subdomain to get your SSL certificate.
 
