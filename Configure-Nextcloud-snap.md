@@ -73,7 +73,7 @@ To set it to be unlimited (not recommended), use -1:
 
 ### Cronjob interval configuration
 
-By default the cronjob interval up until Nextcloud 29.0.x was 15 minutes. Nextcloud from 30.0.x recommends a 5 Minute interval:
+Nextcloud from 30.0.x recommends a 5 Minute cron interval:
 
 ![grafik](https://github.com/user-attachments/assets/ab194b56-300b-4575-91c5-65e154027163)
 
