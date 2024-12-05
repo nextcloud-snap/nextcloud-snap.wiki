@@ -226,7 +226,7 @@ sudo nextcloud.occ app:disable recognize
 #### 'Memories app'
 
    >[!NOTE]
-   > similar to Recognize, the Memories app also tries to execute `node.js`. So when either Memories or Recognize tries to execute `node.js` it will bump into glibc 2.27 and fail.
+   > Similar to [Recognize](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#recognize-app), the Memories app also tries to execute `node.js`. So when either Memories or Recognize tries to execute `node.js` it will bump into glibc 2.27 and fail.
 
 * [Memories](https://apps.nextcloud.com/apps/memories)
   * Disable **memories**:  
