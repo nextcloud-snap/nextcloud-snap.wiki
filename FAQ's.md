@@ -226,7 +226,7 @@ sudo nextcloud.occ app:disable recognize
 #### 'Memories app'
 
    >[!NOTE]
-   > Similar to [Recognize](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#recognize-app) the Memories app tries to execute `node.js` and will bump into glibc 2.27 and fail, so the Memories app won't work with the snap until [this issue](https://github.com/nextcloud-snap/nextcloud-snap/issues/2908) is solved.
+   > Similar to [Recognize](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#recognize-app) the Memories app tries to load `tensorflow` in `node.js` and will bump into glibc 2.27 and fail, so the Memories app won't work with the snap until [this issue](https://github.com/nextcloud-snap/nextcloud-snap/issues/2908) is solved.
 
 * [Memories](https://apps.nextcloud.com/apps/memories)
   * Disable **memories**:  
