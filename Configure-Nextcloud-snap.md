@@ -71,21 +71,21 @@ To set it to be unlimited (not recommended), use -1:
 
 ----
 
-## Cron interval configuration
+### Cronjob interval configuration
 
-Note that Nextcloud snap includes a service that runs cron.php every 15 minutes, which will automatically change the cron admin setting to cron for you. By default the cron interval is 15 minutes.
+By default the cronjob interval up until Nextcloud 29.0.x was 15 minutes. Nextcloud from 30.0.x recommends a 5 Minute interval:
 
-To adjust it (e.g. 10 minutes) simply run:
+![grafik](https://github.com/user-attachments/assets/ab194b56-300b-4575-91c5-65e154027163)
 
-    sudo snap set nextcloud nextcloud.cron-interval=10m
+To adjust it (to 5 minutes) simply run:
 
-If you want to disable the cron completely, run:
+    $ sudo snap set nextcloud nextcloud.cron-interval=5m
 
-    sudo snap set nextcloud nextcloud.cron-interval=-1
+If you want to disable the cronjob completely, run:
 
-To re enable it again simply set the `nextcloud.cron-interval` snap variable to a value that isn't `-1`
+    $ sudo snap set nextcloud nextcloud.cron-interval=-1
 
-See [managing cron](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
+To reenable it again simply set the `nextcloud.cron-interval` snap variable to a value that isn't `-1`
 
 ----
 
