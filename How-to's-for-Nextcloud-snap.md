@@ -1,8 +1,8 @@
 # Nextcloud snap how to's
 
-Listed below are some how to's which could help users getting apps to work. 
-
-These are mostly users how to's and are **not** supported by the Nextcloud snap team.  
+> [!IMPORTANT]
+> **Below users how to's are not supported by the Nextcloud snap team!**
+>   
 
 * [How to configure Talk:HPB (Talk **H**igh **P**erformance **B**ackend) for Nextcloud snap with docker](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-talk-HPB-with-Docker)
 * [How to configure Files:HPB (Files **H**igh **P**erformance **B**ackend) for Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-HPB-client-push-for-Nextcloud-snap)
