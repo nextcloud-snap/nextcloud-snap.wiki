@@ -12,6 +12,7 @@ These are mostly users how to's and are **not** supported by the Nextcloud snap 
 * [How to database and files maintenance](https://github.com/nextcloud-snap/nextcloud-snap/wiki/database%E2%80%90apps%E2%80%90files%E2%80%90maintenance)
 * [How to Backup your Instance](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-backup-your-instance)
 * [How to configure Files:HPB for Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-HPB-client-push-for-Nextcloud-snap)
+* [How to enable video previews for Nextcloud snap](https://github.com/yannicklescure/wiki-md/blob/main/nextcloud/enable-video-previews-for-nextcloud-snap.md)
 
 # Users wiki docs and how-to's
 
