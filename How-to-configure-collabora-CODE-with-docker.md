@@ -66,6 +66,6 @@ https://myoffice.mydomain.tld/browser/dist/admin/admin.html
 
 ----
 
-# How to Install and Configure Collabora Online on a Separate Server for Nextcloud Snap
+# How to Install and configure Collabora Online on a separate server for Nextcloud Snap
 
 https://github.com/yannicklescure/wiki-md/blob/main/nextcloud/install-configure-collabora-online-nextcloud-snap-server.md
