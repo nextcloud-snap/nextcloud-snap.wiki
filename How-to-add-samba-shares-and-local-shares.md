@@ -1,4 +1,4 @@
-## Add samba shares and local shares to Nextcloud snap as external-storage
+## Add network and local shares to Nextcloud snap as external-storage
 
 ----
 
