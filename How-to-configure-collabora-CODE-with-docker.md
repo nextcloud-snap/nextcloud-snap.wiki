@@ -63,3 +63,9 @@ Nextcloud Office Statistics and Admin interface:
 ```
 https://myoffice.mydomain.tld/browser/dist/admin/admin.html
 ```
+
+----
+
+# How to Install and Configure Collabora Online on a Separate Server for Nextcloud Snap
+
+https://github.com/yannicklescure/wiki-md/blob/main/nextcloud/install-configure-collabora-online-nextcloud-snap-server.md
