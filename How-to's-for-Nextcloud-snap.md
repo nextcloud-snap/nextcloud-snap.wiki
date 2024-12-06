@@ -8,7 +8,7 @@ These are mostly users how to's and are **not** supported by the Nextcloud snap 
 * [How to configure Files:HPB (Files **H**igh **P**erformance **B**ackend) for Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-HPB-client-push-for-Nextcloud-snap)
 * [How to install and configure Collabora CODE server for Nextcloud snap with docker](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-collabora-CODE-with-docker)
 * [How to install and configure Collabora CODE on a separate server for Nextcloud Snap](https://github.com/yannicklescure/wiki-md/blob/main/nextcloud/install-configure-collabora-online-nextcloud-snap-server.md)
-* [How to add SAMBA shares to Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-add-samba-shares-and-local-shares)
+* [How to add Network shares to Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-add-samba-shares-and-local-shares)
 * [How to database and files maintenance](https://github.com/nextcloud-snap/nextcloud-snap/wiki/database%E2%80%90apps%E2%80%90files%E2%80%90maintenance)
 * [How to backup your Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-backup-your-instance)
 * [How to enable video previews for Nextcloud snap](https://github.com/yannicklescure/wiki-md/blob/main/nextcloud/enable-video-previews-for-nextcloud-snap.md)
