@@ -78,7 +78,9 @@ Nextcloud from 30.0.x recommends a 5 Minute cron interval:
 
 By default the cronjob interval is 5 minutes.
 
-![grafik](https://github.com/user-attachments/assets/ab194b56-300b-4575-91c5-65e154027163)
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/ab194b56-300b-4575-91c5-65e154027163" alt="first start">
+</p>
 
 To adjust it (to 5 minutes) simply run:
 
