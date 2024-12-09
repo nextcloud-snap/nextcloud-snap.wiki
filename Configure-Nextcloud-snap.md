@@ -84,6 +84,10 @@ To adjust it (to 5 minutes) simply run:
 
     $ sudo snap set nextcloud nextcloud.cron-interval=5m
 
+To adjust it (to 10 minutes) run:
+
+    $ sudo snap set nextcloud nextcloud.cron-interval=10m
+
 If you want to disable the cronjob completely, run:
 
     $ sudo snap set nextcloud nextcloud.cron-interval=-1
