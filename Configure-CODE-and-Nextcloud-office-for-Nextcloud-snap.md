@@ -121,6 +121,8 @@ See also:
 
 * [**Let reverse proxy handle encryption**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
 
+----
+
 * [**How to configure collabora CODE for Nextcloud snap with docker**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-collabora-CODE-with-docker)
 
 * [**How to configure collabora CODE on a separate server for Nextcloud snap**](https://github.com/yannicklescure/wiki-md/blob/main/nextcloud/install-configure-collabora-online-nextcloud-snap-server.md)
