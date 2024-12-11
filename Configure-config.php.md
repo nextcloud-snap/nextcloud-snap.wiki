@@ -201,6 +201,10 @@ edit `config.php` and add skeleton directory path
 'skeletondirectory' => '/var/snap/nextcloud/common/skeleton',
 ```
 
+or issue command on host:
+```
+sudo nextcloud.occ config:system:set skeletondirectory --value="/var/snap/nextcloud/common/skeleton"
+```
 
 ## Remove signup link
 
