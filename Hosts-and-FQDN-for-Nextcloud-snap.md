@@ -108,7 +108,7 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ```
 
-## FQDN for Nextcloud snap instance, vm or container behind "pass through" reverse proxy without termination 
+## FQDN for Nextcloud snap instance, vm or container behind a pass through reverse proxy without termination 
 
 Setting FQDN (**F**ully **Q**ualified **D**omain **N**ame) is **best practice** and is **optional** on self-hosted Nextcloud snap instances running on vm or container behind **pass through** reverse proxy **without** termination and may improve site response.  
 
