@@ -200,11 +200,16 @@ or issue command on host:
 ```
 sudo nextcloud.occ config:system:set trashbin_retention_obligation --value="90, 120"
 ```
-to activate the background job issue command:
+to **enable** the background job issue command:
 ```
-occ config:app:delete files_trashbin background_job_expire_trash
+sudo nextcloud.occ config:app:delete files_trashbin background_job_expire_trash
 ```
-see also docs: https://docs.nextcloud.com/server/latest/admin_manual/configuration_files/trashbin_configuration.html
+to **disable** the background job issue command:
+```
+sudo nextcloud.occ config:app:set --value=no files_trashbin background_job_expire_trash
+```
+
+see docs: https://docs.nextcloud.com/server/latest/admin_manual/configuration_files/trashbin_configuration.html
 
 ## **Skeleton** for default Nextcloud documents, files and folders etc.
 
