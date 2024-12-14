@@ -187,6 +187,25 @@ or issue command on host:
 sudo nextcloud.occ config:system:set share_folder --value="/SHARED_with_me"
 ```
 
+## Setting trashbin retention in days
+
+example: keep files and folders in the trash bin for at least 90 days and delete when exceeds 120 days 
+
+edit `config.php` and add/edit line in `config.php`
+
+```
+'trashbin_retention_obligation' => '90, 120',
+```
+or issue command on host:
+```
+sudo nextcloud.occ config:system:set trashbin_retention_obligation --value="90, 120"
+```
+to activate the background job issue command:
+```
+occ config:app:delete files_trashbin background_job_expire_trash
+```
+see also docs: https://docs.nextcloud.com/server/latest/admin_manual/configuration_files/trashbin_configuration.html
+
 ## **Skeleton** for default Nextcloud documents, files and folders etc.
 
 Default documents, files and folders for new users may be placed in a "skeleton" directory. Thus new users will find documents files an folders in their Nextcloud upon first login.
