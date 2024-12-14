@@ -187,7 +187,7 @@ or issue command on host:
 sudo nextcloud.occ config:system:set share_folder --value="/SHARED_with_me"
 ```
 
-## Setting trashbin retention in days
+## Setting trashbin retention
 
 example: keep files and folders in the trash bin for at least 90 days and delete when exceeds 120 days 
 
