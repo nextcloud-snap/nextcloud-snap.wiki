@@ -190,9 +190,18 @@ sudo nextcloud.occ config:system:set share_folder --value="/SHARED_with_me"
 ## Setting trashbin retention
 
 > [!NOTE]
-> The default setting keeps files and folders in the trash bin for 30 days and automatically deletes anytime after that if space is required (be aware that files may not be deleted if space is not needed).
+> The default setting keeps files and folders in the trashbin for 30 days and automatically deletes anytime after that if space is required. 
+>
+> add/edit line in `config.php` and add `trashbin_retention_obligation`
+> ```
+> 'trashbin_retention_obligation' => 'auto',
+> ```
+> to **enable** the background job issue command:
+> ```
+> sudo nextcloud.occ config:app:delete files_trashbin background_job_expire_trash
+> ```
 
-example: keep files and folders in the trash bin for at least 90 days and delete when exceeds 120 days 
+**Example**: keep files and folders in the trash bin for at least 90 days and delete when exceeds 120 days 
 
 edit `config.php` and add/edit line in `config.php`
 
@@ -211,8 +220,18 @@ to **disable** the background job issue command:
 ```
 sudo nextcloud.occ config:app:set --value=no files_trashbin background_job_expire_trash
 ```
-
 see docs: https://docs.nextcloud.com/server/latest/admin_manual/configuration_files/trashbin_configuration.html
+
+> [!TIP]
+> Be aware that files may not be deleted automatically if space is available. 
+> To cleanup the trashbin manually run:
+> ```
+> sudo nextcloud.occ trashbin:cleanup --all-users
+> ```
+> also note, there is a difference between trashbin and groupfolders-trashbin. To cleanup groupfolders-trashbin run:
+> ```
+> sudo nextcloud.occ groupfolders:trashbin:cleanup -f 
+> ```
 
 ## **Skeleton** for default Nextcloud documents, files and folders etc.
 
