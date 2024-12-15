@@ -132,9 +132,9 @@ When you're running Nextcloud snap behind a proxy the snap needs to know about t
 
 Set trusted proxies (iterating values 0, 1, 2...):
 
-    sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.reverse.proxy.ip"
-    sudo nextcloud.occ config:system:set trusted_poxies 1 --value="your.other.proxy.ip"
-    sudo nextcloud.occ config:system:set trusted_poxies 2 --value="another.reverse.proxy.ip"
+    sudo nextcloud.occ config:system:set trusted_proxies 0 --value="your.reverse.proxy.ip"
+    sudo nextcloud.occ config:system:set trusted_proxies 1 --value="your.other.proxy.ip"
+    sudo nextcloud.occ config:system:set trusted_proxies 2 --value="another.reverse.proxy.ip"
 
 See [setting trusted proxies](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-proxies)
 
