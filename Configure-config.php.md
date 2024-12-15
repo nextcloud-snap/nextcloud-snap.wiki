@@ -65,7 +65,7 @@ edit `config.php` and add/edit section
 ```  
 or issue command on host (iterating values 0, 1, 2...):
 
-    sudo nextcloud.occ config:system:set trusted_poxies 0 --value="your.reverse.proxy.ip"
+    sudo nextcloud.occ config:system:set trusted_proxies 0 --value="your.reverse.proxy.ip"
 
 >[!CAUTION]
 > Be aware that these values must be IPv4 or IPv6 addresses or IPv4 or IPv6 ranges in CIDR notation see [reverse proxy documentation](https://docs.nextcloud.com/server/stable/admin_manual/configuration_server/reverse_proxy_configuration.html)
