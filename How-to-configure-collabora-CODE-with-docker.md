@@ -55,7 +55,7 @@ Each `aliasgroup` represents the allowed "client" domain, which will prevent unr
 ## Dictionaries
 
 ```
--e ‘dictionaries=de_DE,en_GB’
+-e ‘dictionaries=de_DE,en_GB,en_US’
 ```
 
 Nextcloud Office Statistics and Admin interface:
