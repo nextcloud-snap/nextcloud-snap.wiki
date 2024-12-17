@@ -39,7 +39,7 @@ services:
 
 ## Collabora Docker options (multiple nextcloud clients)
 
-Each `aliasgroup` represents the allowed "client" domain, which will prevent unregistered clients from accessing the CODE server making WOPI clients obsolete. WOPI clients are registered per IP which makes it difficult if clients have dynamic/changing IP's. Thus using aliasgroups resolves the issue of allowed WOPI client IP's.
+Each `aliasgroup` represents the allowed "client" domain, which will prevent unregistered clients from accessing the CODE server. Thus using aliasgroups resolves the issue of allowed WOPI client IP's.
 
 > [!TIP]
 > disable the `- domain=` environment (by commenting `#`) when using `- aliasgroup=`, enable `- aliasgroup` by uncommenting `#`
