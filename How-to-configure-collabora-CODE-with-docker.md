@@ -44,7 +44,7 @@ Each `aliasgroup` represents the allowed "client" domain, which will prevent unr
 > [!TIP]
 > disable the `- domain=` environment (by commenting `#`) when using `- aliasgroup=`, enable `- aliasgroup` by uncommenting `#`
 >
-> be aware of the domain formatting conventions when defining WOPI hosts using `\\` as separator before `.`
+> be aware of the domain formatting conventions when defining WOPI clients using `\\` as separator before `.`
 
 ```
 # - domain=cloud.mydomain.tld  # Replace with your actual domain # disable when using aliasgroups
