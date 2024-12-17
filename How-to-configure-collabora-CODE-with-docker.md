@@ -42,7 +42,8 @@ services:
 Each `aliasgroup` represents the allowed "client" domain, which will prevent unregistered clients from accessing the CODE server. Thus using aliasgroups resolves the issue of allowed WOPI client IP's.
 
 > [!TIP]
-> disable the `- domain=` environment (by commenting `#`) when using `- aliasgroup=`, enable `- aliasgroup` by uncommenting `#`
+> disable the `- domain=` environment (by commenting `#`) when using `- aliasgroup=`, 
+> enable `- aliasgroup` by uncommenting `#`
 >
 > be aware of the domain formatting conventions when defining WOPI clients using `\\` as separator before `.`
 
