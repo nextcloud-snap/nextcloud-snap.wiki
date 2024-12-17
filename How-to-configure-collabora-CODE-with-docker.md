@@ -47,6 +47,7 @@ Each `aliasgroup` represents the allowed "client" domain, which will prevent unr
 > be aware of the domain formatting conventions using `\\` as separator before `.`
 
 ```
+## - domain=cloud.mydomain.tld  # Replace with your actual domain # disable when using aliasgroups
 - aliasgroup1=https://cloud.mydomain.tld:443,https://cloud\\.mydomain\\.tld:443
 - aliasgroup2=https://cloud.otherdomain.tld:443,https://cloud\\.otherdomain\\.tld:443
 - aliasgroup3=https://cloud.somedomain.tld:443,https://cloud\\.somedomain\\.tld:443
