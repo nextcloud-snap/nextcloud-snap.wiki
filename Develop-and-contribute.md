@@ -95,7 +95,7 @@ or
 ----
 ### Setup testing environment per script (optional)
 
-Create your testing environment on a dedicated machine, VM or container. Example LXD/LXC [guide and specs](https://scubamuc.github.io/).
+Create your testing environment on a dedicated machine, VM or container. Example LXD/LXC [reference and specs](https://scubamuc.github.io/).
 
 You may want to automate installation for testing, thus maintaining a reproducible environment. No need to do repetitive stuff if you can automate it.
 
