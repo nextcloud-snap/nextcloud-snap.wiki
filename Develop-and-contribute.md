@@ -83,7 +83,7 @@ Whenever someone creates (or pushes an update to) a pull request, a snap is auto
 
 [[images/pr-snap-builder.png]]
 
-## Testing fresh installs
+# Testing fresh installs
 
 You can test out the changes you see in the pull request by installing the snap from that channel:
 
