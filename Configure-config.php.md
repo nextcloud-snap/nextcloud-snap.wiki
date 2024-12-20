@@ -27,7 +27,7 @@ sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php
 
 Set trusted domains (iterating values 0, 1, 2...):
 ```bash
-sudo nextcloud.occ config:system:set trusted_domains 0 --value=cloud.mydomain.xyz
+sudo nextcloud.occ config:system:set trusted_domains 0 --value=cloud.yourdomain.xyz
 ```
 Adding multiple trusted domains manually in `config.php`:
 
@@ -84,7 +84,7 @@ edit `config.php` and add/edit section
     'overwriteprotocol' => 'https',
 ```
 ```
-    'overwritehost' => 'mydomain.com',
+    'overwritehost' => 'cloud.yourdomain.xyz',
 ```
 
 or issue command:
@@ -95,7 +95,7 @@ sudo nextcloud.occ config:system:set overwriteprotocol --value="https"
 ```
 
 ```
-sudo nextcloud.occ config:system:set overwritehost --value="my.domain.com"
+sudo nextcloud.occ config:system:set overwritehost --value="cloud.yourdomain.xyz"
 
 ```
 
