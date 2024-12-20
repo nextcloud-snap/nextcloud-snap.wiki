@@ -39,8 +39,8 @@ and add/edit section
 ```
  'trusted_domains' =>
   array (
-    0 => 'cloud.yourdomain.com',
-    1 => 'cloud.yourotherdomain.com',
+    0 => 'cloud.yourdomain.xyz',
+    1 => 'cloud.yourotherdomain.zxy',
     2 => 'localhost',
     3 => 'nextcloud.local',
   ),
