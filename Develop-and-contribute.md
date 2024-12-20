@@ -73,7 +73,7 @@ When you're satisfied with your tinkering, you can uninstall the Nextcloud snap 
 
     sudo snap remove nextcloud
 
-# Testing pull requests
+# Pull requests
 
 :warning: **Anyone can create a pull request**. Make sure you trust the author and/or the changes made by the author before installing a snap automatically built from the pull request. :warning:
 
@@ -83,9 +83,11 @@ Whenever someone creates (or pushes an update to) a pull request, a snap is auto
 
 [[images/pr-snap-builder.png]]
 
-# Testing fresh installs
+# Testing
 
-You can test out the changes you see in the pull request by installing the snap from that channel:
+## Testing pull requests
+
+You can test the changes you see in the pull request by installing the snap from that channel:
 
     sudo snap install nextcloud --channel=beta/pr-<number>
 or
@@ -93,6 +95,8 @@ or
     sudo snap install nextcloud --channel=latest/beta
 
 ----
+## Testing fresh install
+
 ### Setup testing environment per script (optional)
 
 Create your testing environment on a dedicated machine, VM or container. Example LXD/LXC [reference and specs](https://scubamuc.github.io/).
@@ -168,9 +172,7 @@ Example script:
 exit
 ```
 
-----
-
-# Testing on existing installs
+## Testing on existing installs
 
 It's **not recommended** to test half-baked pull requests on productive instances. Although snap is robust and the revert process stable, don't swap channels on a productive instance. Prefer to stay on stable channel. 
 
