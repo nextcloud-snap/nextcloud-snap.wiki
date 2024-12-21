@@ -206,6 +206,14 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
 
 ### Known incompatible third party apps
 
+#### Duplicate finder app
+
+* [Duplicate Finder](https://github.com/eldertek/duplicatefinder)
+   * Disable **duplicatefinder**: 
+```bash
+sudo nextcloud.occ app:disable duplicatefinder
+```
+
 #### Recognize app
 
 * [Recognize](https://apps.nextcloud.com/apps/recognize)
