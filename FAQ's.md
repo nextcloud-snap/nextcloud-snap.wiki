@@ -6,7 +6,7 @@ Nextcloud snap is designed to be easy to install and simple to maintain. The ide
 
 The Nextcloud snap team packages a stable default upstream Nextcloud, adds some snap magic, tests and releases that snap package. Since the Nextcloud snap team are neither upstream Nextcloud developers nor app developers, they need to ensure that the default Nextcloud snap does what it should. That entails packaging a stable default Nextcloud and testing fresh installs as well as automated updates, so that the Nextcloud snap community has peace of mind.
 
-Sometimes the Nextcloud snap team needs to wait for some Nextcloud issues to be resolved upstream before releasing a stable default Nextcloud snap to the public. Some upstream changes may need more snap magic to ensure that it simply works, which requires careful configuration and testing.
+Sometimes the Nextcloud snap team needs to wait for some Nextcloud issues to be resolved upstream before releasing a stable default Nextcloud snap to the public. Some upstream changes may need more snap magic to ensure that it simply works, which requires careful configuration and testing. This will exclude any non default third party apps! 
 
 ----
 ## **Q: Why should I prefer snap over VM or Docker?**
