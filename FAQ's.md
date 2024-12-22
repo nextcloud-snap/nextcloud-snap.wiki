@@ -4,7 +4,7 @@
 
 Nextcloud snap is designed to be easy to install and simple to maintain. The ideal Nextcloud snap is an "install and forget" Nextcloud instance that works on most architectures and updates itself without needing administrative skills. Combining Nextcloud with snapd makes it a perfect fit for IoT or scalable environments. Snapd is a secure and robust technology which the Nextcloud snap team has embraced.  
 
-The Nextcloud snap team packages a finished stable default upstream Nextcloud, adds some snap magic, tests and releases that snap package. Since the Nextcloud snap team are neither upstream Nextcloud developers nor app developers, they need to ensure that the Nextcloud snap does what it should. That entails packaging a stable default Nextcloud and testing fresh installs as well as automated updates, so that the Nextcloud snap community has peace of mind.
+The Nextcloud snap team packages a finished stable default upstream Nextcloud, adds some snap magic, tests and releases that snap package. Since the Nextcloud snap team are neither upstream Nextcloud developers nor app developers, they need to ensure that the default Nextcloud snap does what it should. That entails packaging a stable default Nextcloud and testing fresh installs as well as automated updates, so that the Nextcloud snap community has peace of mind.
 
 Sometimes the Nextcloud snap team needs to wait for some Nextcloud issues to be resolved upstream before releasing a stable working Nextcloud snap to the public. Some upstream changes may need more snap magic to ensure that it simply works, which requires careful configuration and testing.
 
