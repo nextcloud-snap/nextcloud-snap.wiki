@@ -182,7 +182,6 @@ Disabled:
   - twofactor_nextcloud_notification: 4.0.0
   - twofactor_totp: 12.0.0-dev
   - user_ldap: 1.21.0
-
 ```
 ----
 ## **Q: Nextcloud snap is not working because of **third party app** incompatibility. What can I do?**
