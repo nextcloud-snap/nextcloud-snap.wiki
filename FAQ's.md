@@ -117,70 +117,72 @@ See [**getting help**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Get
 ----
 ## **Q: Recommended apps in the default installation of Nextcloud snap?**
 
-The following list of recommended apps are included and functional in the default Nextcloud snap [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#install-nextcloud-snap). 
+The following list of recommended apps are included and enabled in the default Nextcloud [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#install-nextcloud-snap). 
 
 Note some of the recommended default apps are 3rd party apps, such as `Collabora CODE` and `Nextcloud Office`. Some extra [cofiguration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap) is required.
 
 ```text
 Enabled:
-  - activity:
-  - announcementcenter:
-  - bruteforcesettings: 
-  - calendar: 
-  - circles:
-  - cloud_federation_api: 
-  - comments: 
-  - contacts: 
-  - contactsinteraction: 
-  - dashboard: 
-  - dav: 
-  - external: 
-  - federatedfilesharing:
-  - federation: 
-  - files: 
-  - files_external: 
-  - files_fulltextsearch: 
-  - files_pdfviewer: 
-  - files_reminders: 
-  - files_rightclick: 
-  - files_sharing: 
-  - files_trashbin: 
-  - files_versions: 
-  - firstrunwizard:  
-  - groupfolders: 
-  - guests: 
-  - impersonate: 
-  - logreader: 
-  - lookup_server_connector: 
-  - mail: 
-  - nextcloud_announcements: 
-  - notes: 
-  - notifications: 
-  - oauth2: 
-  - password_policy: 
-  - photos: 
-  - privacy: 
-  - provisioning_api: 
-  - quota_warning: 
-  - recommendations: 
-  - related_resources: 
-  - richdocuments: 
-  - richdocumentscode: 
-  - serverinfo: 
-  - settings: 
-  - sharebymail:
-  - spreed: 
-  - support: 
-  - survey_client: 
-  - suspicious_login: 
-  - systemtags: 
-  - text: 
-  - theming: 
-  - twofactor_backupcodes: 
-  - user_status: 
-  - viewer: 
-  - weather_status: 
-  - workflowengine: 
+  - activity: 3.0.0
+  - app_api: 4.0.3
+  - bruteforcesettings: 3.0.0
+  - calendar: 5.0.8
+  - circles: 30.0.0
+  - cloud_federation_api: 1.13.0
+  - comments: 1.20.1
+  - contacts: 6.1.1
+  - contactsinteraction: 1.11.0
+  - dashboard: 7.10.0
+  - dav: 1.31.1
+  - federatedfilesharing: 1.20.0
+  - federation: 1.20.0
+  - files: 2.2.0
+  - files_downloadlimit: 3.0.0
+  - files_pdfviewer: 3.0.0
+  - files_reminders: 1.3.0
+  - files_sharing: 1.22.0
+  - files_trashbin: 1.20.1
+  - files_versions: 1.23.0
+  - firstrunwizard: 3.0.0
+  - logreader: 3.0.0
+  - lookup_server_connector: 1.18.0
+  - mail: 4.1.0
+  - nextcloud_announcements: 2.0.0
+  - notes: 4.11.0
+  - notifications: 3.0.0
+  - oauth2: 1.18.1
+  - password_policy: 2.0.0
+  - photos: 3.0.2
+  - privacy: 2.0.0
+  - provisioning_api: 1.20.0
+  - recommendations: 3.0.0
+  - related_resources: 1.5.0
+  - richdocuments: 8.5.3
+  - richdocumentscode: 24.4.1002
+  - serverinfo: 2.0.0
+  - settings: 1.13.0
+  - sharebymail: 1.20.0
+  - spreed: 20.1.1
+  - support: 2.0.0
+  - survey_client: 2.0.0
+  - systemtags: 1.20.0
+  - text: 4.1.0
+  - theming: 2.5.0
+  - twofactor_backupcodes: 1.19.0
+  - user_status: 1.10.0
+  - viewer: 3.0.0
+  - weather_status: 1.10.0
+  - webhook_listeners: 1.1.0-dev
+  - workflowengine: 2.12.0
+Disabled:
+  - admin_audit: 1.20.0
+  - encryption: 2.18.0
+  - files_external: 1.22.0
+  - suspicious_login: 8.0.0
+  - twofactor_nextcloud_notification: 4.0.0
+  - twofactor_totp: 12.0.0-dev
+  - user_ldap: 1.21.0
+
 ```
 ----
 ## **Q: Nextcloud snap is not working because of **third party app** incompatibility. What can I do?**
