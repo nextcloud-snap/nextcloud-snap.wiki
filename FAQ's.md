@@ -146,8 +146,7 @@ Enabled:
   - files_sharing: 
   - files_trashbin: 
   - files_versions: 
-  - firstrunwizard: 
-  - fulltextsearch: 
+  - firstrunwizard:  
   - groupfolders: 
   - guests: 
   - impersonate: 
