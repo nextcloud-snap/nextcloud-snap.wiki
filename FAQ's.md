@@ -34,9 +34,6 @@ Nextcloud snap is designed to update (refresh) automatically by default.
 > Updates can be set to occur on Friday at midnight, or for specific days of the month, such as only the third Monday, or even the last Friday of the month, between 23:00 to 01:00 the next day. They can even be postponed indefinitely, or for a set period of time.
 > When, if, and how often, these updates occur is the job of the snap refresh command.
 
-
-[**You have full control!**](https://snapcraft.io/docs/managing-updates)
-
 ----
 
 ## **Q: Nextcloud snap stopped working after an update. What can I do?**
