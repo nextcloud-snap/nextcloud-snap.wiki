@@ -95,7 +95,11 @@ sudo nextcloud.occ maintenance:repair --include-expensive
 ----
 ## **Q: Incorrect version displayed on [Nextcloud security scan](https://scan.nextcloud.com/)**
 
-If you have previously scanned your domain or subdomain via that scan page, it shows **cached data from previous scan** by default. There is a button called **Trigger Re-Scan** → Try hitting that button, then wait for 10/15 minutes to revisit that scan page to query your domain or subdomain.
+If you have previously scanned your domain or subdomain via that scan page, it shows **cached data from previous scan** by default. There is a button called **Trigger Re-Scan** → Try hitting that button, then wait for 5 minutes to revisit that scan page to query your domain or subdomain.
+
+<p align="center" width="100%">
+    <img width="40%" src="https://github.com/user-attachments/assets/8155f926-bb33-48f1-afda-8410edc96b95" alt="security scan">
+</p>
 
 ----
 ## **Q: My Nextcloud snap stopped working, I have no Backup, where is my data?**
