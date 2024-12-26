@@ -23,7 +23,7 @@ Sometimes the Nextcloud snap team needs to wait for some Nextcloud issues to be 
 
 ----
 
-## **Q: How can I manage automatic updates??**
+## **Q: How can I manage automatic updates?**
 
 Nextcloud snap is designed to update (refresh) automatically by default. 
 
