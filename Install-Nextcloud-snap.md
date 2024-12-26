@@ -6,13 +6,13 @@ Type the following in your terminal:
 ```
 sudo snap install nextcloud
 ```
-By default the latest stable Nextcloud snap release will be installed and it will automatically update to subsequent stable releases, but there are [other releases available as well](https://github.com/nextcloud/nextcloud-snap/wiki/Release-strategy).
+By default the latest stable Nextcloud snap release will be installed and it will automatically update to subsequent stable releases, but there are [other releases available as well](https://github.com/nextcloud/nextcloud-snap/wiki/Release-strategy) and you have full control of [automatic updates](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-automatic-updates).
 
-After installation, Nextcloud will start automatically.  Assuming you and the device on which it was installed are on the same network, you should be able to reach the Nextcloud installation by visiting `<hostname>.local` or the IP address of the instance in your browser. If your hostname is `localhost`  or `localhost.localdomain`, like on an Ubuntu Core device, `nextcloud.local` will be used instead. 
+After installation, Nextcloud will start automatically.  Assuming you and the device on which it was installed are on the same network, you will reach the Nextcloud installation by visiting `<hostname>.local` or the IP address of the instance in your browser. If your hostname is `localhost`  or `localhost.localdomain`, like on an Ubuntu Core device, `nextcloud.local` will be used instead. 
 
 ## First start
 
-Upon visiting the Nextcloud installation for the first time, you will be prompted to enter an admin _username_ and _password_ before Nextcloud is initialised. This may take a while depending on the device.
+Upon visiting the Nextcloud installation for the first time, you will be prompted to enter an admin _username_ and _password_ before Nextcloud is initialised. This may take a while depending on resources and the device.
 
 <p align="center" width="100%">
     <img width="70%" src="https://github.com/user-attachments/assets/91d50e8e-3aa6-418a-b091-d97c9c29079f" alt="first start">
