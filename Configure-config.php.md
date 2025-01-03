@@ -46,7 +46,7 @@ and add/edit section
   ),
 ```
 > [!CAUTION]
-> Be aware that the values for `trusted_domains` must be domain names (see [FQDN](https://en.wikipedia.org/wiki/Fully_qualified_domain_name)). IP addresses are not permitted! See [hosts & FQDN configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-fully-qualified-domain-name).
+> Be aware that the values for `trusted_domains` should be domain names (see [FQDN](https://en.wikipedia.org/wiki/Fully_qualified_domain_name)). IP addresses are not domains! See [hosts & FQDN configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-fully-qualified-domain-name).
 
 ## Setting trusted proxies
 
