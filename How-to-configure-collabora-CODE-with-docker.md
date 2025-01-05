@@ -2,7 +2,7 @@
 
 This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the CODE server.
 
-Install Docker on host. Create a DNS for subdomain like `myoffice.mydomain.tld`. Create a proxy host for port 9980 on reverse proxy pointing to that host and get the domain name encrypted.
+Install Docker on host. Create a DNS for subdomain like `office.mydomain.xyz`. Create a proxy host for **https** on port 9980 on reverse proxy pointing to that host and get the domain name encrypted.
 
 ## Docker Stack:
 
@@ -63,8 +63,18 @@ Each `aliasgroup` represents the allowed "client" domain, which will prevent unr
 Nextcloud Office Statistics and Admin interface:
 
 ```
-https://myoffice.mydomain.tld/browser/dist/admin/admin.html
+https://office.mydomain.xyz/browser/dist/admin/admin.html
 ```
+
+## Reverse proxy manager config example 
+
+Be aware that you are forwarding **https** and **Websockets support** (WSS) only!
+
+![grafik](https://github.com/user-attachments/assets/5dd028ce-bf08-4c7c-8826-8005fce591a8)
+
+Be aware **HSTS** is disabled for your certificate
+
+![grafik](https://github.com/user-attachments/assets/eab4d71c-7848-433a-acd4-7ffaca35a55c)
 
 ----
 
