@@ -97,6 +97,8 @@ or
 ----
 ## Testing fresh install
 
+### [Procedure](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOU.snap--testing-procedure.md)
+
 ### Setup testing environment per script (optional)
 
 Create your testing environment on a dedicated machine, VM or container. Example LXD/LXC [reference and specs](https://scubamuc.github.io/).
