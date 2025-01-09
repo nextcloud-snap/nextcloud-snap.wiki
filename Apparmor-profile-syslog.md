@@ -8,13 +8,14 @@ kernel
 ```
 Apparmor comes with a predefined profiles, but there are also additional upstream Apparmor profiles which may reduce log warnings;
 
-+ `sudo apt install apparmor-profiles-extra`
-
+```
+sudo apt install apparmor-profiles-extra
+```
 However if you're "allergic" to log "spamming" or believe these log entries are causing issues, let Apparmor scan the logs and **audit/correct** the profiles causing those log entries. 
 
 ## Manual Apparmor profile auditing
 
-Special use cases require manual auditing... which is awfully tedious. Apparmor has tools for that which are not installed by default.
+Apparmor has tools for auditing/correcting prifiles which are not installed by default.
 
 + install apparmor utilities on the host `sudo apt install apparmor-utils` 
 + run `sudo aa-logprof` to scan the logs for misbehaving Apparmor profiles and correcting these
