@@ -11,9 +11,13 @@ Apparmor comes with a predefined profiles, but there are also additional upstrea
 ```
 sudo apt install apparmor-profiles-extra
 ```
+
+## Apparmor profile auditing
+
 However if you're "allergic" to log "spamming" or believe these log entries are causing issues, let Apparmor scan the logs and **audit/correct** the profiles causing those log entries. 
 
-## Manual Apparmor profile auditing
+> [!CAUTION]
+> This procedure is not required and should only be done if your Nextcloud snap host is secured within a container (LXD/LXC) or vm.
 
 Apparmor has tools for auditing/correcting profiles which are not installed by default.
 
