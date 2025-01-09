@@ -1,4 +1,4 @@
-#Apparmor profile syslog entries
+# Apparmor profile syslog entries
 
 see [apparmor](https://ubuntu.com/server/docs/apparmor):
 
