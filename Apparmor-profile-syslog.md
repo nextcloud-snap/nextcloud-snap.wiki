@@ -15,7 +15,7 @@ However if you're "allergic" to log "spamming" or believe these log entries are 
 
 ## Manual Apparmor profile auditing
 
-Apparmor has tools for auditing/correcting prifiles which are not installed by default.
+Apparmor has tools for auditing/correcting profiles which are not installed by default.
 
 + install apparmor utilities on the host `sudo apt install apparmor-utils` 
 + run `sudo aa-logprof` to scan the logs for misbehaving Apparmor profiles and correcting these
