@@ -20,7 +20,7 @@ Apparmor has tools for auditing/correcting profiles which are not installed by d
 + install apparmor utilities on the host `sudo apt install apparmor-utils` 
 + run `sudo aa-logprof` to scan the logs for misbehaving Apparmor profiles and correcting these
 
-You'll be presented with a list of misbehaving Apparmour profiles which can be audited/corrected by the Apparmor-log-profiler.
+You'll be presented with a list of misbehaving Apparmor profiles which can be audited/corrected by the Apparmor-log-profiler.
 
 Documentation:
 + https://help.ubuntu.com/community/AppArmor
