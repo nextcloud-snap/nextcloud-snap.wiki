@@ -173,6 +173,8 @@ Example script:
 
 exit
 ```
+### Example test result
+![grafik](https://github.com/user-attachments/assets/5ba2d439-0c83-4215-8927-fe6c1cfe40d1)
 
 ## Testing on existing installs
 
