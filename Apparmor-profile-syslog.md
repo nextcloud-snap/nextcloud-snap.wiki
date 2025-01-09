@@ -13,3 +13,7 @@ Documentation:
 
 + https://help.ubuntu.com/community/AppArmor
 + https://ubuntu.com/server/docs/apparmor
+
+Discussion:
+
++ https://github.com/nextcloud-snap/nextcloud-snap/issues/2971
