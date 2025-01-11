@@ -393,6 +393,23 @@ sudo nextcloud.occ config:system:set maintenance_window_start --value="1"
 ```
 ----
 
+## **Q: My Logs are showing recurring Apparmor profile audit warnings, what does it mean?
+
+In some cases **apparmor="DENIED"** `syslog` warnings are "complaining" about failing Apparmor profile audits. These warnings are nothing to worry about since the snap is doing exactly what it should and **confining** the snap! The warning means, that automated Apparmor audits are failing because the request is being denied due to snap confinement. Not being able to audit those profiles should have no effect on the Nextcloud snap.
+
+```
+audit: type=1400 audit(1732273383.121:15114): apparmor="DENIED" operation="example" namespace="root//lxd-NEXTCLOUD_<var-snap-lxd-common-lxd>" profile="snap.nextcloud.nextcloud-cron" pid=2057758 comm="ps" requested_mask="read" denied_mask="read" peer="unconfined"
+kernel
+```
+Apparmor comes with a predefined profiles, but there are also additional upstream Apparmor profiles which may reduce log warnings;
+
+```
+sudo apt install apparmor-profiles-extra
+```
+see also [Apparmor profile auditing](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Apparmor-profile-syslog#apparmor-profile-auditing)
+
+----
+
 ## **Q: What is Snap confinement?**
 
 [Snap confinement](https://snapcraft.io/docs/snap-confinement) is a **snap security feature on Ubuntu**. This is the reason [Nextcloud snap is not supported on non-**Ubuntu** distributions](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro). So unless you allow the Nextcloud snap to access [removable media](https://github.com/nextcloud-snap/nextcloud-snap#removable-media) in `/mnt` or `/media` you will not be able to access any other directory outside of the confinement on Ubuntu.
