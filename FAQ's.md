@@ -393,7 +393,7 @@ sudo nextcloud.occ config:system:set maintenance_window_start --value="1"
 ```
 ----
 
-## **Q: My Logs are showing recurring Apparmor profile audit warnings, what does it mean?
+## **Q: My Logs are showing recurring Apparmor profile audit warnings, what does it mean?**
 
 In some cases **apparmor="DENIED"** `syslog` warnings are "complaining" about failing Apparmor profile audits. These warnings are nothing to worry about since the snap is doing exactly what it should and **confining** the snap! The warning means, that automated Apparmor audits are failing because the request is being denied due to snap confinement. Not being able to audit those profiles should have no effect on the Nextcloud snap.
 
