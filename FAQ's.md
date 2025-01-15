@@ -117,6 +117,8 @@ See [**getting help**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Get
 > [!TIP]
 > Depending on the type of failure, there is a good chance of recovering your raw data. By default all the stuff you care about is in the `/var/snap/nextcloud` directory. So just copy the entire directory to another drive (or machine). In the worst case you lose your database, but at least you'll preserve your raw data. Your raw data can be found in `/var/snap/nextcloud/common/nextcloud/data` if you haven't changed your data directory.
 
+See [what to do if an update breaks my Nextcloud](https://github.com/nextcloud-snap/nextcloud-snap/wiki/What-do-I-do-if-an-update-breaks-Nextcloud%3F)
+
 ----
 ## **Q: Recommended default apps in the default snap installation of Nextcloud?**
 
