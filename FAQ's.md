@@ -277,7 +277,7 @@ See [Improve upload performance](https://github.com/nextcloud-snap/nextcloud-sna
 
 See [Configure CODE & Nextcloud office](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
 
-or set up an alternative, see [how to install and configure Collabora CODE server for Nextcloud snap with docker](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-collabora-CODE-with-docker) and [how to install and configure Collabora CODE on a separate server for Nextcloud Snap](https://github.com/yannicklescure/wiki-md/blob/main/nextcloud/install-configure-collabora-online-nextcloud-snap-server.md)
+or set up an alternative, see [how to install and configure Collabora CODE server for Nextcloud snap with docker](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-collabora-CODE-with-docker) and [how to install and configure Collabora CODE on a separate server for Nextcloud snap](https://github.com/yannicklescure/wiki-md/blob/main/nextcloud/install-configure-collabora-online-nextcloud-snap-server.md)
 
 ----
 ## **Q: Lets Encrypt failed after entering incorrect data. What can I do?**
