@@ -413,7 +413,7 @@ Apparmor comes with a predefined profiles, but there are also additional upstrea
 ```
 sudo apt install apparmor-profiles-extra
 ```
-see also [Apparmor profile auditing](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Apparmor-profile-syslog#apparmor-profile-auditing)
+see [Apparmor profile auditing](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Apparmor-profile-syslog#apparmor-profile-auditing)
 
 ----
 
