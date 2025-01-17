@@ -63,13 +63,7 @@ services:
       - TALK_PORT=3478
       - INTERNAL_SECRET=8d26099c0669f62bf9aa80bff... #this must be a long password
     restart: unless-stopped
-    read_only: true
-    tmpfs:
-      - /var/log/supervisord
-      - /var/run/supervisord
-      - /opt/eturnal/run
-      - /conf
-      - /tmp
+
 ```
 ## Example Nextcloud TURN configuration
 
