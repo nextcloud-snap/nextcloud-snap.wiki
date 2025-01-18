@@ -66,7 +66,7 @@ sudo snap set $SNAPNAME $SERVICE.$SETTING=xxx
 Example:
 
 ```bash
-sudo snap set nextcloud nextcloud.cron-interval=10
+sudo snap set nextcloud nextcloud.cron-interval=5m
 ```
 
 ---
