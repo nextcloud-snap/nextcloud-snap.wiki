@@ -46,7 +46,8 @@ This example will require [Docker](https://www.docker.com/) and a [Reverse proxy
 >```bash
 >openssl rand -hex 32
 >```
-## create docker stack
+
+## create & run docker stack
 
 ```
 name: 'hpb'
