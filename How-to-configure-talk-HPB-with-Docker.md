@@ -28,12 +28,14 @@ This example will require [Docker](https://www.docker.com/) and a [Reverse proxy
 >
 >1. TURN_SECRET
 >
+> * issue command in host shell
 >```bash
 >openssl rand -hex 32
 >```
 >
 >2. SIGNALING_SECRET  
 >
+> * issue command in host shell
 >```bash
 >openssl rand -hex 32
 >```
