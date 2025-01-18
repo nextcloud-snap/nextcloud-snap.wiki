@@ -62,11 +62,11 @@ services:
     environment:
       - NC_DOMAIN=cloud.yourdomain.tld
       - TALK_HOST=mysignal.mydomain.tld
-      - TURN_SECRET=78f11b6e0f6a6cabd4d402872fe... #this must be a long password
-      - SIGNALING_SECRET=d32a2258992a2abf3650cbdbceef... #this must be a long password
+      - TURN_SECRET=78f11b6e0f6a6cabd4d402872fe... #this must be a long secretpasswordkey
+      - SIGNALING_SECRET=d32a2258992a2abf3650cbdbceef... #this must be a long secretpasswordkey
       - TZ=Europe/Berlin
       - TALK_PORT=3478
-      - INTERNAL_SECRET=8d26099c0669f62bf9aa80bff... #this must be a long password
+      - INTERNAL_SECRET=8d26099c0669f62bf9aa80bff... #this must be a long secretpasswordkey
     restart: unless-stopped
 
 ```
