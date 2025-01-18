@@ -1,7 +1,7 @@
 # Nextcloud snap how to's
 
 > [!IMPORTANT]
-> **Below users how to's are not supported by the Nextcloud snap team!**
+> **Below how to's are as-is and not supported by the Nextcloud snap team!**
 >   
 
 * [How to configure Talk:HPB (Talk **H**igh **P**erformance **B**ackend) for Nextcloud snap with docker](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-talk-HPB-with-Docker)
