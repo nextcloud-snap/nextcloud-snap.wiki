@@ -1,5 +1,10 @@
 # High Performance Backend for Talk in Nextcloud snap with Docker
 
+Thanks to the folks at [Nextcloud AIO](https://github.com/nextcloud/all-in-one) and their fantastic work, this example setup uses their docker image which includes all the necessary parts for the Talk:HPB but excludes recording. The Talk container can be found in the [Nextcloud AIO repository](https://github.com/nextcloud/all-in-one/blob/main/Containers/talk/Dockerfile).
+
+> [!NOTE]
+>**Be aware, this how to is as-is and is not supported by the Nextcloud snap team!**
+
 ## Talk:HPB
 
 This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the signalling server, forwarding and encrypting HTTP port 8181 to `https://mysignal.mydomain.tld`
