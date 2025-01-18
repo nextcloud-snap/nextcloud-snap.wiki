@@ -10,7 +10,7 @@ Thanks to the folks at [Nextcloud AIO](https://github.com/nextcloud/all-in-one) 
 This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the signalling server, forwarding and encrypting HTTP port 8181 to `https://mysignal.mydomain.tld`
 
 * set reverse proxy to forward (http & WSS `Websockets support`) of endpoint ip:8181 to signal domain `https://mysignal.mydomain.tld`
-* allow inbound bypass (on router/FW) for TURN on port 3478 (your.domain.tld:3478)  
+* allow inbound bypass (on router/FW) for TURN on port 3478 (yourdomain.tld:3478)  
    - no encryption necessary for TURN as this will be handled by encrypted Nextcloud snap
 
 > [!TIP]
