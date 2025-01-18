@@ -1,5 +1,8 @@
 # How to configure collabora CODE with docker for Nextcloud snap
 
+> [!NOTE]
+>**Be aware, this how to is as-is and is not supported by the Nextcloud snap team!**
+
 This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the CODE server.
 
 Install Docker on host. Create a DNS for subdomain like `office.mydomain.xyz`. Create a proxy host for **https** on port 9980 on reverse proxy pointing to that host and get the domain name encrypted.
