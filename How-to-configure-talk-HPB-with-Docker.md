@@ -81,8 +81,31 @@ services:
 
 ![grafik](https://github.com/user-attachments/assets/c657a323-2b9b-48a7-8a5d-6ccb66fa8703)
 
+----
+
 ## Example NGINX proxy manager:
 
 ![grafik](https://github.com/user-attachments/assets/b4f55ad6-bfe9-4fde-8a9a-68b0320a73cc)
+
+----
+
+## Example Apache reverse proxy configuration
+
+for Websocket Upgrade (2.4.47 and later) in Apache Version
+
+set
+```
+ProxyPass / http://192.168.2.15:8181/ upgrade=websocket
+```
+
+and:
+```
+RequestHeader set X-Forwarded-Proto expr=%{REQUEST_SCHEME}
+RequestHeader set X-Real-IP expr=%{REMOTE_ADDR}
+```
+as mentioned [strukturag/nextcloud-spreed-signaling: Standalone signaling server for Nextcloud Talk.](https://github.com/strukturag/nextcloud-spreed-signaling#setup-of-frontend-webserver)
+
+or [mod_proxy_wstunnel - Apache HTTP Server Version 2.4](https://httpd.apache.org/docs/2.4/mod/mod_proxy_wstunnel.html) and [mod_proxy - Apache HTTP Server Version 2.4](https://httpd.apache.org/docs/2.4/mod/mod_proxy.html#protoupgrade)
+
 
 
