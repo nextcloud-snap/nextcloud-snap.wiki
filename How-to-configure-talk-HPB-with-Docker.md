@@ -91,7 +91,7 @@ services:
 
 ## Example Apache reverse proxy configuration
 
-for Websocket Upgrade (2.4.47 and later) in Apache Version
+for websocket upgrade (2.4.47 and later) in apache version
 
 set
 ```
