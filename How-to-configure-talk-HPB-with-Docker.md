@@ -1,6 +1,6 @@
 # High Performance Backend for Talk in Nextcloud snap with Docker
 
-Thanks to the folks at [Nextcloud AIO](https://github.com/nextcloud/all-in-one) and their fantastic work, this example setup uses their image which includes all the necessary parts (eturnal, janus and spreed) for the Talk:HPB but excludes recording. The Talk dockerfile can be found in the [Nextcloud AIO repository](https://github.com/nextcloud/all-in-one/blob/main/Containers/talk/Dockerfile).
+Thanks to the folks at [Nextcloud AIO](https://github.com/nextcloud/all-in-one) and their fantastic work, this example setup uses their image which includes all the necessary parts (eturnal, janus and spreed) for the Talk:HPB but excludes recording. The dockerfile can be found in the [Nextcloud AIO repository](https://github.com/nextcloud/all-in-one/blob/main/Containers/talk/Dockerfile).
 
 > [!NOTE]
 >**Be aware, this how to is as-is and is not supported by the Nextcloud snap team!**
