@@ -13,7 +13,7 @@
 * [How to backup and restore your Nextcloud snap with CLI-tools](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-backup-your-instance)
 * [How to backup, restore and migrate Nextcloud snap with snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
 * [How to enable video previews for Nextcloud snap](https://github.com/yannicklescure/wiki-md/blob/main/nextcloud/enable-video-previews-for-nextcloud-snap.md)
-* [How to database and files maintenance](https://github.com/nextcloud-snap/nextcloud-snap/wiki/database%E2%80%90apps%E2%80%90files%E2%80%90maintenance)
+* [How to cleanup database and files maintenance](https://github.com/nextcloud-snap/nextcloud-snap/wiki/database%E2%80%90apps%E2%80%90files%E2%80%90maintenance)
 
 # Users wiki docs and how-to's
 
