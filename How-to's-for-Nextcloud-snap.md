@@ -8,7 +8,7 @@
 * [How to configure Files:HPB (Files **H**igh **P**erformance **B**ackend) for Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-HPB-client-push-for-Nextcloud-snap)
 * [How to install and configure Collabora CODE server for Nextcloud snap with docker](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-collabora-CODE-with-docker)
 * [How to install and configure Collabora CODE on a separate server for Nextcloud snap](https://github.com/yannicklescure/wiki-md/blob/main/nextcloud/install-configure-collabora-online-nextcloud-snap-server.md)
-* [How to install FreshRSS in Nextcloud snap with docker](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--howto-freshrss-news.md)
+* [How to install FreshRSS news aggregation in Nextcloud snap with docker](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--howto-freshrss-news.md)
 * [How to add network (SAMBA, NFS, SSHFS) shares to Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-add-samba-shares-and-local-shares)
 * [How to backup and restore your Nextcloud snap with CLI-tools](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-backup-your-instance)
 * [How to backup, restore and migrate Nextcloud snap with snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
