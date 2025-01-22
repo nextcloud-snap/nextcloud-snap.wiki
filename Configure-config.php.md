@@ -122,6 +122,7 @@ or issue command on host:
 
     sudo nextcloud.occ config:system:set default_phone_region --value="US"
 
+
 ## Setting default language
 [country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience)
 
@@ -160,6 +161,12 @@ or issue command on host:
     sudo nextcloud.occ config:system:set defaultapp --value="<appname>"
 
 example: `sudo nextcloud.occ config:system:set defaultapp --value="mail"`
+
+or
+
+<p align="centre" width="100%">
+    <img width="25%" src="https://github.com/user-attachments/assets/7ce6a2b4-02b5-4b79-b899-70ca84d3e380" alt="landing app">
+</p>
 
 
 
