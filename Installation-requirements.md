@@ -8,7 +8,7 @@ Nextcloud snap is designed to be easy to install and simple to maintain. The ide
 Before getting started be aware of what you expect from your Nextcloud instance and what system requirements have to be met to fulfil your needs. There are various aspects you might consider;
 + number of users
 + storage & space requirements
-+ power consuption & efficiency
++ power consumption & efficiency
 + network & connectivity
 + backup & redundancy
 + etc. ...
