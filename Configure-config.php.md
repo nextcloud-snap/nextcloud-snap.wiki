@@ -1,5 +1,5 @@
 
-Some Nextcloud snap settings may need to be done directly in the `config.php` configuration file. Whilst the default configurations are mostly fine, it may be necessary to fine tune Nextcloud snap.
+Some Nextcloud snap settings may need to be done directly in the `config.php` configuration file. While the default configurations are mostly fine, it may be necessary to fine tune Nextcloud snap.
 
 > [!TIP]
 > **Nextcloud documentation**
