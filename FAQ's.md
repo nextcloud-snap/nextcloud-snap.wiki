@@ -291,7 +291,7 @@ You may run into a `... permission error` because only root may overwrite the da
 
 Simply switch user to root `sudo -i` and try entering the correct data as root `# nextcloud.enable-https lets-encrypt`. 
 
-If that doesn't work, you'll need to [start from scratch](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)#change-lets-encrypt-domain----lets-encrypt-from-scratch). 
+If that doesn't work, you'll need to [encrypt from scratch](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS)#change-lets-encrypt-domain----lets-encrypt-from-scratch). 
 
 ----
 ## **Q: Nextcloud snap is in **maintenance mode**. What can I do?**
