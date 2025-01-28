@@ -11,7 +11,7 @@ Some Nextcloud snap settings may need to be done directly in the `config.php` co
 The configuration file can be edited manually. 
 
 > [!IMPORTANT]
-> Take good care to preserve the syntax and special characters, as incorrect formatting or misplaced characters and spaces may render your Nextcloud unusable. So be sure to **backup** the original `config.php` file **before editing**.
+> Take care to preserve the syntax and special characters, as incorrect formatting or misplaced characters and spaces may render your Nextcloud unusable. So be sure to **backup** the original `config.php` file **before editing**.
 
 * **Backup** `config.php`
 ```
