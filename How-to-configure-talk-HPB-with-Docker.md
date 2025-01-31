@@ -1,10 +1,9 @@
 # Talk:HPB
-
-A **H**igh **P**erformance **B**ackend (HPB) reqires three services working hand in hand; 
+A High Performance Backend (HPB) requires a signalling service and consists of three components working hand in hand;
 
 1.  STUN service which is part of TURN for discovering device IP's behind NAT or simple single service like `stun.nextcloud.com:443`
 2.  TURN service like "coturn" or "eturnal" for discovering and connecting NATed external IP's and controlling WebRTC streams
-3.  signalling service like "janus" or "spreed" required for calls and conversations with multiple participants. Without it, all participants have to upload their own video individually for each other participant, which will most likely cause connectivity issues and a high load on participating devices.
+3.  Signalling service like "janus" required for calls and conversations with multiple participants. Without it, all participants have to upload their own video individually for each other participant, which will most likely cause connectivity issues and a high load on participating devices.
 
 # High Performance Backend for Talk in Nextcloud snap with Docker
 
