@@ -1,7 +1,9 @@
-# How to configure collabora CODE with docker for Nextcloud snap
+# How to configure Collabora CODE with docker for Nextcloud snap
 
 > [!NOTE]
 >**Be aware, this how to is as-is and is not supported by the Nextcloud snap team!**
+
+Thanks to the folks at [Nextcloud AIO](https://github.com/nextcloud/all-in-one) and their fantastic work, this example setup uses their image for Collabora CODE with docker. The dockerfile can be found in the [Nextcloud AIO repository](https://github.com/nextcloud/all-in-one/blob/main/Containers/talk/Dockerfile).
 
 This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the CODE server.
 
@@ -14,8 +16,8 @@ name: 'code'
 
 services:
   collabora:
-    image: collabora/code
-    container_name: collabora
+    image: nextcloud/aio-collabora:latest
+    container_name: aio-collabora
     environment:
       - domain=cloud.mydomain.tld  # Replace with your actual domain # disable when using aliasgroups
       # - aliasgroup1=https://cloud.mydomain.tld:443,https://cloud\\.mydomain\\.tld:443 # enable for aliasgroup1
