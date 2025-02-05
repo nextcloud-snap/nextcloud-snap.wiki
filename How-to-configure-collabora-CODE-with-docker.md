@@ -34,7 +34,7 @@ services:
 > [!TIP]
 > `extra_params=--o:ssl.enable=true` enabling ssl in coolsweed/collabora and forwarding **https** in reverse proxy seems the only successful combination
 >
-> `- aliasgroup` iterating 1,2,3 for multiple domains IMPORTANT: keep `\\`
+> `- aliasgroup` iterating 1,2,3 for multiple domains. IMPORTANT: be aware of formatting conventions using `\\` as separator before `.`
 >
 > `- dictionaries` add dictionaries comma seperated `en_US,en_GB,de_DE` etc.
 >
@@ -46,14 +46,7 @@ services:
 
 Each `aliasgroup` represents the allowed "client" domain, which will prevent unregistered clients from accessing the CODE server. Thus using aliasgroups resolves the issue of allowed WOPI client IP's.
 
-> [!TIP]
-> disable the `- domain=` environment (by commenting `#`) when using `- aliasgroup=`, 
-> enable `- aliasgroup` by uncommenting `#`
->
-> be aware of the domain formatting conventions when defining WOPI clients using `\\` as separator before `.`
-
 ```
-# - domain=cloud.mydomain.tld  # Replace with your actual domain # disable when using aliasgroups
 - aliasgroup1=https://cloud.mydomain.tld:443,https://cloud\\.mydomain\\.tld:443
 - aliasgroup2=https://cloud.otherdomain.tld:443,https://cloud\\.otherdomain\\.tld:443
 - aliasgroup3=https://cloud.somedomain.tld:443,https://cloud\\.somedomain\\.tld:443
