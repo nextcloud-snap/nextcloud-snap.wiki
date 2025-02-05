@@ -31,7 +31,7 @@ services:
     restart: always
 ```
 > [!TIP]
-> `extra_params=--o:ssl.enable=true` for coolsweed/collabora ssl and forwarding https in reverse proxy seems the only successful combination.
+> `extra_params=--o:ssl.enable=true` for coolsweed/collabora ssl and forwarding **https** in reverse proxy seems the only successful combination.
 >
 > `- aliasgroup` iterating 1,2,3 for multiple domains IMPORTANT: keep `\\`
 >
