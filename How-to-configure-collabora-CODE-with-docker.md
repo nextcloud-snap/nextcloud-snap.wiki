@@ -16,11 +16,10 @@ name: 'code'
 
 services:
   collabora:
-    image: nextcloud/aio-collabora:latest
-    container_name: aio-collabora
+    image: collabora/code:latest
+    container_name: collabora
     environment:
-      - domain=cloud.mydomain.tld  # Replace with your actual domain # disable when using aliasgroups
-      # - aliasgroup1=https://cloud.mydomain.tld:443,https://cloud\\.mydomain\\.tld:443 # enable for aliasgroup1
+      - aliasgroup1=https://cloud.mydomain.tld:443,https://cloud\\.mydomain\\.tld:443 # enable for aliasgroup1
       # - aliasgroup2=https://cloud.otherdomain.tld:443,https://cloud\\.otherdomain\\.tld:443 # enable for aliasgroup2
       # - aliasgroup3=https://cloud.somedomain.tld:443,https://cloud\\.somedomain\\.tld:443 # enable for aliasgroup3
       - username=admin
@@ -32,7 +31,7 @@ services:
     restart: always
 ```
 > [!TIP]
-> `- domain` automatic for first/single domain
+> `extra_params=--o:ssl.enable=true` for coolsweed/collabora ssl and forwarding https in reverse proxy seems the only successful combination.
 >
 > `- aliasgroup` iterating 1,2,3 for multiple domains IMPORTANT: keep `\\`
 >
