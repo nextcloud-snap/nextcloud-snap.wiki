@@ -37,7 +37,7 @@ services:
 >
 > `- dictionaries` add dictionaries comma seperated `en_US,en_GB,de_DE` etc.
 >
-> WOPI is not necessary when defining aliasgroups
+> WOPI is not necessary when defining aliasgroups as allowed hosts
 >
 
 
