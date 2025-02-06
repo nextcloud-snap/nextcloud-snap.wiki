@@ -76,8 +76,11 @@ there are several options available:
 ```
 https://office.mydomain.xyz/browser/dist/admin/admin.html
 ```
+## Reverse proxy
 
-## Reverse proxy manager config example 
+* [Proxy settings](https://sdk.collaboraonline.com/docs/installation/Proxy_settings.html)
+
+### Reverse proxy manager config example 
 
 Be aware that you are forwarding **http** and **Websockets support** (WSS) only!
 
