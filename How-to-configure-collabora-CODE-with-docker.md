@@ -25,7 +25,7 @@ services:
       # - aliasgroup3=https://cloud.somedomain.tld:443,https://cloud\\.somedomain\\.tld:443 # enable for aliasgroup3
       - username=admin
       - password=********         # Replace with a strong password
-      - extra_params=--o:ssl.enable=true
+      - extra_params=--o:ssl.enable=false --o:ssl.termination=true
       - dictionaries=en_US,de_DE
     ports:
       - "9980:9980"
