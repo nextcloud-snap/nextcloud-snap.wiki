@@ -8,7 +8,7 @@
 
 This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the CODE server.
 
-Install Docker on host. Create a DNS for subdomain like `office.mydomain.xyz`. Create a proxy host for **https** on port 9980 on reverse proxy pointing to that host and get the domain name encrypted.
+Install Docker on host. Create a DNS for subdomain like `office.mydomain.xyz`. Create a proxy host for **http** on port 9980 on reverse proxy pointing to that host and get the domain name encrypted.
 
 ## Docker Stack:
 
@@ -32,7 +32,7 @@ services:
     restart: always
 ```
 > [!TIP]
-> `extra_params=--o:ssl.enable=true` enabling ssl in coolsweed/collabora and forwarding **https** in reverse proxy seems the only successful combination
+> `- extra_params=--o:ssl.enable=false --o:ssl.termination=true` disabling ssl in coolsweed/collabora and forwarding **http** in reverse proxy.
 >
 > `- aliasgroup` iterating 1,2,3 for multiple domains. IMPORTANT: be aware of formatting conventions using `\\` as separator before `.`
 >
@@ -66,7 +66,7 @@ https://office.mydomain.xyz/browser/dist/admin/admin.html
 
 ## Reverse proxy manager config example 
 
-Be aware that you are forwarding **https** and **Websockets support** (WSS) only!
+Be aware that you are forwarding **http** and **Websockets support** (WSS) only!
 
 ![grafik](https://github.com/user-attachments/assets/5dd028ce-bf08-4c7c-8826-8005fce591a8)
 
