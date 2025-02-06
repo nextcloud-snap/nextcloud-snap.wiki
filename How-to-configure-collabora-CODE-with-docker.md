@@ -68,7 +68,7 @@ there are several options available:
 ## Dictionaries
 
 ```
-‘- dictionaries=en_GB,en_US,de_DE’
+- dictionaries=en_GB,en_US,de_DE
 ```
 
 Nextcloud Office Statistics and Admin interface:
