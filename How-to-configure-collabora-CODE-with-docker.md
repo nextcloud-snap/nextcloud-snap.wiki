@@ -70,10 +70,6 @@ Be aware that you are forwarding **http** and **Websockets support** (WSS) only!
 
 ![grafik](https://github.com/user-attachments/assets/9c891779-dc78-4f9f-ab1f-d5bd3a762d29)
 
-Be aware **HSTS** is disabled for your certificate
-
-![grafik](https://github.com/user-attachments/assets/eab4d71c-7848-433a-acd4-7ffaca35a55c)
-
 ----
 
 ## How to install and configure Collabora Online on a separate server for Nextcloud Snap
