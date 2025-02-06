@@ -71,7 +71,7 @@ there are several options available:
 - dictionaries=en_GB,en_US,de_DE
 ```
 
-Nextcloud Office Statistics and Admin interface:
+## Nextcloud Office Statistics and Admin interface:
 
 ```
 https://office.mydomain.xyz/browser/dist/admin/admin.html
