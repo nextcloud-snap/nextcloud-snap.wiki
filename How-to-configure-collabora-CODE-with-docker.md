@@ -32,7 +32,7 @@ services:
     restart: always
 ```
 > [!TIP]
-> `- extra_params=--o:ssl.enable=false --o:ssl.termination=true` disabling ssl in coolsweed/collabora and forwarding **http** in reverse proxy.
+> `- extra_params=--o:ssl.enable=false --o:ssl.termination=true` disabling ssl in coolsweed/collabora and forwarding **http** in reverse proxy handling ssl termination.
 >
 > `- aliasgroup` iterating 1,2,3 for multiple domains. IMPORTANT: be aware of formatting conventions using `\\` as separator before `.`
 >
