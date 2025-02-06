@@ -8,7 +8,7 @@
 
 This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the CODE server.
 
-Install Docker on host. Create a DNS for subdomain like `office.mydomain.xyz`. Create a proxy host for **http** on port 9980 on reverse proxy pointing to that host and get the domain name encrypted.
+Install Docker on host. Create a DNS for subdomain like `office.mydomain.tld`. Create a proxy host for **http** on port 9980 on reverse proxy pointing to that host and get the domain name encrypted.
 
 ## Docker Stack:
 
