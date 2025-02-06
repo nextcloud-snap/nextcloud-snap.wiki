@@ -25,8 +25,12 @@ services:
       # - aliasgroup3=https://cloud.somedomain.tld:443,https://cloud\\.somedomain\\.tld:443 # enable for aliasgroup3
       - username=admin
       - password=********         # Replace with a strong password
-      - extra_params=--o:ssl.enable=false --o:ssl.termination=true
-      - dictionaries=en_US,de_DE
+      - dictionaries=en_GB,en_US,de_DE
+      - extra_params=
+      --o:ssl.enable=false 
+      --o:ssl.termination=true
+      --o:logging.level=warning
+      --o:user_interface.mode=compact
     ports:
       - "9980:9980"
     restart: always
@@ -41,7 +45,6 @@ services:
 > WOPI is not necessary when defining aliasgroups as allowed hosts
 >
 
-
 ## Collabora Docker options (multiple nextcloud clients)
 
 Each `aliasgroup` represents the allowed "client" domain, which will prevent unregistered clients from accessing the CODE server. Thus using aliasgroups resolves the issue of allowed WOPI client IP's.
@@ -50,6 +53,16 @@ Each `aliasgroup` represents the allowed "client" domain, which will prevent unr
 - aliasgroup1=https://cloud.mydomain.tld:443,https://cloud\\.mydomain\\.tld:443
 - aliasgroup2=https://cloud.otherdomain.tld:443,https://cloud\\.otherdomain\\.tld:443
 - aliasgroup3=https://cloud.somedomain.tld:443,https://cloud\\.somedomain\\.tld:443
+```
+## Collabora docker options
+
+there are several options available:
+```
+- extra_params=
+ --o:ssl.enable=false         # disable collabora/coolswd ssl termination
+ --o:ssl.termination=true     # enable reverse proxy ssl termination
+ --o:logging.level=warning    # loglevel
+ --o:user_interface.mode=compact   # web ui view
 ```
 
 ## Dictionaries
