@@ -68,7 +68,7 @@ https://office.mydomain.xyz/browser/dist/admin/admin.html
 
 Be aware that you are forwarding **http** and **Websockets support** (WSS) only!
 
-![grafik](https://github.com/user-attachments/assets/5dd028ce-bf08-4c7c-8826-8005fce591a8)
+![grafik](https://github.com/user-attachments/assets/9c891779-dc78-4f9f-ab1f-d5bd3a762d29)
 
 Be aware **HSTS** is disabled for your certificate
 
