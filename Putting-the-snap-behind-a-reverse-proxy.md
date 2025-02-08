@@ -186,7 +186,7 @@ Be aware that some devices require an additional setting in `config.php` if your
 
 For internet facing Nextcloud snap that handles encryption itself or a pass-through reverse proxy is present it shouldn't be necessary to set `overwriteprotocol` and `overwritehost`. 
 
-edit `config.php` and add skeleton directory path
+edit `config.php` and add overwrite parameters
 ```
     'overwriteprotocol' => 'https',
 ```
