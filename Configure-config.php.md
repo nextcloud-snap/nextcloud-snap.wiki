@@ -271,3 +271,22 @@ or issue command on host:
 ```
 sudo nextcloud.occ config:system:set simpleSignUpLink.shown --value="false"
 ```
+
+## Disable reset password link
+
+  If your user backend does not allow password resets (e.g. when it's a
+  read-only user backend like LDAP), disable password reset link
+
+edit `config.php` and add/edit line in `config.php`
+
+```
+'lost_password_link' => 'disabled',
+
+```
+or issue command on host:
+```
+sudo nextcloud.occ config:system:set lost_password_link --value="disabled"
+```
+you can specify a custom link, where the user is redirected to, when clicking the "reset password" link after a failed login-attempt
+
+  `'lost_password_link' => 'https://example.org/link/to/password/reset',`
