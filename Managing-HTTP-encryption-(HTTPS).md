@@ -70,6 +70,9 @@ sudo journalctl -u snap.nextcloud.renew-certs.service
 
 ## Self signed certificate in Nextcloud snap
 
+> [!IMPORTANT]
+> Generate and use a limited self-signed certificate. This is easier to setup than Let's Encrypt certificates, but will cause warnings in browsers and due to being very basic won't work with some applications.
+
 Enable self signed certificate:
 
 ```
@@ -79,7 +82,7 @@ sudo nextcloud.enable-https self-signed
 ## Custom certificate for Nextcloud snap
 
 > [!IMPORTANT]
-> Generate and use a limited self-signed certificate. This is easier to setup than Let's Encrypt certificates, but will cause warnings in browsers and due to being very basic won't work with some applications.
+> Generate and use a limited custom certificate. This may cause warnings in browsers and due to being very basic won't work with some applications.
 
 ```
 sudo nextcloud.enable-https custom -h
