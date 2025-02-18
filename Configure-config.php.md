@@ -134,6 +134,7 @@ or issue command on host:
 
     sudo nextcloud.occ config:system:set default_language --value="en"
 
+
 ## Setting default locale
 [country codes](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-experience)
 
@@ -168,6 +169,15 @@ or
     <img width="25%" src="https://github.com/user-attachments/assets/7ce6a2b4-02b5-4b79-b899-70ca84d3e380" alt="landing app">
 </p>
 
+## Setting Talk push notification
+
+edit `config.php` and add/edit line in `config.php`
+```
+'has_internet_connection' => 'true',
+```
+or issue command on host:
+
+    sudo nextcloud.occ config:system:set has_internet_connection --value="true"
 
 
 ## Setting default folder for shares
