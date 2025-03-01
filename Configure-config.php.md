@@ -25,10 +25,6 @@ sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php
 
 ## Setting **trusted domains**
 
-Set trusted domains (iterating values 0, 1, 2...):
-```bash
-sudo nextcloud.occ config:system:set trusted_domains 0 --value=cloud.yourdomain.xyz
-```
 Adding multiple trusted domains manually in `config.php`:
 
 * edit `config.php` 
@@ -45,6 +41,12 @@ and add/edit section
     3 => 'nextcloud.local',
   ),
 ```
+or issue occ command on host (iterating values 0, 1, 2...):
+
+```bash
+sudo nextcloud.occ config:system:set trusted_domains 0 --value=cloud.yourdomain.xyz
+```
+
 > [!CAUTION]
 > Be aware that the values for `trusted_domains` should be domain names (see [FQDN](https://en.wikipedia.org/wiki/Fully_qualified_domain_name)). IP addresses are not domains! See [hosts & FQDN configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap#fqdn-fully-qualified-domain-name).
 
@@ -63,7 +65,7 @@ edit `config.php` and add/edit section
     1 => 'your.other.proxy.ip',
    ),
 ```  
-or issue command on host (iterating values 0, 1, 2...):
+or issue occ command on host (iterating values 0, 1, 2...):
 
     sudo nextcloud.occ config:system:set trusted_proxies 0 --value="your.reverse.proxy.ip"
 
@@ -87,7 +89,7 @@ edit `config.php` and add/edit section
     'overwritehost' => 'cloud.yourdomain.xyz',
 ```
 
-or issue command:
+or issue occ command on host:
 
 ```
 sudo nextcloud.occ config:system:set overwriteprotocol --value="https"
@@ -106,7 +108,7 @@ edit `config.php` and add/edit line in `config.php`
 ```
 'maintenance_window_start' => 1,
 ```
-or issue command on host:
+or issue occ command on host:
 
     sudo nextcloud.occ config:system:set maintenance_window_start --value="1"
 
@@ -118,7 +120,7 @@ edit `config.php` and add/edit line in `config.php`
 ```
 'default_phone_region' => 'US',
 ```
-or issue command on host:
+or issue occ command on host:
 
     sudo nextcloud.occ config:system:set default_phone_region --value="US"
 
@@ -130,7 +132,7 @@ edit `config.php` and add/edit line in `config.php`
 ```
 'default_language' => 'en',
 ```
-or issue command on host:
+or issue occ command on host:
 
     sudo nextcloud.occ config:system:set default_language --value="en"
 
@@ -142,7 +144,7 @@ edit `config.php` and add/edit line in `config.php`
 ```
 'default_locale' => 'en_US',
 ```
-or issue command on host:
+or issue occ command on host:
 
     sudo nextcloud.occ config:system:set default_locale --value="en_US"
 
@@ -157,7 +159,7 @@ edit `config.php` and add/edit line in `config.php`
   'defaultapp' => '<appname>',
 
 ```
-or issue command on host:
+or issue occ command on host:
 
     sudo nextcloud.occ config:system:set defaultapp --value="<appname>"
 
@@ -175,7 +177,7 @@ edit `config.php` and add/edit line in `config.php`
 ```
 'has_internet_connection' => 'true',
 ```
-or issue command on host:
+or issue occ command on host:
 
     sudo nextcloud.occ config:system:set has_internet_connection --value="true"
 
@@ -187,7 +189,7 @@ edit `config.php` and add/edit line in `config.php`
 ```
 'share_folder' => '/SHARE_with_others',
 ```
-or issue command on host:
+or issue occ command on host:
 ```
 sudo nextcloud.occ config:system:set share_folder --value="/SHARE_with_others"
 ```
@@ -199,7 +201,7 @@ edit `config.php` and add/edit line in `config.php`
 ```
 'share_folder' => '/SHARED_with_me',
 ```
-or issue command on host:
+or issue occ command on host:
 ```
 sudo nextcloud.occ config:system:set share_folder --value="/SHARED_with_me"
 ```
@@ -225,7 +227,7 @@ edit `config.php` and add/edit line in `config.php`
 ```
 'trashbin_retention_obligation' => '90, 120',
 ```
-or issue command on host:
+or issue occ command on host:
 ```
 sudo nextcloud.occ config:system:set trashbin_retention_obligation --value="90, 120"
 ```
@@ -264,7 +266,7 @@ edit `config.php` and add skeleton directory path
 'skeletondirectory' => '/var/snap/nextcloud/common/skeleton',
 ```
 
-or issue command on host:
+or issue occ command on host:
 ```
 sudo nextcloud.occ config:system:set skeletondirectory --value="/var/snap/nextcloud/common/skeleton"
 ```
@@ -277,7 +279,7 @@ edit `config.php` and add/edit line in `config.php`
 'simpleSignUpLink.shown' => false,
 
 ```
-or issue command on host:
+or issue occ command on host:
 ```
 sudo nextcloud.occ config:system:set simpleSignUpLink.shown --value="false"
 ```
@@ -293,7 +295,7 @@ edit `config.php` and add/edit line in `config.php`
 'lost_password_link' => 'disabled',
 
 ```
-or issue command on host:
+or issue occ command on host:
 ```
 sudo nextcloud.occ config:system:set lost_password_link --value="disabled"
 ```
