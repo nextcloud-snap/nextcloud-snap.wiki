@@ -270,7 +270,15 @@ or issue occ command on host:
 ```
 sudo nextcloud.occ config:system:set skeletondirectory --value="/var/snap/nextcloud/common/skeleton"
 ```
+## Secure session cookie
 
+```
+  'session.cookie_secure' => 'true',
+```
+or issue command on host:
+```
+sudo nextcloud.occ config:system:set session.cookie_secure --value="true"
+```
 ## Remove signup link
 
 edit `config.php` and add/edit line in `config.php`
