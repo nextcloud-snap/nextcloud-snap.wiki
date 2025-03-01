@@ -106,7 +106,7 @@ Set default maintenance window time 01:00 (1 a.m.)
 
 edit `config.php` and add/edit line in `config.php`
 ```
-'maintenance_window_start' => 1,
+    'maintenance_window_start' => 1,
 ```
 or issue occ command on host:
 
@@ -118,7 +118,7 @@ or issue occ command on host:
 
 edit `config.php` and add/edit line in `config.php`
 ```
-'default_phone_region' => 'US',
+    'default_phone_region' => 'US',
 ```
 or issue occ command on host:
 
@@ -130,7 +130,7 @@ or issue occ command on host:
 
 edit `config.php` and add/edit line in `config.php`
 ```
-'default_language' => 'en',
+    'default_language' => 'en',
 ```
 or issue occ command on host:
 
@@ -142,7 +142,7 @@ or issue occ command on host:
 
 edit `config.php` and add/edit line in `config.php`
 ```
-'default_locale' => 'en_US',
+    'default_locale' => 'en_US',
 ```
 or issue occ command on host:
 
@@ -175,7 +175,7 @@ or
 
 edit `config.php` and add/edit line in `config.php`
 ```
-'has_internet_connection' => 'true',
+    'has_internet_connection' => 'true',
 ```
 or issue occ command on host:
 
@@ -187,7 +187,7 @@ or issue occ command on host:
 edit `config.php` and add/edit line in `config.php`
 
 ```
-'share_folder' => '/SHARE_with_others',
+    'share_folder' => '/SHARE_with_others',
 ```
 or issue occ command on host:
 ```
@@ -199,7 +199,7 @@ sudo nextcloud.occ config:system:set share_folder --value="/SHARE_with_others"
 edit `config.php` and add/edit line in `config.php`
 
 ```
-'share_folder' => '/SHARED_with_me',
+    'share_folder' => '/SHARED_with_me',
 ```
 or issue occ command on host:
 ```
@@ -225,7 +225,7 @@ sudo nextcloud.occ config:system:set share_folder --value="/SHARED_with_me"
 edit `config.php` and add/edit line in `config.php`
 
 ```
-'trashbin_retention_obligation' => '90, 120',
+    'trashbin_retention_obligation' => '90, 120',
 ```
 or issue occ command on host:
 ```
@@ -263,7 +263,7 @@ Add your default files folders here. You may also add group folders here. See [G
 
 edit `config.php` and add skeleton directory path
 ```
-'skeletondirectory' => '/var/snap/nextcloud/common/skeleton',
+    'skeletondirectory' => '/var/snap/nextcloud/common/skeleton',
 ```
 
 or issue occ command on host:
@@ -273,7 +273,7 @@ sudo nextcloud.occ config:system:set skeletondirectory --value="/var/snap/nextcl
 ## Secure session cookie
 
 ```
-  'session.cookie_secure' => 'true',
+    'session.cookie_secure' => 'true',
 ```
 or issue command on host:
 ```
@@ -284,7 +284,7 @@ sudo nextcloud.occ config:system:set session.cookie_secure --value="true"
 edit `config.php` and add/edit line in `config.php`
 
 ```
-'simpleSignUpLink.shown' => false,
+    'simpleSignUpLink.shown' => false,
 
 ```
 or issue occ command on host:
@@ -300,7 +300,7 @@ sudo nextcloud.occ config:system:set simpleSignUpLink.shown --value="false"
 edit `config.php` and add/edit line in `config.php`
 
 ```
-'lost_password_link' => 'disabled',
+    'lost_password_link' => 'disabled',
 
 ```
 or issue occ command on host:
