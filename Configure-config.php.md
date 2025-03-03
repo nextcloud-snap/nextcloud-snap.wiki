@@ -118,11 +118,11 @@ or issue occ command on host:
 
 edit `config.php` and add/edit line in `config.php`
 ```
-    'default_phone_region' => 'US',
+    'default_phone_region' => 'GB',
 ```
 or issue occ command on host:
 
-    sudo nextcloud.occ config:system:set default_phone_region --value="US"
+    sudo nextcloud.occ config:system:set default_phone_region --value="GB"
 
 
 ## Setting default language
@@ -142,11 +142,11 @@ or issue occ command on host:
 
 edit `config.php` and add/edit line in `config.php`
 ```
-    'default_locale' => 'en_US',
+    'default_locale' => 'en_GB',
 ```
 or issue occ command on host:
 
-    sudo nextcloud.occ config:system:set default_locale --value="en_US"
+    sudo nextcloud.occ config:system:set default_locale --value="en_GB"
 
 
 ## Setting default landing app
