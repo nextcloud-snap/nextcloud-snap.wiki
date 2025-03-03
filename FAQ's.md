@@ -55,7 +55,9 @@ With that command, you should be back up and running right at the moment before 
 
 ### "Imagick PHP module is not enabled"
 
-![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/1ac6050f-4371-4a87-ba5c-04ce5e8c7917)
+<p align="center" width="100%">
+    <img width="50%" src="https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/1ac6050f-4371-4a87-ba5c-04ce5e8c7917" alt="imagick warning">
+</p>
 
 This warning is **only** a suggestion. The "theming app" uses Imagick to generate favicons. The theming app works fine without the Imagick PHP module enabled, but this may differ from system to system. 
 
@@ -64,6 +66,19 @@ This warning is **only** a suggestion. The "theming app" uses Imagick to generat
 
 > [!CAUTION]
 > Imagick is a security concern, and as such **isn't enabled on purpose**! You see this warning because the theming app uses Imagick to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
+
+----
+### "No High-performance backend configured" warning:
+
+<p align="center" width="100%">
+    <img width="50%" src="https://github.com/user-attachments/assets/110dbaee-a276-4175-8986-7a78828f91a6" alt="HPB warning">
+</p>
+
+disable setup warning in **Administration settings** --> **Talk** --> _disable warning_
+
+<p align="center" width="100%">
+    <img width="50%" src="https://github.com/user-attachments/assets/f6a7ef55-4223-4a37-8f24-7b1084ac0dac" alt="disable HPB warning">
+</p>
 
 ----
 ## **Q: Add missing indeces warning is displayed, how can I add missing indeces to the database?**
