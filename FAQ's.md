@@ -68,7 +68,7 @@ This warning is **only** a suggestion. The "theming app" uses Imagick to generat
 > Imagick is a security concern, and as such **isn't enabled on purpose**! You see this warning because the theming app uses Imagick to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
 
 ----
-### "No High-performance backend configured" warning:
+### "No High-performance backend configured"
 
 <p align="center" width="100%">
     <img width="50%" src="https://github.com/user-attachments/assets/110dbaee-a276-4175-8986-7a78828f91a6" alt="HPB warning">
