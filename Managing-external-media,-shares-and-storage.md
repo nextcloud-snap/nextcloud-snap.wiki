@@ -14,7 +14,7 @@ sudo snap connect nextcloud:removable-media
 ```
 ----
 
-## How can I connect local or external media?
+## Connect local or external media
 
 See [Connect external media](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap#removable-media)
 
@@ -23,13 +23,29 @@ sudo snap connect nextcloud:removable-media
 ```
 ----
 
-## How can I connect a USB media device?
+## Connect a USB media device
 
 See [Connect USB device](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap#removable-media)
 
 ```bash
 sudo snap connect nextcloud:removable-media
 ```
+
+## Connect a network share
+
+See [Connect network shares](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-add-samba-shares-and-local-shares)
+
+```bash
+sudo snap connect nextcloud:removable-media
+```
+
+## Connect home directory
+
+In a self-hosted environment on **Ubuntu** where **SSH** is available on the local network, yet blocked externally (firewall/router), you can access any **local non-root** directory, such as your home directory by connecting to local server via SFTP using the [external storage app](https://docs.nextcloud.com/server/25/admin_manual/configuration_files/external_storage_configuration_gui.html#enabling-external-storage-support).
+
+<p align="center" width="100%">
+    <img width="50%" src="https://user-images.githubusercontent.com/54933878/218519969-ff6ae69f-1f29-4f2a-b1c7-a5429cebdac1.png" alt="first start">
+</p>
 
 ### Mount directory
 > [!TIP]
