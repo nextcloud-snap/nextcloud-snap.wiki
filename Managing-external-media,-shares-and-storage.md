@@ -1,4 +1,4 @@
-# Managing external media, shares and external storage
+# Managing external media, shares and storage
 
 [Snap confinement](https://snapcraft.io/docs/snap-confinement) is a **security feature** and determines the amount of access an application has to system resources, such as files, the network, peripherals and services. Thus your Nextcloud snap is securely confined from the host system. Unless you specifically allow the Nextcloud snap to access the `/media` or `/mnt` directories on the **host** system, you will not be able to access any other directory outside of the confinement.
 
