@@ -20,7 +20,7 @@
 
 * [**Managing Nextcloud snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap)
 * [**Managing automatic updates**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-automatic-updates)
-* [**Managing external media and storage](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-external-media,-shares-and-external-storage)
+* [**Managing external media and storage**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-external-media,-shares-and-external-storage)
 * [**Managing logs**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs)
 * [**Managing services**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-services)
 * [**Managing cron**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
