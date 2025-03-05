@@ -8,7 +8,7 @@ Due to [Snap confinement](https://snapcraft.io/docs/snap-confinement), adding sa
 The same procedure may be used for samba, NFS, USB-devices and other local shares.
 
 * connect removable media to snap
-* install external storage in Nextcloud snap
+* install external storage app in Nextcloud snap
 * configure share on host
 * mount share directory to `/mnt` or `/media` in `fstab` on host
 * configure external storage app
