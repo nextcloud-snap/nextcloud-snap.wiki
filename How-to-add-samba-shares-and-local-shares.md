@@ -1,11 +1,11 @@
-## Add network and local shares to Nextcloud snap as external-storage
+## Add network and local shares to Nextcloud snap as external storage
 
 ----
 
-Due to [Snap confinement](https://snapcraft.io/docs/snap-confinement), adding samba-shares, network-shares and local-shares such as NAS storage, USB storage and other external storage devices requires careful configuration.
+Due to [Snap confinement](https://snapcraft.io/docs/snap-confinement), adding samba shares, network shares and local shares such as NAS storage, USB storage and other external storage devices requires careful configuration.
 
 ## Procedure for mounting share on host
-The same procedure may be used for mounting samba-shares, NFS-shares, USB-devices as well as storage devices or local shares.
+This procedure may be used for mounting network shares, USB devices, storage devices or local shares.
 
 * connect removable media to snap
 * install external storage app in Nextcloud
@@ -15,9 +15,9 @@ The same procedure may be used for mounting samba-shares, NFS-shares, USB-device
 
 ### Removable media
 
-Removable media can be any device (e.g. external-disk-partition, SAMBA-network mount, NFS-network mount, SSHFS-network mount etc.). The device should be available at system boot and mounted in `/etc/fstab` on host.
+Removable media can be any device (e.g. external disk partition, SAMBA network, NFS network, SSHFS network etc.). The device should be available at system boot and mounted in `/etc/fstab` on host.
 
-Also note that the interface providing the ability to access removable media is not automatically connected upon Nextcloud snap installation, so if you'd like to use external storage (or otherwise use a device in `/media` or `/mnt` for data), you need to give snap permission to access removable media by connecting that interface:
+Note that the interface providing the ability to access removable media is not automatically connected upon Nextcloud snap installation, so if you'd like to use external storage (or otherwise use a device in `/media` or `/mnt` for data), you need to give snap permission to access removable media by connecting that interface:
 
 ```
 sudo snap connect nextcloud:removable-media
@@ -36,16 +36,18 @@ Samba should be correctly installed and configured on the host running Nextcloud
 
 Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
 
->**Tipp**: Ensure USB-boot is disabled in BIOS or use the `--nofail` option in `/etc/fstab` for headless boot, especially when connecting an external USB-device.
->
->**Tipp**: Its **not** recommended to use the "automount" directory `/media/$USER/`. Prefer creating a dedicated directory `/media/nextcloud/` or `/mnt/nextcloud/` and mounting the dedicated directory in `/etc/fstab`.
+> [!TIP]
+> Ensure USB-boot is disabled in BIOS or use the `--nofail` option in `/etc/fstab` for headless boot, especially when connecting an external USB device.
+
+> [!TIP]
+> Its **not** recommended to use the "automount" directory `/media/$USER/`. Prefer creating a dedicated directory `/media/nextcloud/` or `/mnt/nextcloud/` and mounting the dedicated directory in `/etc/fstab`.
 
 **Other shares:**
 
-**smb/cifs** -- please ensure that **smb/cifs** FUSE-Module is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.  
-**sshfs** -- please ensure that **sshfs** FUSE-Module is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.  
-**davfs** -- please ensure that **davfs** and/or davfs2 is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.  
-**sftp/ftps** -- please ensure that **FTP**/s and/or **SSH** is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.
+**smb/cifs** -- ensure that **smb/cifs** FUSE-Module is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.  
+**sshfs** -- ensure that **sshfs** FUSE-Module is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.  
+**davfs** -- ensure that **davfs** and/or davfs2 is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.  
+**sftp/ftps** -- ensure that **FTP**/s and/or **SSH** is correctly installed on the host and refer to the distribution documentation for mounting in `/etc/fstab`.
 
 ### Configure external-storage app
 
