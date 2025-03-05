@@ -34,6 +34,7 @@ See [Connect USB device](https://github.com/nextcloud-snap/nextcloud-snap/wiki/C
 ```bash
 sudo snap connect nextcloud:removable-media
 ```
+----
 
 ## Connect a network share
 
@@ -42,6 +43,16 @@ See [Connect network shares](https://github.com/nextcloud-snap/nextcloud-snap/wi
 ```bash
 sudo snap connect nextcloud:removable-media
 ```
+----
+
+### Mount directory
+> [!TIP]
+> Ensure USB-boot is disabled in BIOS or use the `--nofail` option in `/etc/fstab` for headless boot, especially when connecting an external USB-device.
+
+> [!TIP]
+> Its **not** recommended to use the "automount" directory `/media/$USER/`. Prefer creating a dedicated directory `/media/nextcloud/` or `/mnt/nextcloud/` and mounting the dedicated directory in `/etc/fstab`.
+
+----
 
 ## Connect home directory
 
@@ -50,12 +61,6 @@ In a self-hosted environment on **Ubuntu** where **SSH** is available on the loc
 <p align="center" width="100%">
     <img width="50%" src="https://user-images.githubusercontent.com/54933878/218519969-ff6ae69f-1f29-4f2a-b1c7-a5429cebdac1.png" alt="first start">
 </p>
-
-### Mount directory
-> [!TIP]
-> Ensure USB-boot is disabled in BIOS or use the `--nofail` option in `/etc/fstab` for headless boot, especially when connecting an external USB-device.
->
-> Its **not** recommended to use the "automount" directory `/media/$USER/`. Prefer creating a dedicated directory `/media/nextcloud/` or `/mnt/nextcloud/` and mounting the dedicated directory in `/etc/fstab`.
 
 ## Data directory
 * [Change data directory](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap#removable-media)
