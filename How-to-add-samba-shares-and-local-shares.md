@@ -22,9 +22,9 @@ Also note that the interface providing the ability to access removable media is 
 ```
 sudo snap connect nextcloud:removable-media
 ```
-### External-storage app
+### External storage app
 
-Ensure that the external-storage app is installed in your Nextcloud instance. Refer to your Nextcloud manual for installing apps in your Nextcloud instance.
+Ensure that the external storage app is installed in your Nextcloud instance. Refer to your Nextcloud manual for installing apps in your Nextcloud instance.
 
 ### Configure samba on host
 
@@ -51,12 +51,12 @@ Removable media **must** be mounted to either `/media` or `/mnt` as **root** wit
 
 In order to make the above devices or shares available for Nextcloud users or groups the external-device or network-share must be added in **Settings --> External Storage**. Please also refer to your nextcloud manual.
 
-1. Enter a name in the field **Folder-name** or path to folder in nextcloud e.g. */Documents/Foldername*
+1. Enter a name in the field **Folder-name** or path to folder in Nextcloud e.g. */Documents/Foldername* or */XT-SHARE/Device*
 2. For storage type select **Local**
 3. For authentication select **none** or enter user or network authentication. Note: authentication is not necessary for **fstab** mounts as root (please refer to **fstab** documentation)
 4. For configuration enter the path to mount point e.g. **/media/DEVICENAME** or **/media/LINKNAME**
-5. User and group permissions as well as read/write permissions may be configured in the options menu in external-storage app
-6. Mount options may be configured in the options menu in external-storage app
+5. User and group permissions as well as read/write permissions may be configured in the options menu in external storage app
+6. Mount options may be configured in the options menu in external storage app
 
 ----
 
