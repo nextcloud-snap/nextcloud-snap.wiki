@@ -5,7 +5,7 @@
 Due to [Snap confinement](https://snapcraft.io/docs/snap-confinement), adding samba-shares, network-shares and local-shares such as NAS storage, USB storage and other external storage devices requires careful configuration.
 
 ## Procedure for mounting share on host
-The same procedure may be used for samba, NFS, USB-devices and other local shares.
+The same procedure may be used for samba-shares, NFS-shares, USB-devices and other local shares and storage.
 
 * connect removable media to snap
 * install external storage app in Nextcloud
