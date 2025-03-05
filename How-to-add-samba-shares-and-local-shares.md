@@ -10,7 +10,7 @@ The same procedure may be used for mounting samba-shares, NFS-shares, USB-device
 * connect removable media to snap
 * install external storage app in Nextcloud
 * configure share on host
-* mount share directory to `/mnt` or `/media` in `fstab` on host
+* mount share directory to `/mnt` or `/media` in `fstab`  as **root** with **root** permissions on host
 * configure external storage app
 
 ### Removable media
