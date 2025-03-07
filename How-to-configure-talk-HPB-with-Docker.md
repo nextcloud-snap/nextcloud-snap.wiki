@@ -1,7 +1,7 @@
 # Talk:HPB
 A High Performance Backend (HPB) requires a signalling service and consists of three components working hand in hand;
 
-1.  STUN service which is part of TURN for discovering device IP's behind NAT or simple single service like `stun.nextcloud.com:443`
+1.  STUN service which is part of TURN for discovering device IP's behind NAT or simple single service like `stun.nextcloud.com:443` or `stun.yourdomain.tld:3478` or both
 2.  TURN service like “coturn” or “eturnal” for discovering and connecting NATed/firewalled external IP’s and controlling WebRTC streams like `turn.yourdomain.tld:3478` or `yourdomain.tld:3478`
 3.  Signalling service like "janus" required for calls and conversations with multiple participants. Without it, all participants have to upload their own video individually for each other participant, which will most likely cause connectivity issues and a high load on participating devices. Example: `https://signal.yourdomain.tld`
 
