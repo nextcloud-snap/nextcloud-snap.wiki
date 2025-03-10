@@ -1,9 +1,12 @@
 # Talk:HPB
 A High Performance Backend (HPB) requires a signalling service and consists of three components working hand in hand;
 
-1.  STUN service which is part of TURN for discovering device IP's behind NAT or simple single service like `stun.nextcloud.com:443` or `stun.yourdomain.tld:3478` or both
-2.  TURN service like “coturn” or “eturnal” for discovering and connecting NATed/firewalled external IP’s and controlling WebRTC streams like `turn.yourdomain.tld:3478` or `yourdomain.tld:3478`
-3.  Signalling service like "janus" required for calls and conversations with multiple participants. Without it, all participants have to upload their own video individually for each other participant, which will most likely cause connectivity issues and a high load on participating devices. Example: `https://signal.yourdomain.tld`
+1.  STUN service which is part of TURN for discovering device IP's behind NAT. TURN is both a ‘**T**raversal **U**sing **R**elays around **N**AT’ (TURN) server and a ‘**S**ession **T**raversal **U**tilities for **N**AT’ (STUN) server.
+    +  Examples: `stun.nextcloud.com:443` or `stun.yourdomain.tld:3478` or both
+2.  TURN service like "coturn" or "eturnal" for discovering and connecting NATed/firewalled external IP's and controlling WebRTC streams. Its main role is to help WebRTC clients behind routers to communicate with other on the Internet. 
+    + Examples: `turn.yourdomain.tld:3478` or `yourdomain.tld:3478`
+3.  Signalling service like "janus" is required for calls and conversations with multiple participants. The signaling server is used to establish a WebSocket  connection between the participants in the call. Without it, all participants would have to upload their own video individually for each other participant causing connectivity issues.
+    + Example: `https://signal.yourdomain.tld`
 
 # High Performance Backend for Talk in Nextcloud snap with Docker
 
