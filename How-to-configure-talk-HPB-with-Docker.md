@@ -5,7 +5,7 @@ A **H**igh **P**erformance **B**ackend (HPB) requires a signalling service and c
     +  Examples: `stun.nextcloud.com:443` or `stun.yourdomain.tld:3478` or both
 2.  TURN service like "coturn" or "eturnal" for _connecting_ NATed/firewalled external IP's and controlling WebRTC streams. Its main role is to help WebRTC clients behind routers to communicate with other on the Internet. 
     + Examples: `turn.yourdomain.tld:3478` or `yourdomain.tld:3478`
-3.  Signalling service like "janus" is required for calls and conversations with multiple participants. The signaling server is used to establish a WebSocket  connection between the participants in the call. Without it, all participants would have to upload their own video individually for each other participant causing connectivity issues.
+3.  Signalling service like "Janus: the general purpose WebRTC server" is required for calls and conversations with multiple participants. The signaling server is used to establish a WebSocket  connection between the participants in the call. Without it, all participants would have to upload their own video individually for each other participant causing connectivity issues.
     + Example: `https://signal.yourdomain.tld`
 
 # High Performance Backend for Talk in Nextcloud snap with Docker
