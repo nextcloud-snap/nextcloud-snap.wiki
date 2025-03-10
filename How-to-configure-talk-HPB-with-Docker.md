@@ -1,5 +1,5 @@
 # Talk:HPB
-A High Performance Backend (HPB) requires a signalling service and consists of three components working hand in hand;
+A **H**igh **P**erformance **B**ackend (HPB) requires a signalling service and consists of three components working hand in hand;
 
 1.  STUN service which is part of TURN for discovering device IP's behind NAT. TURN is both a ‘**T**raversal **U**sing **R**elays around **N**AT’ (TURN) server and a ‘**S**ession **T**raversal **U**tilities for **N**AT’ (STUN) server.
     +  Examples: `stun.nextcloud.com:443` or `stun.yourdomain.tld:3478` or both
