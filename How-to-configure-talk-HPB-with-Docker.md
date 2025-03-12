@@ -1,4 +1,4 @@
-# Talk:HPB
+# High Performance Backend for Talk in Nextcloud snap with Docker
 
 A **H**igh **P**erformance **B**ackend (HPB) requires a signalling service and consists of three components working hand in hand;
 
@@ -10,11 +10,10 @@ A **H**igh **P**erformance **B**ackend (HPB) requires a signalling service and c
     + Example: `https://signal.yourdomain.tld`
 
 > [!NOTE]
->**Be aware, this how to is as-is and is not supported by the Nextcloud snap team!**
+> **Be aware, this how to is as-is and is not supported by the Nextcloud snap team!**
+>  + This how to does not require Nextcloud snap
 
 [Nextcloud Talk documentation](https://nextcloud-talk.readthedocs.io/en/latest/TURN/)
-
-# High Performance Backend for Talk in Nextcloud snap with Docker
 
 Thanks to the folks at [Nextcloud AIO](https://github.com/nextcloud/all-in-one) and their fantastic work, this example setup uses their image which includes all the necessary parts (eturnal and janus) for the Talk:HPB but **excludes** recording. The dockerfile can be found in the [Nextcloud AIO repository](https://github.com/nextcloud/all-in-one/blob/main/Containers/talk/Dockerfile).
 
