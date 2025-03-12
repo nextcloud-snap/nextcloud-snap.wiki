@@ -1,4 +1,7 @@
 # Talk:HPB
+
+[Nextcloud Talk documentation](https://nextcloud-talk.readthedocs.io/en/latest/TURN/)
+
 A **H**igh **P**erformance **B**ackend (HPB) requires a signalling service and consists of three components working hand in hand;
 
 1.  STUN service which is part of TURN for _discovering_ NATed/firewalled external IP's. TURN is both a ‘**T**raversal **U**sing **R**elays around **N**AT’ (TURN) server and a ‘**S**ession **T**raversal **U**tilities for **N**AT’ (STUN) server.
