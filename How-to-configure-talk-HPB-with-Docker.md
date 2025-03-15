@@ -27,8 +27,8 @@ This example will require [Docker](https://www.docker.com/) and a [Reverse proxy
    - no encryption necessary for TURN as this will be managed by Nextcloud
 
 > [!TIP]
-> make sure you have a long `secretpasswordkey` (min. 24 chars, better 32 chars)
->
+> Make sure you create a long `secretpasswordkey` (min. 24 chars, better 32 chars) **for each service**! 
+> Note down the `secretpasswordkeys` as you will need them for creating the Docker stack and for configuring Nextcloud talk.
 >#### create a random 32 character password with `openssl` for each service;
 > 
 > * issue command in host shell
