@@ -18,9 +18,11 @@ Official documentation:
 
 Thanks to the folks at [Nextcloud AIO](https://github.com/nextcloud/all-in-one) and their fantastic work, this example setup uses their image which includes all the necessary parts (eturnal and janus) for the Talk:HPB but **excludes** recording. The dockerfile can be found in the [Nextcloud AIO repository](https://github.com/nextcloud/all-in-one/blob/main/Containers/talk/Dockerfile).
 
-## Setup & configure Talk:HPB
+# Setup & configure Talk:HPB
 
 This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the signalling server, forwarding and encrypting HTTP port 8181 to `https://mysignal.mydomain.tld`
+
+## Prepare reverse proxy
 
 * Set reverse proxy host for signal domain to forward HTTP & WSS (Websockets Support) for port 8181 to `https://signal.yourdomain.tld`
 * Allow inbound bypass for TURN/STUN on port 3478 (your.domain.tld:3478) in Router/Firewall
