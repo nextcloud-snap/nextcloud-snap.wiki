@@ -28,11 +28,10 @@ This example will require [Docker](https://www.docker.com/) and a [Reverse proxy
 * Allow inbound bypass for TURN/STUN on port 3478 (your.domain.tld:3478) in Router/Firewall
    - no encryption necessary for TURN as this will be managed by Nextcloud
 
-> [!TIP]
+> [!TIP] 
+> ### Create a random 32 character password with `openssl` for each service;
 > Make sure you create a long `secretpasswordkey` (min. 24 chars, better 32 chars) **for each service**! 
 > Note down the `secretpasswordkeys` as you will need them for creating the Docker stack and for configuring Nextcloud talk.
->#### create a random 32 character password with `openssl` for each service;
-> 
 > * issue command in host shell
 >```bash
 >openssl rand -hex 32
@@ -88,27 +87,29 @@ services:
     restart: unless-stopped
 
 ```
-## Example Nextcloud STUN configuration,
+## Configure Nextcloud talk
+
+### Example Nextcloud STUN configuration,
 
 ![grafik](https://github.com/user-attachments/assets/1909f576-9e88-4d42-80ad-59ab858ede02)
 
-## Example Nextcloud TURN configuration
+### Example Nextcloud TURN configuration
 
 ![grafik](https://github.com/user-attachments/assets/abff3df2-a0fd-4a4f-aeae-ca6b4ad78cbe)
 
-## Example Nextcloud HPB configuration
+### Example Nextcloud HPB configuration
 
 ![grafik](https://github.com/user-attachments/assets/c657a323-2b9b-48a7-8a5d-6ccb66fa8703)
 
 ----
 
-## Example NGINX proxy manager:
+### Example NGINX proxy manager:
 
 ![grafik](https://github.com/user-attachments/assets/b4f55ad6-bfe9-4fde-8a9a-68b0320a73cc)
 
 ----
 
-## Example Apache reverse proxy configuration
+### Example Apache reverse proxy configuration
 
 for websocket upgrade (2.4.47 and later) in apache version
 
