@@ -97,7 +97,7 @@ or
 ----
 ## Testing fresh install
 
-### [Procedure](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOU.snap--testing-procedure.md)
+### [Procedure](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--testing-procedure.md)
 
 ### Setup testing environment per script (optional)
 
