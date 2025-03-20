@@ -113,6 +113,7 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 * install Nextcloud snap latest/beta or PR `--channel=beta/pr-<number>` on testing host.
 * complete Nextcloud initialisation see [first start](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#first-start). this should be done manually and test if "upstream" issues are resolved.
 * run automated configuration script (see example below).
+* truncate logs `sudo truncate -s 0 /var/snap/nextcloud/current/logs/nextcloud.log` clearing first setup logs, restart `sudo snap restart nextcloud`
 * check logs or run the [debugging script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script).
 
 Example script: 
