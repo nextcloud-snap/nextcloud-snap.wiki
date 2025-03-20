@@ -101,11 +101,11 @@ or
 
 ### Setup testing environment per script (optional)
 
-Create your testing environment on a dedicated machine, VM or container. Example LXD/LXC [reference and specs](https://scubamuc.github.io/).
+Create your testing environment on a dedicated machine, VM or container. Example LXD/LXC [reference and specs](https://github.com/scubamuc/scubamuc.github.io). You can also test on your productive system... but things could break.
 
 You may want to automate installation for testing, thus maintaining a reproducible environment. No need to do repetitive stuff if you can automate it.
 
-This method enables quick PR testing (_10-15 minutes per test, depending on resources_). It is important to follow exactly the same procedure for every test so that any discrepancies are discovered immediately. Even the smallest deviations could have an impact. The test result should be identical each time it is run.
+This method enables quick PR testing (_10-15 minutes per test, depending on resources_). It is important to follow exactly the same procedure for every test so that any discrepancies are discovered immediately. Even the smallest deviations could have an impact. The test result should be identical each time it is run. Keep an eye on [upstream issues](https://help.nextcloud.com/latest), no need for redundancy 🤔
 
 Assuming you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
 
