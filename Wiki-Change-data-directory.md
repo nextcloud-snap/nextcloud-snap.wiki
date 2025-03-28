@@ -79,6 +79,11 @@ Your data directory is invalid.
 
 Ensure there is a file called ".ocdata" or ".ncdata" in the root of the data directory.
 ```
+
+<p align="center" width="100%">
+    <img width="50%" src="https://github.com/user-attachments/assets/fcfe17db-7f58-408d-a550-8bffe6df7fcd" alt=".ncdata error">
+</p>
+
 ----
 
 ### Connecting a ZFS device?**
