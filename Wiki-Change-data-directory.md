@@ -11,7 +11,7 @@ The device should be available at system boot and mounted to `/media/` or `/mnt/
 > Ensure USB-boot is disabled in BIOS or use the `--nofail` option in `/etc/fstab` for headless boot (i.e. server install), especially when connecting an external USB-device.
 
 > [!TIP]
-> Create a dedicated directory in `/media/MYDIRECTORY/` or `/mnt/MYDIRECTORY/` mounting the dedicated directory in `/etc/fstab` instead of Ubuntu's "automount" `/media/$USER/DEVICE/` directory.
+> Prefer creating a dedicated directory in `/media/MYDIRECTORY/` or `/mnt/MYDIRECTORY/` mounting that dedicated directory in `/etc/fstab` instead of Ubuntu's "automount" `/media/$USER/DEVICE/` directory.
 
 > [!IMPORTANT]
 > Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
@@ -40,7 +40,7 @@ See [editing configuration file `config.php`](https://github.com/nextcloud-snap/
 
 ### Change data directory procedure a) [**move**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-have-already-created-an-admin-user) or b) [**define**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-just-installed-the-snap-and-havent-created-an-admin-user-yet)
 
-The procedure to a) [**move**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-have-already-created-an-admin-user) or b) [**define**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-just-installed-the-snap-and-havent-created-an-admin-user-yet) the data directory in Nextcloud snap is different when an **admin-user** exists or an **admin-user** still needs to be created:
+The procedure to a) [**move**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-have-already-created-an-admin-user) or b) [**define**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-just-installed-the-snap-and-havent-created-an-admin-user-yet) the data directory in Nextcloud snap is different when an **admin-user** exists or an **admin-user** needs to be created:
 
 **a)** [**Move**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Change-data-directory-to-use-another-disk-partition#if-you-have-already-created-an-admin-user) data directory **after** installation (**admin-user** exists) in `/var/snap/nextcloud/current/nextcloud/config/config.php`
 
