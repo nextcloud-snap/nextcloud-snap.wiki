@@ -16,7 +16,7 @@ Official documentation:
   * [Nextcloud Talk install documentation](https://nextcloud-talk.readthedocs.io/en/latest/quick-install/)
   * [Nextcloud Talk TURN documentation](https://nextcloud-talk.readthedocs.io/en/latest/TURN/)
 
-Thanks to the folks at [Nextcloud AIO](https://github.com/nextcloud/all-in-one) and their fantastic work, this example setup uses their image which includes all the necessary parts (eturnal and janus) for the Talk:HPB but **excludes** recording. The dockerfile can be found in the [Nextcloud AIO repository](https://github.com/nextcloud/all-in-one/blob/main/Containers/talk/Dockerfile).
+Thanks to [sbe-arg](https://github.com/sbe-arg) and the folks at [Nextcloud AIO](https://github.com/nextcloud/all-in-one) and their fantastic work, this example setup uses their image which includes all the necessary parts (eturnal and janus) for the Talk:HPB but **excludes** recording. The dockerfile can be found in the [Nextcloud AIO repository](https://github.com/nextcloud/all-in-one/blob/main/Containers/talk/Dockerfile).
 
 # Setup & configure Talk:HPB
 
