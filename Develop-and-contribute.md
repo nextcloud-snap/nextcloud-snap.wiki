@@ -128,7 +128,7 @@ Example script:
 # managing encryption
 #################################################################################
 ## optional ##
-## nextcloud.manual-install <ADMINUSER> <PASSWORD>
+## sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
 # backup working config.php
         sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
 # set default phone region
