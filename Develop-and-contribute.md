@@ -139,6 +139,8 @@ Example script:
         sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.my.domain.xyz" ;
 # set overwritehostprotocol (optional)
         sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
+# set mail address in user profile for admin user
+        sudo nextcloud.occ occ user:setting <ADMINUSER> settings email "<ADMINUSER>@example.tld"
 # set email for admin user (optional)
 	sudo nextcloud.occ config:system:set mail_from_address --value="cloud.admin" ;
 	sudo nextcloud.occ config:system:set mail_smtpmode --value="smtp" ;
