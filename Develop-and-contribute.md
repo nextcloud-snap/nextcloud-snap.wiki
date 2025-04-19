@@ -111,7 +111,8 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 
 * [Nextcloud-Info-overview](https://github.com/scubamuc/bash-scripts/blob/scubamuc-wiki/ncinfo_en.sh) script (optional)
 * install Nextcloud snap latest/beta or PR `--channel=beta/pr-<number>` on testing host.
-* complete Nextcloud initialisation see [first start](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#first-start). this should be done manually and test if "upstream" issues are resolved.
+* complete Nextcloud [first start](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#first-start). this should be done manually to ensure "upstream" issues are resolved.
+  * _optional_ auto setup admin user **excluding recommended apps** `sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>`
 * run automated configuration script (see example below).
 * truncate logs `sudo truncate -s 0 /var/snap/nextcloud/current/logs/nextcloud.log` clearing first setup logs, restart `sudo snap restart nextcloud`
 * check logs or run the [debugging script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script).
@@ -127,8 +128,10 @@ Example script:
 # This script assumes you are running your test instance behind a reverse proxy  
 # managing encryption
 #################################################################################
-## optional ##
-## sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
+## Optional auto setup admin user excluding recommended apps ##
+## remove `#` to activate auto setup                         ##
+# sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
+###############################################################
 # backup working config.php
         sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
 # set default phone region
@@ -156,9 +159,9 @@ Example script:
 	sudo nextcloud.occ config:system:set mail_smtpsecure --value="ssl" ;
 
 #################################################################################
-# This section is optional for recommended apps and may be completely omitted!  #
+## This section is optional for recommended apps and may be completely omitted!##
+## Auto setup Built in CODE & Nextcloud office                                 ##
 #################################################################################
-## CODE & Office settings
 # install required packages on host
   sudo apt install fontconfig glibc-source ;
 # Set overwrite-cli
