@@ -201,3 +201,6 @@ Make sure to revert back to where you were once you've completed your testing:
     sudo snap revert nextcloud
 
 ----
+## Nextcloud snap auto install example
+
+* [NCSNAP-Autoinstall](https://github.com/scubamuc/bash-scripts/blob/scubamuc-wiki/ncsnap-autoinstall.sh)
