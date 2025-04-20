@@ -200,6 +200,8 @@ Make sure to revert back to where you were once you've completed your testing:
     sudo snap revert nextcloud
 
 ----
-## Nextcloud snap auto install example
+## Testing on a dedicated machine, VM or container
+ 
+to run tests on a dedicated machine, VM or container use an auto install script (example below)
 
-* [NCSNAP-Autoinstall](https://github.com/scubamuc/bash-scripts/blob/scubamuc-wiki/ncsnap-autoinstall.sh)
+* [Nextcloud snap auto install example](https://github.com/scubamuc/bash-scripts/blob/scubamuc-wiki/ncsnap-autoinstall.sh)
