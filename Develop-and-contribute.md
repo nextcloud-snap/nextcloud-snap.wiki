@@ -205,10 +205,10 @@ Make sure to revert back to where you were once you've completed your testing:
 ----
 ## Testing on a dedicated machine, VM or container
  
-For quick automated fresh install tests;
+For quick (5 to 10 min.) automated fresh install tests;
 * fire up a dedicated machine, VM or container, 
 * set up a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager) pointing to your test domain `testcloud.mydomain.tld`, 
-* get an SSL certificate 
-* run an auto install script (example below).
+* get an SSL certificate for that test domain,
+* run an auto install script (example below), 
 
 [Nextcloud snap auto install example](https://github.com/scubamuc/bash-scripts/blob/scubamuc-wiki/ncsnap-autoinstall.sh)
