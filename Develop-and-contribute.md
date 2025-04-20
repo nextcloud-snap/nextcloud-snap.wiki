@@ -105,7 +105,7 @@ You may want to automate installation for testing, thus maintaining a reproducib
 
 The method below enables quick PR testing (_10-15 minutes per test, depending on resources_). It is important to follow exactly the same procedure for every test so that any discrepancies are discovered immediately. Even the smallest deviations could have an impact. The test result should be identical each time it is run. Keep an eye on [upstream issues](https://help.nextcloud.com/latest), no need for redundancy 🤔
 
-Set up a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager) pointing to your test domain `testcloud.mydomain.tld` and get a SSL certificate.
+Set up a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager) pointing to your test domain `testcloud.mydomain.tld` and get an SSL certificate for that test domain.
 
 #### [Procedure](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--testing-procedure.md)
 
