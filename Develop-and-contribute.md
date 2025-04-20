@@ -103,7 +103,7 @@ Create your testing environment on a dedicated machine, VM or container. Example
 
 You may want to automate installation for testing, thus maintaining a reproducible environment. No need to do repetitive stuff if you can automate it. See also [Nextcloud snap auto install example](https://github.com/scubamuc/bash-scripts/blob/scubamuc-wiki/ncsnap-autoinstall.sh) for quick automated fresh install tests on a dedicated machine, VM or container using an auto install script.
 
-This method enables quick PR testing (_10-15 minutes per test, depending on resources_). It is important to follow exactly the same procedure for every test so that any discrepancies are discovered immediately. Even the smallest deviations could have an impact. The test result should be identical each time it is run. Keep an eye on [upstream issues](https://help.nextcloud.com/latest), no need for redundancy 🤔
+The method below enables quick PR testing (_10-15 minutes per test, depending on resources_). It is important to follow exactly the same procedure for every test so that any discrepancies are discovered immediately. Even the smallest deviations could have an impact. The test result should be identical each time it is run. Keep an eye on [upstream issues](https://help.nextcloud.com/latest), no need for redundancy 🤔
 #### [Procedure](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--testing-procedure.md)
 
 Assuming you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
