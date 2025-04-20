@@ -27,7 +27,7 @@ Since [snaps](https://ubuntu.com/core/services/guide/snaps-intro) are Ubuntu-cen
 * [Ubuntu IoT](https://ubuntu.com/download/iot) for Raspberry Pi
 
 ## Network
-Assuming a network where the host running Nextcloud acquires a static local IPv4 address from DHCP/router and the required ports 80 and 443 are enabled and internet facing for that IPv4 address, the routers public IPv4 address must be available via [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) (**D**omain **N**ame **S**ystem) request.
+Assuming a network where the host running Nextcloud snap acquires a static local IPv4 address from DHCP/router and the required ports 80 and 443 are enabled and internet facing for that IPv4 address, the routers public IPv4 address must be available via [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) (**D**omain **N**ame **S**ystem) request.
 
 - [x] static local IPv4 address from DHCP/router
 - [x] internet facing Ports 80 and 443 for local IPv4 address 
