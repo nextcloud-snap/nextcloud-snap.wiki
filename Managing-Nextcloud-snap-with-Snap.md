@@ -191,6 +191,15 @@ This will completely remove Nextcloud snap including revisions
 ```
 sudo snap remove --purge nextcloud
 ```
+> [!NOTE]
+> #### Removing Nextcloud snap from host
+> * The command `sudo snap remove nextcloud` will automatically create a snapshot (incl. the *default* data directory) of Nextcloud snap before removing it from your host. This will include data which is present in the *default* data directory see [what’s inside a snapshot](https://snapcraft.io/docs/snapshots#heading--anatomy).
+>   * you can remove that snapshot later by issuing `sudo snap forget <snapshot-ID>` if you're happy
+> * The `--purge` option `sudo snap remove --purge nextcloud` will remove Nextcloud snap from the host (incl. *default* data directory) **without** creating a snapshot
+>
+> Regardless which command is used to remove Nextcloud snap from your host, data in a *non-default* **external** directory will remain untouched as that is not part of the snap.
+> 
+> See [what’s inside a snapshot](https://snapcraft.io/docs/snapshots#heading--anatomy) and [default path](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Default-path) to find your stuff.
 ----
 # Remove snapd from host
 
