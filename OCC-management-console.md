@@ -109,3 +109,15 @@ sudo nextcloud.occ user:add USERNAME
 sudo nextcloud.occ maintenance:repair
 ```
 
+## Nextcloud LDAP user management
+
+### show LDAP remnant users
+`sudo nextcloud.occ ldap:show-remnants`
+
+### delete remnant LDAP users
+``sudo nextcloud.occ user:delete <USERNAME>`
+
+#### delete multiple remnant LDAP users
+
+`sudo nextcloud.occ ldap:show-remnants | awk 'FNR > 3 {print $2}' | sed '$d' | xargs -L1 sudo nextcloud.occ user:delete `
+
