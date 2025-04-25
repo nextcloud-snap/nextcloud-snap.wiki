@@ -128,5 +128,14 @@ as mentioned [strukturag/nextcloud-spreed-signaling: Standalone signaling server
 
 or [mod_proxy_wstunnel - Apache HTTP Server Version 2.4](https://httpd.apache.org/docs/2.4/mod/mod_proxy_wstunnel.html) and [mod_proxy - Apache HTTP Server Version 2.4](https://httpd.apache.org/docs/2.4/mod/mod_proxy.html#protoupgrade)
 
+----
 
+## Troubleshooting
+
+### connection errors
+
+`403 forbidden`
+
+> [!IMPORTANT]
+> make sure you have a long `secretpasswordkey` (**min. 24 chars**, better **32 chars**) for each service!
 
