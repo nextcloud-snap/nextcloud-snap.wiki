@@ -22,11 +22,11 @@ Thanks to snap user [sbe-arg](https://github.com/sbe-arg) and the folks at [Next
 
 This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the signalling server, forwarding and encrypting HTTP port 8181 to `https://mysignal.mydomain.tld`
 
-## Prepare reverse proxy
+## Prepare router/firewall & reverse proxy
 
+* Allow inbound bypass for TURN & STUN on port 3478 tcp/udp (your.domain.tld:3478) must be internet facing in router/firewall
+   - encryption is optional for TURN & STUN as it will be handled by encrypted Nextcloud
 * Set reverse proxy host for signal domain to forward HTTP & WSS (Websockets Support) for port 8181 to `https://signal.yourdomain.tld`
-* Allow inbound bypass for TURN/STUN on port 3478 (your.domain.tld:3478) in Router/Firewall
-   - no encryption necessary for TURN as this will be managed by Nextcloud
 
 > [!TIP] 
 > ### Create a random 32 character password with `openssl` for each service;
