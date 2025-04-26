@@ -2,6 +2,11 @@
 
 Nextcloud snap includes a service for automated HTTPS encryption using Lets Encrypt, self-signed certificates, or custom certificates. 
 
+> [!IMPORTANT]
+> Let's Encrypt will expect that Nextcloud is exposed on ports **80** and **443**. If you change ports and _don't_ put Nextcloud behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) such that ports 80 and 443 are sent to Nextcloud for that domain name, Let's Encrypt will be **unable** to **verify ownership** of your domain and will not grant certificates.
+>
+> Self-signed certificate is easier to setup than Let's Encrypt certificates, but will **cause warnings in browsers** and due to being very basic **won't work with some applications**.
+
 Enable HTTPS via Lets Encrypt. HTTP will redirect to HTTPS. Non-custom certificates will automatically be kept up-to-date. See `nextcloud.enable-https -h` for more information. Note that this requires `sudo` or root privileges.
 
 Run `nextcloud.enable-https -h` for more information:
