@@ -10,6 +10,8 @@ Enable Lets Encrypt in Nextcloud snap:
 ```bash
 sudo nextcloud.enable-https lets-encrypt
 ```
+Enter email address and domain/subdomain to get your SSL certificate.
+
 > [!TIP]
 > Read the resulting response carefully and ensure the requirements are met.
 > 
@@ -18,8 +20,15 @@ sudo nextcloud.enable-https lets-encrypt
 > - [x] [network requirements](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements#network)
 > - [x] [domain name and DNS](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements#domain-name-and-dns)
 
+> [!IMPORTANT]
+> Let's Encrypt will expect that Nextcloud is exposed on ports **80** and **443**. If you change ports and _don't_ put Nextcloud behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) such that ports 80 and 443 are sent to Nextcloud for that domain name, Let's Encrypt will be **unable** to **verify ownership** of your domain and will not grant certificates.
+>
+> Self-signed certificate is easier to setup than Let's Encrypt certificates, but will **cause warnings in browsers** and due to being very basic **won't work with some applications**.
 
-Enter email address and domain/subdomain to get your SSL certificate.
+* [Managing encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS))
+* [HTTP/HTTPS port configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
+* [Reverse proxy configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy)
+* [Hosts & FQDN configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
 
 ----
 
@@ -44,6 +53,8 @@ The device should be available at system boot and mounted by `/etc/fstab`.
 > [!IMPORTANT]
 > Removable media **must** be mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap! 
 
+* [Managing external media and storage](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-external-media,-shares-and-storage)
+* [How to add samba shares and local shares](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-add-samba-shares-and-local-shares)
 ----
 
 ## System monitoring
