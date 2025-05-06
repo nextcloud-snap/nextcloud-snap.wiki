@@ -26,7 +26,7 @@ This example will require [Docker](https://www.docker.com/) and a [Reverse proxy
 
 * Allow inbound bypass for TURN & STUN on port 3478 tcp/udp which must be internet facing in router/firewall (i.e your.domain.tld:3478) 
    - encryption is optional for TURN & STUN as it will be handled by encrypted Nextcloud
-* Set reverse proxy host for signal domain to forward HTTP & WSS (Websockets Support) for port 8181 to `https://signal.yourdomain.tld`
+* Set reverse proxy host for signal domain to forward and encrypt HTTP & WSS (Websockets Support) for port 8181 to `https://signal.yourdomain.tld`
 
 > [!TIP] 
 > ### Create a random 32 character password with `openssl` for each service;
