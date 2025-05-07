@@ -101,5 +101,3 @@ see also [path to data directory](https://github.com/nextcloud-snap/nextcloud-sn
 
 ----
 
-[User r00ta's how-to](https://github.com/nextcloud-snap/nextcloud-snap/wiki/how%E2%80%90to_change_data_directory)
-
