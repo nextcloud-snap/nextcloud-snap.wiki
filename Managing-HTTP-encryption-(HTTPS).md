@@ -33,7 +33,7 @@ sudo nextcloud.enable-https lets-encrypt
 > - [x] [network requirements](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements#network)
 
 Enter valid email address and domain/subdomain.
-If you need to setup multiple domains then separate the domains/subdomains with a comma.
+If you need to setup multiple domains then separate the domains/subdomains with a space.
 
 ## Lets Encrypt failed after entering incorrect data.
 
