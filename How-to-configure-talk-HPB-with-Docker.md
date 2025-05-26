@@ -1,4 +1,4 @@
-# High Performance Backend for Talk in Nextcloud snap with Docker
+# High Performance Backend for Talk in Nextcloud with Docker
 
 > [!NOTE]
 > Be aware, this how to is **provided as-is** and is not supported by the Nextcloud snap team!
