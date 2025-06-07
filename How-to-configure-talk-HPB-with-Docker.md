@@ -159,11 +159,11 @@ services:
     environment:
       - NC_DOMAIN=cloud.domain1.tld
       - TALK_HOST=signal1.somedomain.tld
-      - TURN_SECRET=secret
-      - SIGNALING_SECRET=secret
-      - TZ=Pacific/Auckland
+      - TURN_SECRET=secret #long secretpasswordkey
+      - SIGNALING_SECRET=secret #long secretpasswordkey
+      - TZ=Europe/Berlin
       - TALK_PORT=3478
-      - INTERNAL_SECRET=secret
+      - INTERNAL_SECRET=secret #long secretpasswordkey
     restart: unless-stopped
 
   nc-talk-2:
@@ -177,11 +177,11 @@ services:
     environment:
       - NC_DOMAIN=cloud.domain2.tld
       - TALK_HOST=signal2.somedomain.tld
-      - TURN_SECRET=secret
-      - SIGNALING_SECRET=secret
+      - TURN_SECRET=secret #long secretpasswordkey
+      - SIGNALING_SECRET=secret #long secretpasswordkey
       - TZ=Pacific/Auckland
       - TALK_PORT=3478
-      - INTERNAL_SECRET=secret
+      - INTERNAL_SECRET=secret #long secretpasswordkey
     restart: unless-stopped
 
 ```
