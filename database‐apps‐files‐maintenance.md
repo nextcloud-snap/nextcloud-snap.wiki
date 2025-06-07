@@ -5,6 +5,17 @@ Especially when some third party app has caused issues with the snap and left a 
 These commands in sequence will free up space and shrink the database, see [comment](https://github.com/nextcloud-snap/nextcloud-snap/issues/2758#issuecomment-2143605231)
 
 
+> **Example Preview generator app**
+>
+> The `preview generator app` installed manually besides 'default nextcloud previews' to generate previews for all sorts of media files, gobbles up disk space blowing up the database and increasing CPU load. **After uninstalling** the `preview generator app` you can safely delete the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` directory. The file previews will be regenerated with 'default nextcloud previews' without requiring the `preview generator app` saving disk space and CPU load.
+>
+> The "cached" files will want to be removed from the system drive to free up space. You will need to [rescan and cleanup](https://github.com/nextcloud-snap/nextcloud-snap/wiki/database%E2%80%90apps%E2%80%90files%E2%80%90maintenance#rescan-and-cleanup) files and apps after removing the `Preview generator app`, and sometimes the database too.
+>
+> Be patient, regenerating default previews may take a while depending on system resources, files quantity or external media to be scanned!
+
+----
+
+
 ## rescan and cleanup  
 
 ### 1. repair database tree
