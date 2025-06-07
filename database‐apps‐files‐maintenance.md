@@ -5,7 +5,7 @@ Especially when some third party app has caused issues with the snap and left a 
 These commands in sequence will free up space and shrink the database, see [comment](https://github.com/nextcloud-snap/nextcloud-snap/issues/2758#issuecomment-2143605231)
 
 
-> **Example Preview generator app**
+> **Example Previewgenerator app**
 >
 > The `previewgenerator app` installed manually besides 'default nextcloud previews' to generate previews for all sorts of media files, gobbles up disk space blowing up the database and increasing CPU load and breaking the Nextcloud snap cron service. **After uninstalling** the `previewgenerator app` you can safely delete the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` directory. The file previews will be regenerated with 'default nextcloud previews' without requiring the `previewgenerator app` saving disk space and CPU load.
 >
