@@ -7,7 +7,7 @@ These commands in sequence will free up space and shrink the database, see [comm
 
 > **Example Previewgenerator app**
 >
-> The `previewgenerator app` is sometimes installed manually by the user beside 'default nextcloud previews' to generate previews for all sorts of media files. It gobbles up disk space blowing up the database and increasing CPU load breaking the Nextcloud snap cron service. **After uninstalling** the `previewgenerator app` you can safely delete the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` directory freeing GB's of space. The default file previews will be regenerated without requiring the `previewgenerator app` saving disk space and CPU load.
+> The `previewgenerator app` is sometimes installed manually by the user beside 'default nextcloud previews' to generate previews for all sorts of media files. It gobbles up disk space blowing up the database and increasing CPU load breaking the Nextcloud snap cron service. **After removing** the `previewgenerator app` with trhe command `sudo nextcloud.occ app:remove previewgenerator` you can safely delete the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` cache directory freeing up GB's of wasted space. The default file previews will be regenerated without requiring the `previewgenerator app` saving disk space and CPU load.
 >
 > The "cached" files will want to be removed from the system drive to free up space. You will need to [rescan and cleanup](https://github.com/nextcloud-snap/nextcloud-snap/wiki/database%E2%80%90apps%E2%80%90files%E2%80%90maintenance#rescan-and-cleanup) files and apps after removing the `previewgenerator app`, and sometimes the database too.
 >
