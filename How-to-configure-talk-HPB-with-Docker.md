@@ -3,6 +3,9 @@
 > [!NOTE]
 > Be aware, this how to is **provided as-is** and is not supported by the Nextcloud snap team!
 
+* [Nextcloud community how to](https://help.nextcloud.com/t/high-performance-backend-for-talk-on-nextcloud-with-docker/215828)
+* [Nextcloud Talk documentation](https://nextcloud-talk.readthedocs.io/en/latest/quick-install/)
+
 A **H**igh **P**erformance **B**ackend (HPB) requires a signalling service and consists of three components working hand in hand;
 
 1.  **STUN** service is part of TURN for _discovering_ NATed/firewalled external IP's. TURN is both a ‘**T**raversal **U**sing **R**elays around **N**AT’ (TURN) server and a ‘**S**ession **T**raversal **U**tilities for **N**AT’ (STUN) server. A STUN server is provided by default in Nextcloud, but you can replace it with your own. 
@@ -183,6 +186,4 @@ services:
       - TALK_PORT=3478
       - INTERNAL_SECRET=secret #long secretpasswordkey
     restart: unless-stopped
-
 ```
-
