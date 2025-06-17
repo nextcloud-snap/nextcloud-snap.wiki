@@ -143,11 +143,12 @@ or [mod_proxy_wstunnel - Apache HTTP Server Version 2.4](https://httpd.apache.or
 > make sure you have a long `secretpasswordkey` (**min. 24 chars**, better **32 chars**) for each service!
 
 ----
-<details>
-
-<summary>**HPB for Talk in Nextcloud with Docker, multi-tenant setup example with docker**</summary>
 
 ## HPB for Talk in Nextcloud with Docker, multi-tenant setup example with docker
+
+<details>
+
+<summary>HPB multi-tenant setup example with docker</summary>
 
 ````
 `name: 'hpb'
