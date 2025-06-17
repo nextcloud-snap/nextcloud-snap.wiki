@@ -145,7 +145,7 @@ or [mod_proxy_wstunnel - Apache HTTP Server Version 2.4](https://httpd.apache.or
 ----
 <details>
 
-<summary>HPB for Talk in Nextcloud with Docker, multi-tenant setup example with docker</summary>
+<summary>**HPB for Talk in Nextcloud with Docker, multi-tenant setup example with docker**</summary>
 
 ## HPB for Talk in Nextcloud with Docker, multi-tenant setup example with docker
 
