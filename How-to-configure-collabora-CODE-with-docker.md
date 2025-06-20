@@ -54,9 +54,9 @@ Each `aliasgroup` represents the allowed "client" domain, which will prevent unr
 - aliasgroup2=https://cloud.otherdomain.tld:443,https://cloud\\.otherdomain\\.tld:443
 - aliasgroup3=https://cloud.somedomain.tld:443,https://cloud\\.somedomain\\.tld:443
 ```
-## Collabora docker options
+## Collabora Docker parameters
 
-there are several options available:
+there are several parameters available:
 ```
 - extra_params=
  --o:ssl.enable=false         # disable collabora/coolswd ssl termination
