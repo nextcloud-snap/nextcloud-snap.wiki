@@ -279,6 +279,25 @@ or issue command on host:
 ```
 sudo nextcloud.occ config:system:set session.cookie_secure --value="true"
 ```
+## Session lifetime, auto log out
+
+the default session lifetime ist 24 hours after which an idle user will be logged out automatically. Session lifetime and auto logout may be configured to suit your needs.
+
+* [**session_lifetime**](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-session) parameters are not user specific and apply to all users when configured
+* [**auto_logout**](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#auto-logout) is required and dependent on session_lifetime
+
+> **TIP**:
+>  avoid `session_lifetime` below 4 hours in a corporate environment, as users will complain
+
+[Official Nextcloud documentationm](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-session)
+
+> **TIP**:
+>* the documentation may be misleading, calculate the value for session_lifetime:
+>   * default value 24 hours (`60*60*24`) = `86400` 
+>  * value for 12 hours (`60*60*12`) = `43200`
+>   * value for 8 hours (`60*60*8`) = `28800` 
+>   * value for 4 hours (`60*60*4`) = `14400`
+
 ## Remove signup link
 
 edit `config.php` and add/edit line in `config.php`
