@@ -291,6 +291,17 @@ the default session lifetime ist 24 hours after which an idle user will be logge
 
 [Official Nextcloud documentationm](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#user-session)
 
+
+edit `config.php` and add/edit section
+
+    sudo nano /var/snap/nextcloud/current/nextcloud/config/config.php 
+
+```
+    'session_lifetime' => 28800,
+    'session_keepalive' => false,
+    'auto_logout' => true,
+```  
+
 > [!TIP]
 > the documentation may be misleading, calculate the value for session_lifetime:
 >  * default value 24 hours (`60*60*24`) = `86400` 
