@@ -309,13 +309,7 @@ edit `config.php` and add/edit section
 >  * value for 8 hours (`60*60*8`) = `28800` 
 >  * value for 4 hours (`60*60*4`) = `14400`
 
-> Example configuration (auto log out after 24h idle):
-> ```
->  `'remember_login_cookie_lifetime' => 7200,`
->  `'session_lifetime' => 86400,`
->  `'session_keepalive' => false,`
->  `'auto_logout' => true,`
->```
+----
 
 ## Remove signup link
 
