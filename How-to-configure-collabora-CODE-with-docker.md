@@ -40,7 +40,7 @@ services:
 >
 > `- aliasgroup` iterating 1,2,3 for multiple domains. IMPORTANT: be aware of formatting conventions using `\\` as separator before `.`
 >
-> `- dictionaries` add dictionaries comma seperated `en_US en_GB de_DE` etc.
+> `- dictionaries` add dictionaries space seperated `en_US en_GB de_DE` etc.
 >
 > WOPI is not necessary when defining aliasgroups as allowed hosts
 >
