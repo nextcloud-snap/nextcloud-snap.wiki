@@ -25,7 +25,7 @@ services:
       # - aliasgroup3=https://cloud.somedomain.tld:443,https://cloud\\.somedomain\\.tld:443 # enable for aliasgroup3
       - username=admin
       - password=********         # Replace with a strong password
-      - dictionaries=en_GB,en_US,de_DE
+      - dictionaries=en_GB en_US de_DE
       - extra_params=
       --o:ssl.enable=false 
       --o:ssl.termination=true
@@ -40,7 +40,7 @@ services:
 >
 > `- aliasgroup` iterating 1,2,3 for multiple domains. IMPORTANT: be aware of formatting conventions using `\\` as separator before `.`
 >
-> `- dictionaries` add dictionaries comma seperated `en_US,en_GB,de_DE` etc.
+> `- dictionaries` add dictionaries comma seperated `en_US en_GB de_DE` etc.
 >
 > WOPI is not necessary when defining aliasgroups as allowed hosts
 >
@@ -68,7 +68,7 @@ there are several parameters available:
 ## Dictionaries
 
 ```
-- dictionaries=en_GB,en_US,de_DE
+- dictionaries=en_GB en_US de_DE
 ```
 
 ## Nextcloud Office Statistics and admin interface
