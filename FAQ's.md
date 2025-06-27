@@ -250,13 +250,13 @@ sudo nextcloud.occ app:disable recognize
    > uninstall Recognize app before an update and reinstall after update -- if the Snap will not start after update, [revert](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#revert-nextcloud-snap) and remove Recognize, then [update manually](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#update-nextcloud-snap) and reinstall Recognize
    
    > [!IMPORTANT]
-   > Latest Recognize versions, when in WASM mode, require Node.js 20, which in turn requires a version of glibc >= 2.28 (more context [here](https://github.com/nextcloud/recognize/issues/1130)). The nextcloud snap is still using glibc 2.27 (from core18), so Recognize's WASM mode won't work with the snap till [this issue](https://github.com/nextcloud-snap/nextcloud-snap/issues/2908) is solved.
+   > Latest Recognize versions, when in WASM mode, require Node.js 20, which in turn requires a version of glibc >= 2.28 (more context [here](https://github.com/nextcloud/recognize/issues/1130)). The nextcloud snap is still using glibc 2.27 (from core18) due to [Snap confinement](https://snapcraft.io/docs/snap-confinement), so Recognize's WASM mode won't work with the snap till [this issue](https://github.com/nextcloud-snap/nextcloud-snap/issues/2908) is solved.
 
 
 #### Memories app
 
    >[!NOTE]
-   > Similar to [Recognize](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#recognize-app) the Memories app tries to load `tensorflow` in `node.js` and will bump into glibc 2.27 and fail, so the Memories app won't work with the snap until [this issue](https://github.com/nextcloud-snap/nextcloud-snap/issues/2908) is solved.
+   > Similar to [Recognize](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#recognize-app) the Memories app tries to load `tensorflow` in `node.js` and will bump into glibc 2.27 and fail due to [Snap confinement](https://snapcraft.io/docs/snap-confinement), so the Memories app won't work with the snap until [this issue](https://github.com/nextcloud-snap/nextcloud-snap/issues/2908) is solved.
 
 * [Memories](https://apps.nextcloud.com/apps/memories)
   * Disable **memories**:  
