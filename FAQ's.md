@@ -81,7 +81,7 @@ disable setup warning in **Administration settings** --> **Talk** --> _disable w
 </p>
 
 ----
-## **Q: Add missing indeces warning is displayed, how can I add missing indeces to the database?**
+## **Q: Add missing indices warning is displayed, how can I add missing indices to the database?**
 
 ![grafik](https://github.com/nextcloud-snap/nextcloud-snap/assets/54933878/1fcd24eb-68c5-434f-a773-2da1b9e4bd47)
 
