@@ -78,6 +78,33 @@ array (
   0 => '127.0.0.1',
 ),
 ```
+# Configuration when using Caddy as a reverse proxy
+
+When using Caddy as a reverse proxy in front of you nextcloud instance, you also have to take this into account: the `trusted_proxies` array must contain all IP addresses in the chain that will forward connections to the server.
+
+In the following example, where Caddy and the Nextcloud snap are both running as containers on an Incus server, and the Caddy container has two network interfaces:
+1. one physical (`eth0`) connected to the home network,
+2. and another one (`enp4s0`) to the bridge network (`incusbr0` with range `10.177.116.1/24`).
+
+```
++------------------------------------------+----------------------------------+
+|                   NAME                   |            IPV4                  |
++------------------------------------------+----------------------------------+
+| caddy-container                          | 10.177.116.10 (eth0)             |
+|                                          | <caddy-home-network-IP> (enp4s0) |
++------------------------------------------+----------------------------------+
+| nextcloud-container                      | 10.177.116.11 (eth0)             |
++------------------------------------------+----------------------------------+
+```
+
+You would need to add the following to the `trusted_proxies` array:
+```
+$ sudo nextcloud.occ config:system:get trusted_proxies
+127.0.0.1
+10.177.116.10
+<caddy-home-network-IP>
+<public-IP>
+```
 
 ----
 
