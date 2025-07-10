@@ -108,7 +108,7 @@ $ sudo nextcloud.occ config:system:get trusted_proxies
 ```
 
 ## Caddy
-Besides that, the <public-IP> needs to be in the Caddy's [trusted_proxies](https://caddyserver.com/docs/caddyfile/options#trusted-proxies):
+Besides that, the `<public-IP>` needs to be in the Caddy's [trusted_proxies](https://caddyserver.com/docs/caddyfile/options#trusted-proxies):
 
 Following the example above, this should be added to the `Caddyfile`:
 ```
