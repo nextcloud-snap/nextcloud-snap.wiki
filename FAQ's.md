@@ -121,7 +121,7 @@ If you get a message that the integrity check has failed due to an invalid files
 
 ### Steps to resolve integrity check failure
 
-1. find the files causing the issue in your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) or by following the link in the message and discover which app (<appname>) those files reference
+1. find the files causing the issue in your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) or by following the link in the message and discover which app (`<appname>`) those files reference
 2. double check the app name in question `sudo nextcloud.occ app:list`
 3. remove the app in question `sudo nextcloud.occ app::remove <appname>`
 4. reinstall the app `sudo nextcloud.occ app:enable <appname>`
