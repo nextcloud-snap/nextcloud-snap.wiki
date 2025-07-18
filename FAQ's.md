@@ -108,7 +108,7 @@ sudo nextcloud.occ maintenance:repair --include-expensive
 > The following mimetype migrations may take a while depending on system resources, so be patient!
 
 ----
-## **Q: "Integrity check failed" what can I do?**
+## **Q: "Integrity check failed... invalid files" what can I do?**
 
 
 >Some files have not passed the integrity check. Further information on how to resolve this issue can be found in the [documentation ](https://docs.nextcloud.com/server/27/go.php?to=admin-code-integrity):arrow_upper_right:. (List of invalid files…)
@@ -126,7 +126,7 @@ If you get a message that the integrity check has failed due to an invalid file 
 3. remove the app in question `sudo nextcloud.occ app::remove <appname>`
 4. reinstall the app `sudo nextcloud.occ app:enable <appname>`
 5. run the integrity check manually and see output`sudo nextcloud.occ integrity:check-core`
-6. run the integrity check on the app 'sudo nextcloud.occ integrity:check-app <appname>`
+6. run the integrity check on the app `sudo nextcloud.occ integrity:check-app <appname>`
 
 ----
 ## **Q: Incorrect version displayed on [Nextcloud security scan](https://scan.nextcloud.com/)**
