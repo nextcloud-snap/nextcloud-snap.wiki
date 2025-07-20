@@ -114,7 +114,7 @@ sudo nextcloud.occ maintenance:repair --include-expensive
 >Some files have not passed the integrity check. Further information on how to resolve this issue can be found in the [documentation ](https://docs.nextcloud.com/server/27/go.php?to=admin-code-integrity):arrow_upper_right:. (List of invalid files…)
 
 
-If you get a message that the integrity check has failed due to an invalid files, check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) for the invalid files. There is usually a link in the integrity failure message with a list of the files causing integrity failure. Within that listing there is usually a reference to the app directory from which you may deduce the app name (i.e "spreed"). 
+If you get a message that the integrity check has failed due to invalid files, check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) for the invalid files. There is usually a link in the integrity failure message with a list of the files causing integrity failure. Within that listing there is usually a reference to the directory from which you may deduce the app name (i.e "spreed"). 
 
 > [!IMPORTANT]
 > #### Read the [documentation](https://docs.nextcloud.com/server/27/admin_manual/issues/code_signing.html#fixing-invalid-code-integrity-messages)
