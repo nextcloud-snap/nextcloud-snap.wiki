@@ -73,7 +73,6 @@ services:
 
   nc-talk:
     container_name: talk_hpb
-    #image: nextcloud/aio-talk:latest
     image: ghcr.io/nextcloud-releases/aio-talk:latest
     init: true
     ports:
