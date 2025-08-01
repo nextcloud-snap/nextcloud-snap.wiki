@@ -32,12 +32,6 @@ sudo nextcloud.occ list
 sudo nextcloud.occ config:list system
 ```
 
-### View all app and system configurations
-
-```
-sudo nextcloud.occ config:list all
-```
-
 ### View apps in Nextcloud
 ```
 sudo nextcloud.occ app:list
@@ -97,6 +91,11 @@ sudo nextcloud.occ app:list
       user:add-app-password
 ```
 
+### View all app and system configurations
+
+```
+sudo nextcloud.occ config:list all
+```
 
 ### Further config functions:
 ```
