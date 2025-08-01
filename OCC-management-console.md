@@ -27,6 +27,17 @@ sudo nextcloud.occ status
 sudo nextcloud.occ list
 ```
 
+### View system configuration
+```
+sudo nextcloud.occ config:list system
+```
+
+### View all app and system configurations
+
+```
+sudo nextcloud.occ config:list all
+```
+
 ### View apps in Nextcloud
 ```
 sudo nextcloud.occ app:list
@@ -84,6 +95,19 @@ sudo nextcloud.occ app:list
       integrity:check-app
       integrity:sign-app
       user:add-app-password
+```
+
+
+### Further config functions:
+```
+      config:app:delete                    
+      config:app:get                       
+      config:app:set                       
+      config:import                        
+      config:list                          
+      config:system:delete                 
+      config:system:get                    
+      config:system:set   
 ```
 
 ### Reset user password
