@@ -100,8 +100,12 @@ services:
 
 ![grafik](https://github.com/user-attachments/assets/abff3df2-a0fd-4a4f-aeae-ca6b4ad78cbe)
 
-### Example Nextcloud HPB configuration
+### Examples Nextcloud HPB configuration
 
+Example 1
+<img width="1136" height="382" alt="grafik" src="https://github.com/user-attachments/assets/0d3bd3b4-60da-4478-88fe-56e9f0345177" />
+
+Example 2
 ![grafik](https://github.com/user-attachments/assets/c657a323-2b9b-48a7-8a5d-6ccb66fa8703)
 
 ----
