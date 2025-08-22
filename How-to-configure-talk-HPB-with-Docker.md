@@ -8,11 +8,12 @@
 
 A **H**igh **P**erformance **B**ackend (HPB) requires a signalling service and consists of three components working hand in hand;
 
-1.  **STUN** service is part of TURN for _discovering_ NATed/firewalled external IP's. TURN is both a ‘**T**raversal **U**sing **R**elays around **N**AT’ (TURN) server and a ‘**S**ession **T**raversal **U**tilities for **N**AT’ (STUN) server. A STUN server is provided by default in Nextcloud, but you can replace it with your own. 
+1.  **STUN** service (**S**ession **T**raversal **U**tilities for **N**AT)  for *discovering* NATed/firewalled external IP's. Nextcloud provides a default STUN server but can be replaced with your own.
     +  Examples: `stun.nextcloud.com:443` or `stun.yourdomain.tld:3478` or both
-2.  **TURN** service like "coturn" or "eturnal" for _connecting_ NATed/firewalled external IP's and controlling WebRTC streams. Its main role is to help WebRTC clients behind routers to communicate and relays the audio and video data through firewalls and port restrictions. 
+3.  **TURN** service (**T**raversal **U**sing **R**elays around **N**AT) like "coturn" or "eturnal" for *connecting* NATed/firewalled external IP's and controlling WebRTC streams. Its main role is to help WebRTC clients behind routers to communicate and relays the audio and video data through firewalls and port restrictions.
     + Examples: `turn.yourdomain.tld:3478` or `yourdomain.tld:3478`
-3.  **Signalling** service like "Janus: the general purpose WebRTC server" is required for calls and conversations with multiple participants. The signaling server is used to establish a WebSocket  connection between the participants in the call. Without it, all participants would have to upload their own audio/video individually for each other participant causing connectivity issues. 
+    + Encryption is optional for TURN & STUN and will be handled by encrypted Nextcloud
+5.  **Signalling** service like "[Janus WebRTC server](https://janus.conf.meetecho.com/)" or "[Spreed WebRTC server](https://www.spreed.eu/contact-nextcloud-talk-high-performance-backend)" is required for calls and conversations with multiple participants. The signaling server is used to establish a WebSocket  connection between the participants in the call. Without it, all participants would have to upload their own audio/video individually for each other participant causing connectivity issues.
     + Example: `https://signal.yourdomain.tld`
 
 Official documentation: 
