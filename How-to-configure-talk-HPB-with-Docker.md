@@ -13,7 +13,7 @@ A **H**igh **P**erformance **B**ackend (HPB) requires a signalling service and c
 3.  **TURN** service (**T**raversal **U**sing **R**elays around **N**AT) like "coturn" or "eturnal" for *connecting* NATed/firewalled external IP's and controlling WebRTC streams. Its main role is to help WebRTC clients behind routers to communicate and relays the audio and video data through firewalls and port restrictions.
     + Examples: `turn.yourdomain.tld:3478` or `yourdomain.tld:3478`
     + Encryption is optional for TURN & STUN and will be handled by encrypted Nextcloud
-5.  **Signalling** service like "[Janus WebRTC server](https://janus.conf.meetecho.com/)" or "[Spreed WebRTC server](https://www.spreed.eu/contact-nextcloud-talk-high-performance-backend)" is required for calls and conversations with multiple participants. The signaling server is used to establish a WebSocket  connection between the participants in the call. Without it, all participants would have to upload their own audio/video individually for each other participant causing connectivity issues.
+5.  **WebRTC Signalling** service like "[Janus WebRTC server](https://janus.conf.meetecho.com/)" or "[Spreed WebRTC server](https://www.spreed.eu/contact-nextcloud-talk-high-performance-backend)" is required for calls and conversations with multiple participants. The signaling server is used to establish a WebSocket  connection between the participants in the call. Without it, all participants would have to upload their own audio/video individually for each other participant causing connectivity issues.
     + Example: `https://signal.yourdomain.tld`
 
 Official documentation: 
