@@ -30,7 +30,7 @@ see [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#q-nextcl
 
 A prevalent cause of auto-update issues is attributed to [**incompatible third party apps**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#known-incompatible-third-party-apps) due to [snap confinement](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#q-what-is-snap-confinement). Any apps requiring access to executable binaries will cause auto-updates to fail since these are not included in the snap. Disabling the [misbehaving apps](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#known-incompatible-third-party-apps) usually resolves the auto-update issue. Sometimes apps can be re-installed or re-enabled after successful manual refresh (update)... but may recur during the next auto-update.
 
-[Known incompatible third party apps](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#known-incompatible-third-party-apps)
+[**Known incompatible third party apps**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#known-incompatible-third-party-apps)
 
  If your Nextcloud interface is unavailable or in [**Maintenance mode**](https://docs.nextcloud.com/server/latest/admin_manual/maintenance/backup.html#maintenance-mode), you can disable apps using the [**management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console) or command line:
 
