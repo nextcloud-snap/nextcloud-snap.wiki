@@ -36,9 +36,12 @@ Nextcloud snap is designed to update (refresh) automatically by default.
 
 ----
 
-## **Q: Nextcloud snap stopped working after an update. What can I do?**
+## **Q: Nextcloud snap stopped working after an automatic update. What can I do?**
 
-See [what to do if an update breaks my Nextcloud](https://github.com/nextcloud-snap/nextcloud-snap/wiki/What-do-I-do-if-an-update-breaks-Nextcloud%3F)
+See [what to do if an automatic update breaks my Nextcloud](https://github.com/nextcloud-snap/nextcloud-snap/wiki/What-do-I-do-if-an-update-breaks-Nextcloud%3F)
+See [how to manage automatic updates with snapd](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-automatic-updates)
+See [how to revert Nextcloud snap after a failed automatic update](https://help.nextcloud.com/t/how-to-revert-nextcloud-snap-after-failed-update/216034)
+See [how to resolve automatic update issues](https://help.nextcloud.com/t/how-to-manage-failed-automatic-update-in-nextcloud-snap/230652)
 
 > [!NOTE]
 > First of all, let's get you back up and running. Snaps were designed to have a robust upgrade story. In the case of the Nextcloud snap, every time it refreshes (updates), it takes a snapshot of the database and other version-specific things (not the raw data though, e.g. pictures and documents) and holds them alongside the old revision of the snap.
