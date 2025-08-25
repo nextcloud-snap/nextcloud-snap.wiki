@@ -1,6 +1,6 @@
 # High Performance Backend for Talk in Nextcloud with Docker
 
-## [Nextcloud community how-to](https://help.nextcloud.com/t/high-performance-backend-for-talk-on-nextcloud-with-docker/215828/3)
+## Please prefer the [Nextcloud community how-to](https://help.nextcloud.com/t/high-performance-backend-for-talk-on-nextcloud-with-docker/215828)
 
 > [!NOTE]
 > Be aware, this how to is **provided as-is** and is not supported by the Nextcloud snap team!
