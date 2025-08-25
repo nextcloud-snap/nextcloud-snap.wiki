@@ -35,9 +35,5 @@ A prevalent cause of auto-update issues is attributed to [**incompatible third p
 1. List apps: ` sudo nextcloud.occ app:list` 
 2. Disable app:  `sudo nextcloud.occ app:disable <appname>`
     * Remove app: `sudo nextcloud.occ app:remove <appname>` 
-3. Enable app: `sudo nextcloud.occ app:enable <appname>`
+3. Refresh snap: `sudo snap refresh nextcloud`
 
-### 4. Manually update = refresh Nextcloud snap
-```
-sudo snap refresh nextcloud
-```
