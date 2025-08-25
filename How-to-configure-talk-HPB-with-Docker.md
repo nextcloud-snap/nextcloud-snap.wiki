@@ -1,9 +1,10 @@
 # High Performance Backend for Talk in Nextcloud with Docker
 
+## [Nextcloud community how to](https://help.nextcloud.com/t/high-performance-backend-for-talk-on-nextcloud-with-docker/215828/3)
+
 > [!NOTE]
 > Be aware, this how to is **provided as-is** and is not supported by the Nextcloud snap team!
 
-* [Nextcloud community how to](https://help.nextcloud.com/t/high-performance-backend-for-talk-on-nextcloud-with-docker/215828)
 * [Nextcloud Talk documentation](https://nextcloud-talk.readthedocs.io/en/latest/quick-install/)
 
 A **H**igh **P**erformance **B**ackend (HPB) requires a signalling service and consists of three components working hand in hand;
