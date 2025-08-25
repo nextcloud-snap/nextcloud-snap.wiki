@@ -1,5 +1,7 @@
 # How to configure Collabora CODE with docker for Nextcloud snap
 
+## Please prefer the [Nextcloud community how-to](https://help.nextcloud.com/t/install-configure-collabora-code-on-nextcloud-with-docker/216725)
+
 > [!NOTE]
 >**Be aware, this how to is as-is and is not supported by the Nextcloud snap team!**
 
