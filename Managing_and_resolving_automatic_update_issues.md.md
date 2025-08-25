@@ -15,15 +15,16 @@ With that command, you should be back up and running right at the moment before 
 
 see [FAQ's](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#q-nextcloud-snap-stopped-working-after-an-automatic-update-what-can-i-do)
 
-#### 2.1 Backup your running snap now!
-This would be the perfect opportunity to create a complete Nextcloud snap backup including configuration, apps, certificates, database and data.
-
-* stop Nextcloud snap `sudo snap stop nextcloud`
-* save Nextcloud snap `sudo snap save nextcloud`
-* start Nextcloud snap `sudo snap start nextcloud`
-* copy/move snapshot (*.zip) in `/var/lib/snapd/snapshots` to wherever
-
-see [Backup, restore & migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
+> [!TIP]
+> ### 2.1 Backup your running snap now!
+>This would be the perfect opportunity to create a complete Nextcloud snap backup including configuration, apps, certificates, database and data.
+>
+>* stop Nextcloud snap `sudo snap stop nextcloud`
+>* save Nextcloud snap `sudo snap save nextcloud`
+>* start Nextcloud snap `sudo snap start nextcloud`
+>* copy/move snapshot (*.zip) in `/var/lib/snapd/snapshots` to wherever
+>
+>see [Backup, restore & migrate](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Backup-and-Restore)
 
 ### 3. Resolve auto-update issues
 
