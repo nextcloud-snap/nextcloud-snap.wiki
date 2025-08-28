@@ -4,6 +4,8 @@
 
 ## External media, network shares and storage
 
+See [Snapcraft removable media interface](https://snapcraft.io/docs/removable-media-interface)
+
 External media can be any device (e.g. external disk partition, SAMBA network, NFS network, SSHFS network etc.). The device should be available at system boot and mounted in `/etc/fstab` on host.
 
 ## What permissions should external media have?
@@ -71,3 +73,5 @@ In a self-hosted environment on **Ubuntu** where **SSH** is available on the loc
 * [How to add samba shares and local shares](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-add-samba-shares-and-local-shares)
 
 ## [**Permissions and confinement**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Default-path#permissions-and-confinement)
+
+### [Snapcraft documentation](https://snapcraft.io/docs/removable-media-interface)
