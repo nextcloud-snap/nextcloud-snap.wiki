@@ -21,7 +21,7 @@ this will display the number of brute force attempts from **your** IP-address
 
 Reset brute force attempts:
 ```
-sudo nextcloud.occ security:bruteforce:reset <ip-address>
+sudo nextcloud.occ security:bruteforce:reset <your.external.ip.address>
 ```
 
 or 
