@@ -1,4 +1,4 @@
-# Brute force protection and throttling
+# Managing security brute force protection and throttling in Nextcloud snap
 
 > Nextcloud has built-in protection against brute force attempts.
 
