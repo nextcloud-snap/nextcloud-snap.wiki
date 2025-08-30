@@ -8,7 +8,18 @@ See [Nextcloud documentation](https://docs.nextcloud.com/server/latest/admin_man
 
 ## Unblock / reset an ip-address
 
-issue command on host:
+List logged brute force attempts:
+```
+sudo nextcloud.occ security:bruteforce:attempts <your.external.ip.address>
+```
+this will display the number of brute force attempts from **your** IP-address
+```
+  - bypass-listed: false
+  - attempts: 13
+  - delay: 25000
+``` 
+
+Reset brute force attempts:
 ```
 sudo nextcloud.occ security:bruteforce:reset <ip-address>
 ```
