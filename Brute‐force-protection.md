@@ -12,7 +12,7 @@ List logged brute force attempts:
 ```
 sudo nextcloud.occ security:bruteforce:attempts <your.external.ip.address>
 ```
-this will display the number of brute force attempts from **your** IP-address, whether the IP-address is whitelisted and the throttling duration
+this will display whether **your** IP-address is whitelisted, the number of brute force attempts from **your** IP-address and the throttling duration
 ```
   - bypass-listed: false
   - attempts: 13
