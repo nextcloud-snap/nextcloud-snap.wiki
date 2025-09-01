@@ -51,7 +51,7 @@ If you get a message that the integrity check has failed due to invalid files, c
 
 > [!IMPORTANT]
 > #### Read the [documentation](https://docs.nextcloud.com/server/27/admin_manual/issues/code_signing.html#fixing-invalid-code-integrity-messages)
-> See the link to list invalid files!
+> See the link to list of invalid files! ✔
 
 ### Steps to resolve integrity check failure
 
