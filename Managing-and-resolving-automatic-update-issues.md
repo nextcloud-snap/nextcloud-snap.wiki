@@ -39,3 +39,28 @@ A prevalent cause of auto-update issues is attributed to [**incompatible third p
     * Remove app: `sudo nextcloud.occ app:remove <appname>` 
 3. Refresh snap: `sudo snap refresh nextcloud`
 
+----
+
+## Resolve failed integrity check "Integrity check failed... invalid files"
+
+
+>Some files have not passed the integrity check. Further information on how to resolve this issue can be found in the [documentation ](https://docs.nextcloud.com/server/27/go.php?to=admin-code-integrity):arrow_upper_right:. (List of invalid files…)
+
+
+If you get a message that the integrity check has failed due to invalid files, check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) for the invalid files. There is usually a link in the integrity failure message with a list of the files causing integrity failure. Within that listing there is usually a reference to the directory from which you may deduce the app name (i.e "spreed"). 
+
+> [!IMPORTANT]
+> #### Read the [documentation](https://docs.nextcloud.com/server/27/admin_manual/issues/code_signing.html#fixing-invalid-code-integrity-messages)
+
+### Steps to resolve integrity check failure
+
+1. find the files causing the issue in your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs) or by following the link in the message and discover which app (`<appname>`) those files reference
+2. double check the app name in question `sudo nextcloud.occ app:list`
+3. remove the app in question `sudo nextcloud.occ app::remove <appname>`
+4. reinstall the app `sudo nextcloud.occ app:enable <appname>`
+5. run the integrity check manually and see output`sudo nextcloud.occ integrity:check-core`
+6. run the integrity check on the app `sudo nextcloud.occ integrity:check-app <appname>`
+
+The message should disappear. You may want to [truncate your logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs#truncate-logs).
+
+
