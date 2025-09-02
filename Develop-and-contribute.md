@@ -126,33 +126,33 @@ Example script:
 #################################################################################
          # Script description  -scubamuc- https://scubamuc.github.io/ #
 #################################################################################
-# Setup Nextcloud snap testing environment
-# This script assumes you are running your test instance behind a reverse proxy  
-# managing encryption
+## Setup Nextcloud snap testing environment
+## This script assumes you are running your test instance behind a reverse proxy  
+## managing encryption
 #################################################################################
 ## Optional auto setup admin user excluding recommended apps ##
 ## remove `#` to activate auto setup                         ##
-# sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
+        #sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
 ###############################################################
-# backup working config.php
+## backup working config.php ##
         sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
-# set default phone region
+## set default phone region ##
         sudo nextcloud.occ config:system:set default_phone_region --value="GB" ;
-# set http compression (optional)
+## set http compression (optional) ##
         sudo snap set nextcloud http.compression=true ;
-# set trusted proxies (if reverse proxy is present)
+## set trusted proxies (if reverse proxy is present) ##
         sudo nextcloud.occ config:system:set trusted_proxies 0 --value="reverse.proxy.ip" ;
-# set trusted domains
+## set trusted domains ##
         sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.my.domain.xyz" ;
-# set overwritehostprotocol (optional)
+## set overwritehostprotocol (optional) ##
         sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
-# set mail address in user profile for admin user
+## set mail address in user profile for admin user ##
         sudo nextcloud.occ occ user:setting <ADMINUSER> settings email "<ADMINUSER>@example.tld"
-# set email for admin user (optional)
+## set email for admin user (optional) ##
 	sudo nextcloud.occ config:system:set mail_from_address --value="cloud.admin" ;
 	sudo nextcloud.occ config:system:set mail_smtpmode --value="smtp" ;
 	sudo nextcloud.occ config:system:set mail_sendmailmode --value="smtp" ;
-	sudo nextcloud.occ config:system:set mail_domain --value="your.domain.com" ;
+	sudo nextcloud.occ config:system:set mail_domain --value="your.domain.tld" ;
 	sudo nextcloud.occ config:system:set mail_smtpauth --value="1" ;
 	sudo nextcloud.occ config:system:set mail_smtphost --value="your.smpt.host" ;
 	sudo nextcloud.occ config:system:set mail_smtpport --value="port" ;
@@ -164,22 +164,22 @@ Example script:
 ## This section is optional for recommended apps and may be completely omitted!##
 ## Auto setup Built in CODE & Nextcloud office                                 ##
 #################################################################################
-# install required packages on host
-  sudo apt install fontconfig glibc-source ;
-# Set overwrite-cli
-  sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.my.domain.xyz" ;
-# 1. Disable CODE
-  sudo nextcloud.occ app:disable richdocumentscode ;
-# 2. Disable Nextcloud office
-  sudo nextcloud.occ app:disable richdocuments ;
-# 3. Delete public_wopi configuration
-  sudo nextcloud.occ config:app:delete richdocuments public_wopi_url ;
-# 4. Delete wopi_url configuration
-  sudo nextcloud.occ config:app:delete richdocuments wopi_url ;
-# 5. Enable Nextcloud office
-  sudo nextcloud.occ app:enable richdocuments ;
-# 6. Enable CODE
-  sudo nextcloud.occ app:enable richdocumentscode ;
+## install required packages on host ##
+	sudo apt install fontconfig glibc-source ;
+## Set overwrite-cli ##
+	sudo nextcloud.occ config:system:set overwrite.cli.url --value="https://cloud.my.domain.tld" ;
+## 1. Disable CODE ##
+	sudo nextcloud.occ app:disable richdocumentscode ;
+## 2. Disable Nextcloud office ##
+	sudo nextcloud.occ app:disable richdocuments ;
+## 3. Delete public_wopi configuration ##
+	sudo nextcloud.occ config:app:delete richdocuments public_wopi_url ;
+## 4. Delete wopi_url configuration ##
+	sudo nextcloud.occ config:app:delete richdocuments wopi_url ;
+## 5. Enable Nextcloud office ##
+	sudo nextcloud.occ app:enable richdocuments ;
+## 6. Enable CODE ##
+	sudo nextcloud.occ app:enable richdocumentscode ;
 
 exit
 ```
