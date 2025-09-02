@@ -124,16 +124,13 @@ Example script:
 ```bash
  #!/bin/bash
 #################################################################################
-         # Script description  -scubamuc- https://scubamuc.github.io/ #
-#################################################################################
-## Setup Nextcloud snap testing environment
-## This script assumes you are running your test instance behind a reverse proxy  
-## managing encryption
+                ## -scubamuc- https://scubamuc.github.io/ ##
+## Setup Nextcloud snap testing environment --> LXC, bare-metal, VM etc...
+## Script assumes your test instance is behind a reverse proxy managing SSL
 #################################################################################
 ## Optional auto setup admin user excluding recommended apps ##
-## remove `#` to activate auto setup                         ##
         #sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
-###############################################################
+#################################################################################
 ## backup working config.php ##
         sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
 ## set default phone region ##
@@ -162,7 +159,7 @@ Example script:
 
 #################################################################################
 ## This section is optional for recommended apps and may be completely omitted!##
-## Auto setup Built in CODE & Nextcloud office                                 ##
+## auto setup Collabora built-in CODE & Nextcloud office for Nextcloud snap    ##
 #################################################################################
 ## install required packages on host ##
 	sudo apt install fontconfig glibc-source ;
