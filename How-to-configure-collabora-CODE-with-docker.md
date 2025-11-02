@@ -58,13 +58,16 @@ Each `aliasgroup` represents the allowed "client" domain, which will prevent unr
 ```
 ## Collabora Docker parameters
 
-there are several parameters available:
+### optional extra parameters etc. refer to the docs
 ```
-- extra_params=
- --o:ssl.enable=false         # disable collabora/coolswd ssl termination
- --o:ssl.termination=true     # enable reverse proxy ssl termination
- --o:logging.level=warning    # loglevel
- --o:user_interface.mode=compact   # web ui view
+    -extra_params=
+        --o:ssl.enable=false disable ssl termination in coolswd/collabora
+        --o:ssl.termination=true forwarding http to reverse proxy handling ssl termination
+        --o:mount_jail_tree=true
+        --o:home_mode.enable=true
+        --o:logging.level_startup=warning
+        --o:logging.disable_server_audit=true
+
 ```
 
 ## Dictionaries
