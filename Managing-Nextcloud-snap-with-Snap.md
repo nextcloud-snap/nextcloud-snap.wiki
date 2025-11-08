@@ -163,6 +163,26 @@ The above procedure may be scripted ([example script](https://github.com/scubamu
 ```
 sudo snap restore "snapshot-ID"
 ```
+## Snap change in progress! 
+
+discover the snap change in progress:
+
+```
+snap changes
+```
+
+example output:
+```
+ID    Status  Spawn                   Ready                   Summary
+1426  Done    yesterday at 17:26 CET  yesterday at 17:26 CET  Auto-refresh snap "curl"
+1427  Doing   yesterday at 19:03 CET  today at 00:55 CET      <some process name>  "nextcloud"
+```
+The process ID is 1427 in the above example has status "Doing" and looks like its taking too long (you'll have a different process ID)
+ 
+abort the process
+```
+sudo snap abort <ID>
+```
 
 ## Remove snap snapshot
 
