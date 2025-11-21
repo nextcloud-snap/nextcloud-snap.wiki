@@ -15,7 +15,7 @@ After installation, Nextcloud will start automatically.  Assuming you and the de
 Upon visiting the Nextcloud installation for the first time, you will be prompted to enter an admin _username_ and _password_ before Nextcloud is initialised. This may take a while depending on resources and the device.
 
 <p align="center" width="100%">
-    <img width="419" height="547" alt="grafik" src="https://github.com/user-attachments/assets/b00ba1a3-0ce2-4590-9411-e0df59be1c1c" alt="first start">
+    <img width="35%" alt="grafik" src="https://github.com/user-attachments/assets/b00ba1a3-0ce2-4590-9411-e0df59be1c1c" alt="first start">
 </p>
 
 After you provide that information you will be logged in and able to install apps, create users, and upload files.
