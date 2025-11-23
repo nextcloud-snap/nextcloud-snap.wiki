@@ -55,6 +55,23 @@ Setup the app via the following command: \
 `sudo nextcloud.occ notify_push:setup https://cloud.example.com/push` \
 Replacing `cloud.example.com` with your instance domain.
 
+# Verify notify push is working
+## Verify connection using `occ` commands
+View notify push metrics:
+```
+sudo nextcloud.occ notify_push:metrics
+```
+
+## Notify push logging and debugging
+Debug option for notify_push
+```
+sudo -u www-data php /var/www/nextcloud/occ notify_push:log debug
+```
+and
+```
+sudo journalctl -eu notify_push
+```
+
 # Uninstall
 ## A. Stop & disable the systemd unit
 1. `sudo systemctl stop notify_push`
