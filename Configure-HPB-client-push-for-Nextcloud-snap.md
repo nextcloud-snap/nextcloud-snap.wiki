@@ -78,7 +78,7 @@ Messages sent (custom): 0
 ## Notify push logging and debugging
 Debug option for notify_push
 ```
-sudo -u www-data php /var/www/nextcloud/occ notify_push:log debug
+sudo nextcloud.occ notify_push:log debug
 ```
 and
 ```
