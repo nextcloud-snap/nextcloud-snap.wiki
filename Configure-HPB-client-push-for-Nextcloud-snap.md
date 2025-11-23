@@ -55,11 +55,24 @@ Setup the app via the following command: \
 `sudo nextcloud.occ notify_push:setup https://cloud.example.com/push` \
 Replacing `cloud.example.com` with your instance domain.
 
-# Verify notify push is working
-## Verify connection using `occ` commands
-View notify push metrics:
+# Verify client push operation
+## Verify notify_push metrics using `occ` commands
+View client push metrics:
 ```
 sudo nextcloud.occ notify_push:metrics
+```
+example output
+```
+Active connection count: 1
+Active user count: 1
+Total connection count: 10
+Total database query count: 2
+Events received: 12
+Messages sent: 0
+Messages sent (file): 0
+Messages sent (notification): 0
+Messages sent (activity): 0
+Messages sent (custom): 0
 ```
 
 ## Notify push logging and debugging
