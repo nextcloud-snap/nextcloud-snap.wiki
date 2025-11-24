@@ -1,5 +1,18 @@
-> HPB = **H**igh **P**erformance **B**ackend
+# Configure HPB client push for Nextcloud snap 
 
+Developers GitHub: https://github.com/nextcloud/notify_push
+
+> [!IMPORTANT]
+> This app attempts to solve the issue where Nextcloud clients have to periodically check the server if any files have been changed. In order to keep sync snappy, clients wants to check for updates often, which increases the load on the server.
+>
+> With many clients all checking for updates a large portion of the server load can consist of just these update checks.
+>
+> By providing a way for the server to send update notifications to the clients, the need for the clients to make these checks can be greatly reduced.
+>
+> Update notifications are provided on a "best effort" basis, updates might happen without a notification being sent and a notification can be sent even if no update has actually happened. Clients are advised to still perform periodic checks for updates on their own, although these can be run on a much lower frequency.
+
+> [!NOTE]
+> HPB = **H**igh **P**erformance **B**ackend \
 > The following configuration was tested on a fresh Ubuntu Server 22.04 LTS running on a x86_64 processor & on an Ubuntu Server 20.04 LTS running on an aarch64 processor. You need to adjust this steps depending on your OS.
 
 # Prepair FQDN / trusted proxy
@@ -84,6 +97,16 @@ and
 ```
 sudo journalctl -eu notify_push
 ```
+
+By default, the push server only logs warnings, you can temporarily change the log level with an occ command
+```
+sudo nextcloud.occ notify_push:log <level>
+```
+Where level is error, warn, info, debug or trace, or restore the log level to the previous value using
+```
+sudo nextcloud.occ notify_push:log --restore
+```
+
 
 # Uninstall
 ## A. Stop & disable the systemd unit
