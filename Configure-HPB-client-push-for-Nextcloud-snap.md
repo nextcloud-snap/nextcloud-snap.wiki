@@ -15,9 +15,10 @@ Developers GitHub: https://github.com/nextcloud/notify_push
 > HPB = **H**igh **P**erformance **B**ackend \
 > The following configuration was tested on a fresh Ubuntu Server 22.04 LTS running on a x86_64 processor & on an Ubuntu Server 20.04 LTS running on an aarch64 processor. You need to adjust this steps depending on your OS.
 
-# Prepair FQDN / trusted proxy
+# FQDN / trusted proxy configuration
 
-Follow the [instructions here](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap).
+Verify FDQN is correctly configured and trusted proxies are correctly set up.
+See [Hosts & FQDN configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
 
 # Install
 
