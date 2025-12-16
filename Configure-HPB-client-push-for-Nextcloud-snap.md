@@ -89,6 +89,23 @@ Messages sent (activity): 0
 Messages sent (custom): 0
 ```
 
+## Notify push self test
+testing notify push functionality:
+```
+sudo nextcloud.occ notify_push:self-test
+```
+
+result should be something like:
+```
+✓ redis is configured
+✓ push server is receiving redis messages
+✓ push server can load mount info from database
+✓ push server can connect to the Nextcloud server
+✓ push server is a trusted proxy
+✓ push server is running the same version as the app
+```
+
+
 ## Notify push logging and debugging
 Debug option for notify_push
 ```
