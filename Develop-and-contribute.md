@@ -129,39 +129,39 @@ Example script:
 ## Script assumes your test instance is behind a reverse proxy managing SSL
 #################################################################################
 ## Optional auto setup admin user excluding recommended apps ##
-#        sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
+#   sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
 #################################################################################
 ## backup working config.php ##
-        sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
+    sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
 ## set default phone region ##
-        sudo nextcloud.occ config:system:set default_phone_region --value="GB" ;
+    sudo nextcloud.occ config:system:set default_phone_region --value="GB" ;
 ## set http compression (optional) ##
-        sudo snap set nextcloud http.compression=true ;
+    sudo snap set nextcloud http.compression=true ;
 ## set trusted proxies (if reverse proxy is present) ##
-        sudo nextcloud.occ config:system:set trusted_proxies 0 --value="reverse.proxy.ip" ;
+    sudo nextcloud.occ config:system:set trusted_proxies 0 --value="reverse.proxy.ip" ;
 ## set trusted domains ##
-        sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.my.domain.xyz" ;
+    sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.my.domain.xyz" ;
 ## set overwritehostprotocol (optional) ##
-        sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
+    sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
 ## disable appapi
-        sudo nextcloud.occ app:disable app_api ;
+    sudo nextcloud.occ app:disable app_api ;
 ## fix missing indecies
-        sudo nextcloud.occ db:add-missing-indices ;
+    sudo nextcloud.occ db:add-missing-indices ;
 ## fix missing mimetypes
-        sudo nextcloud.occ maintenance:repair --include-expensive ;
+    sudo nextcloud.occ maintenance:repair --include-expensive ;
 ## set mail address in user profile for admin user ##
-        sudo nextcloud.occ occ user:setting <ADMINUSER> settings email "<ADMINUSER>@example.tld"
+    sudo nextcloud.occ occ user:setting <ADMINUSER> settings email "<ADMINUSER>@example.tld"
 ## set email for admin user (optional) ##
-	sudo nextcloud.occ config:system:set mail_from_address --value="cloud.admin" ;
-	sudo nextcloud.occ config:system:set mail_smtpmode --value="smtp" ;
-	sudo nextcloud.occ config:system:set mail_sendmailmode --value="smtp" ;
-	sudo nextcloud.occ config:system:set mail_domain --value="your.domain.tld" ;
-	sudo nextcloud.occ config:system:set mail_smtpauth --value="1" ;
-	sudo nextcloud.occ config:system:set mail_smtphost --value="your.smpt.host" ;
-	sudo nextcloud.occ config:system:set mail_smtpport --value="port" ;
-	sudo nextcloud.occ config:system:set mail_smtpname --value="smtpusername" ;
-	sudo nextcloud.occ config:system:set mail_smtppassword --value="smtppassword" ;
-	sudo nextcloud.occ config:system:set mail_smtpsecure --value="ssl" ;
+    sudo nextcloud.occ config:system:set mail_from_address --value="cloud.admin" ;
+    sudo nextcloud.occ config:system:set mail_smtpmode --value="smtp" ;
+    sudo nextcloud.occ config:system:set mail_sendmailmode --value="smtp" ;
+    sudo nextcloud.occ config:system:set mail_domain --value="your.domain.tld" ;
+    sudo nextcloud.occ config:system:set mail_smtpauth --value="1" ;
+    sudo nextcloud.occ config:system:set mail_smtphost --value="your.smpt.host" ;
+    sudo nextcloud.occ config:system:set mail_smtpport --value="port" ;
+    sudo nextcloud.occ config:system:set mail_smtpname --value="smtpusername" ;
+    sudo nextcloud.occ config:system:set mail_smtppassword --value="smtppassword" ;
+    sudo nextcloud.occ config:system:set mail_smtpsecure --value="ssl" ;
 
 #################################################################################
 ## This section is optional for recommended apps and may be completely omitted!##
