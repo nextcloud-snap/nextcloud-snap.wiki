@@ -129,7 +129,7 @@ Example script:
 ## Script assumes your test instance is behind a reverse proxy managing SSL
 #################################################################################
 ## Optional auto setup admin user excluding recommended apps ##
-        #sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
+#        sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
 #################################################################################
 ## backup working config.php ##
         sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
@@ -143,12 +143,12 @@ Example script:
         sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.my.domain.xyz" ;
 ## set overwritehostprotocol (optional) ##
         sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
-# disable appapi
-	sudo nextcloud.occ app:disable app_api ;
-# fix missing indecies
-	sudo nextcloud.occ db:add-missing-indices ;
-# fix missing mimetypes
-	sudo nextcloud.occ maintenance:repair --include-expensive ;
+## disable appapi
+        sudo nextcloud.occ app:disable app_api ;
+## fix missing indecies
+        sudo nextcloud.occ db:add-missing-indices ;
+## fix missing mimetypes
+        sudo nextcloud.occ maintenance:repair --include-expensive ;
 ## set mail address in user profile for admin user ##
         sudo nextcloud.occ occ user:setting <ADMINUSER> settings email "<ADMINUSER>@example.tld"
 ## set email for admin user (optional) ##
