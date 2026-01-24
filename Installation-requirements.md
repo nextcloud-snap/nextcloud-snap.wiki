@@ -51,4 +51,6 @@ Thus [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) (**D**omain **N**am
 
 A DNS entry pointing to your public IPv4 address is a requirement for an SSL Certificate for [HTTPS encryption](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#https-encryption-with-lets-encrypt). 
 
-Continue with [**installation**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
+----
+
+Continue with [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap) and regain control of your data.
