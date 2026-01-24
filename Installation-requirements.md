@@ -53,4 +53,4 @@ A DNS entry pointing to your public IPv4 address is a requirement for an SSL Cer
 
 ----
 
-Continue with [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap) and regain control of your data.
+Continue with [installation](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap).
