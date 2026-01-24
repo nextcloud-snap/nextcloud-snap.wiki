@@ -20,4 +20,4 @@ Upon visiting the Nextcloud installation for the first time, you will be prompte
 
 After you provide that information you will be logged in and able to install apps, create users, and upload files.
 
-See [Configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap) and regain control over your data.
+See [configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-snap) and regain control over your data.
