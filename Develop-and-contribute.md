@@ -145,6 +145,8 @@ Example script:
     sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
 ## disable appapi
     sudo nextcloud.occ app:disable app_api ;
+## update database
+    sudo nextcloud.occ maintenance:mimetype:update-db ;
 ## fix missing indeces
     sudo nextcloud.occ db:add-missing-indices ;
 ## fix missing mimetypes
