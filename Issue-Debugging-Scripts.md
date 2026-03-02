@@ -115,6 +115,18 @@ echo "\`\`\`"
 snap connections nextcloud
 echo "\`\`\`"
 end_section
+
+start_section "snapd logs"
+echo "### Status"
+echo "\`\`\`"
+sudo systemctl status --no-pager "snapd.service"
+echo "\`\`\`"
+
+echo "### Journal"
+echo "\`\`\`"
+sudo journalctl --no-pager -n200 -u "snapd.service"
+echo "\`\`\`"
+end_section
 EOF
 ```
 
