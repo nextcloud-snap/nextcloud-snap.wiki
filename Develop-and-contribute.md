@@ -216,4 +216,68 @@ For quick (5 to 10 min.) automated fresh install tests;
 * get an SSL certificate for that test domain,
 * run an auto install script (example below), 
 
+----
+## Testing on VPS
+
+* fire up your VPS and make sure snapd is installed, or run `sudo apt install snapd`
+* copy the below bash script to your VPS, 
+* edit <ADMINUSER> and <PASSWORD> in the script
+* complete HTTPS Lets Encrypt certification
+* truncate logs and restart the snap
+* enjoy Nextcloud snap
+
+
+```
+ #!/bin/bash
+#################################################################################
+                ## -scubamuc- https://scubamuc.github.io/ ##
+## Setup Nextcloud snap testing environment --> VPS                            ##
+## Script assumes test instance is a VPS with port 80 and 443 internet facing  ##
+#################################################################################
+## Auto setup admin user excluding recommended apps                            ##
+## IMPORTANT --> enter your adminuser and a SECURE password                    ##
+## replace <ADMINUSER> and <PASSWORD> -- your adminuser and a SECURE password  ##
+   sudo nextcloud.manual-install <ADMINUSER> <PASSWORD> 
+## backup working config.php ##
+    sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
+## set default phone region ##
+    sudo nextcloud.occ config:system:set default_phone_region --value="GB" ;
+## set http compression (optional) ##
+    sudo snap set nextcloud http.compression=true ;
+## set trusted proxies (if reverse proxy is present) ##
+    sudo nextcloud.occ config:system:set trusted_proxies 0 --value="reverse.proxy.ip" ;
+## set trusted domains ##
+    sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.my.domain.xyz" ;
+## set overwritehostprotocol (optional) ##
+    sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
+## disable appapi
+    sudo nextcloud.occ app:disable app_api ;
+## update database
+    sudo nextcloud.occ maintenance:mimetype:update-db ;
+## fix missing indeces
+    sudo nextcloud.occ db:add-missing-indices ;
+## fix missing mimetypes
+    sudo nextcloud.occ maintenance:repair --include-expensive ;
+## set mail address in user profile for admin user ##
+    sudo nextcloud.occ occ user:setting <ADMINUSER> settings email "<ADMINUSER>@example.tld"
+## set email for admin user (optional) ##
+    sudo nextcloud.occ config:system:set mail_from_address --value="cloud.admin" ;
+    sudo nextcloud.occ config:system:set mail_smtpmode --value="smtp" ;
+    sudo nextcloud.occ config:system:set mail_sendmailmode --value="smtp" ;
+    sudo nextcloud.occ config:system:set mail_domain --value="your.domain.tld" ;
+    sudo nextcloud.occ config:system:set mail_smtpauth --value="1" ;
+    sudo nextcloud.occ config:system:set mail_smtphost --value="your.smpt.host" ;
+    sudo nextcloud.occ config:system:set mail_smtpport --value="port" ;
+    sudo nextcloud.occ config:system:set mail_smtpname --value="smtpusername" ;
+    sudo nextcloud.occ config:system:set mail_smtppassword --value="smtppassword" ;
+    sudo nextcloud.occ config:system:set mail_smtpsecure --value="ssl" ;
+## recommend start Lets Encrypt certification using built in service, see Wiki 
+ sudo nextcloud.enable-https lets-encrypt ;
+## recommend truncate logs and restart the snap see Wiki
+ sudo truncate -s 0 /var/snap/nextcloud/current/logs/nextcloud.log ; 
+ sudo snap restart nextcloud ;
+## ensure Nextcloud snap is up and running with valid certificate.
+#################################################################################
+```
+
 [Nextcloud snap auto install example](https://github.com/scubamuc/bash-scripts/blob/scubamuc-wiki/ncsnap-autoinstall.sh)
