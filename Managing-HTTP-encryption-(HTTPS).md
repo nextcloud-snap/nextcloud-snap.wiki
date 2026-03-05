@@ -127,7 +127,7 @@ Usage:
 
 ## Change Lets Encrypt domain -- Lets Encrypt from scratch
 
-you may want to change the Lets Encrypt domain or need to encrypt from scratch. 
+you may want to change your encrypted domain/subdomain or need to encrypt from scratch. 
 Follow these steps to get new Lets Encrypt certificates:
 
 1. Disable Lets Encrypt
