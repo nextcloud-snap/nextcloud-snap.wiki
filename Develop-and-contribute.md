@@ -281,5 +281,3 @@ For quick (5 to 10 min.) automated fresh install tests;
 ## ensure Nextcloud snap is up and running with valid certificate.
 #################################################################################
 ```
-
-[Nextcloud snap auto install example](https://github.com/scubamuc/bash-scripts/blob/scubamuc-wiki/ncsnap-autoinstall.sh)
