@@ -127,20 +127,21 @@ Example script:
                 ## -scubamuc- https://scubamuc.github.io/ ##
 ## Setup Nextcloud snap testing environment --> LXC, bare-metal, VM etc...
 ## Script assumes your test instance is behind a reverse proxy managing SSL
+## This script needs to be edited for your values
 #################################################################################
 ## Optional auto setup admin user excluding recommended apps ##
 #   sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
 #################################################################################
 ## backup working config.php ##
     sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
-## set default phone region ##
-    sudo nextcloud.occ config:system:set default_phone_region --value="GB" ;
+## set default phone region edit <GB, DE, IT>##
+    sudo nextcloud.occ config:system:set default_phone_region --value="<GB>" ; 
 ## set http compression (optional) ##
     sudo snap set nextcloud http.compression=true ;
-## set trusted proxies (if reverse proxy is present) ##
-    sudo nextcloud.occ config:system:set trusted_proxies 0 --value="reverse.proxy.ip" ;
-## set trusted domains ##
-    sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.my.domain.xyz" ;
+## set trusted proxies (if reverse proxy is present) edit <REVERSE.PROXY.IP> ##
+    sudo nextcloud.occ config:system:set trusted_proxies 0 --value="<REVERSE.PROXY.IP>" ;
+## set trusted domains edit <CLOUD.MY.DOMAIN.TLD>##
+    sudo nextcloud.occ config:system:set trusted_domains 0 --value="<CLOUD.MY.DOMAIN.TLD>" ;
 ## set overwritehostprotocol (optional) ##
     sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
 ## disable appapi
@@ -151,10 +152,10 @@ Example script:
     sudo nextcloud.occ db:add-missing-indices ;
 ## fix missing mimetypes
     sudo nextcloud.occ maintenance:repair --include-expensive ;
-## set mail address in user profile for admin user ##
-    sudo nextcloud.occ occ user:setting <ADMINUSER> settings email "<ADMINUSER>@example.tld"
-## set email for admin user (optional) ##
-    sudo nextcloud.occ config:system:set mail_from_address --value="cloud.admin" ;
+## set mail address in user profile for admin user edit mail details##
+    sudo nextcloud.occ occ user:setting <ADMINUSER> settings email "<ADMINUSER@EXAMPLE.TLD>"
+## set email for admin user (optional) edit user mail values##
+    sudo nextcloud.occ config:system:set mail_from_address --value="cloud.domain" ;
     sudo nextcloud.occ config:system:set mail_smtpmode --value="smtp" ;
     sudo nextcloud.occ config:system:set mail_sendmailmode --value="smtp" ;
     sudo nextcloud.occ config:system:set mail_domain --value="your.domain.tld" ;
@@ -233,6 +234,7 @@ For quick (5 to 10 min.) automated fresh install tests;
                 ## -scubamuc- https://scubamuc.github.io/ ##
 ## Setup Nextcloud snap testing environment --> VPS                            ##
 ## Script assumes test instance is a VPS with port 80 and 443 internet facing  ##
+## ## This script needs to be edited for your values                           ##
 #################################################################################
 ## Auto setup admin user excluding recommended apps                            ##
 ## IMPORTANT --> enter your adminuser and a SECURE password                    ##
@@ -240,14 +242,14 @@ For quick (5 to 10 min.) automated fresh install tests;
    sudo nextcloud.manual-install <ADMINUSER> <PASSWORD> 
 ## backup working config.php ##
     sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
-## set default phone region ##
-    sudo nextcloud.occ config:system:set default_phone_region --value="GB" ;
+## set default phone region edit <GB, DE, IT>##
+    sudo nextcloud.occ config:system:set default_phone_region --value="<GB>" ; 
 ## set http compression (optional) ##
     sudo snap set nextcloud http.compression=true ;
-## set trusted proxies (if reverse proxy is present) ##
-    sudo nextcloud.occ config:system:set trusted_proxies 0 --value="reverse.proxy.ip" ;
-## set trusted domains ##
-    sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.my.domain.xyz" ;
+## set trusted proxies (if reverse proxy is present) edit <REVERSE.PROXY.IP> ##
+    sudo nextcloud.occ config:system:set trusted_proxies 0 --value="<REVERSE.PROXY.IP>" ;
+## set trusted domains edit <CLOUD.MY.DOMAIN.TLD>##
+    sudo nextcloud.occ config:system:set trusted_domains 0 --value="<CLOUD.MY.DOMAIN.TLD>" ;
 ## set overwritehostprotocol (optional) ##
     sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
 ## disable appapi
@@ -260,17 +262,6 @@ For quick (5 to 10 min.) automated fresh install tests;
     sudo nextcloud.occ maintenance:repair --include-expensive ;
 ## set mail address in user profile for admin user ##
     sudo nextcloud.occ occ user:setting <ADMINUSER> settings email "<ADMINUSER>@example.tld"
-## set email for admin user (optional) ##
-    sudo nextcloud.occ config:system:set mail_from_address --value="cloud.admin" ;
-    sudo nextcloud.occ config:system:set mail_smtpmode --value="smtp" ;
-    sudo nextcloud.occ config:system:set mail_sendmailmode --value="smtp" ;
-    sudo nextcloud.occ config:system:set mail_domain --value="your.domain.tld" ;
-    sudo nextcloud.occ config:system:set mail_smtpauth --value="1" ;
-    sudo nextcloud.occ config:system:set mail_smtphost --value="your.smpt.host" ;
-    sudo nextcloud.occ config:system:set mail_smtpport --value="port" ;
-    sudo nextcloud.occ config:system:set mail_smtpname --value="smtpusername" ;
-    sudo nextcloud.occ config:system:set mail_smtppassword --value="smtppassword" ;
-    sudo nextcloud.occ config:system:set mail_smtpsecure --value="ssl" ;
 ## recommend start Lets Encrypt certification using built in service, see Wiki 
  sudo nextcloud.enable-https lets-encrypt ;
 ## recommend truncate logs and restart the snap see Wiki
