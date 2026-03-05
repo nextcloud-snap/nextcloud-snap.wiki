@@ -121,6 +121,11 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 
 Example script: 
 
+> [!IMPORTANT]
+> :warning: **never copy and paste!** :warning:
+>
+> **read the script** *edit* and *replace* values
+
 ```bash
  #!/bin/bash
 #################################################################################
@@ -227,6 +232,11 @@ For quick (5 to 10 min.) automated fresh install tests;
 * truncate logs and restart the snap
 * enjoy Nextcloud snap
 
+
+> [!IMPORTANT]
+> :warning: **never copy and paste!** :warning:
+>
+> **read the script** *edit* and *replace* values
 
 ```
  #!/bin/bash
