@@ -119,10 +119,10 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 * truncate logs `sudo truncate -s 0 /var/snap/nextcloud/current/logs/nextcloud.log` clearing first setup logs, restart `sudo snap restart nextcloud`
 * check logs or run the [debugging script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script).
 
-Example script: 
+#### Example script: 
 
 > [!IMPORTANT]
-> :warning: **never copy and paste!** :warning:
+> :warning: **never copy and paste!** without reading the script first :warning:
 >
 > **read the script** *edit* and *replace* values
 
@@ -232,9 +232,10 @@ For quick (5 to 10 min.) automated fresh install tests;
 * truncate logs and restart the snap
 * enjoy Nextcloud snap
 
+#### Example script: 
 
 > [!IMPORTANT]
-> :warning: **never copy and paste!** :warning:
+> :warning: **never copy and paste!** without reading the script first :warning:
 >
 > **read the script** *edit* and *replace* values
 
