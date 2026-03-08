@@ -262,11 +262,9 @@ For quick (5 to 10 min.) automated fresh install tests;
     sudo nextcloud.occ config:system:set default_phone_region --value="<GB>" ; 
 ## set http compression (optional) ##
     sudo snap set nextcloud http.compression=true ;
-## set trusted proxies (if reverse proxy is present) edit <REVERSE.PROXY.IP> ##
-    sudo nextcloud.occ config:system:set trusted_proxies 0 --value="<REVERSE.PROXY.IP>" ;
 ## set trusted domains edit <CLOUD.MY.DOMAIN.TLD>##
     sudo nextcloud.occ config:system:set trusted_domains 0 --value="<CLOUD.MY.DOMAIN.TLD>" ;
-## set overwritehostprotocol (optional) ##
+## set overwritehostprotocol ##
     sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
 ## disable appapi
     sudo nextcloud.occ app:disable app_api ;
