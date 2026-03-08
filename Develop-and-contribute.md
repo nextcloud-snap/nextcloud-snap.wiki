@@ -232,7 +232,7 @@ For quick (5 to 10 min.) automated fresh install tests;
   * execute the script
 * complete HTTPS Lets Encrypt certification `nextcloud.enable-https lets-encrypt`
 * truncate logs and restart the snap `truncate -s 0 /var/snap/nextcloud/current/logs/nextcloud.log && snap restart nextcloud`
-* done :heavy_check_mark: --> enjoy Nextcloud
+* done :heavy_check_mark: install default apps and enjoy Nextcloud
 
 #### Example script: 
 
