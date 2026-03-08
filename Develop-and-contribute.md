@@ -95,7 +95,7 @@ or
     sudo snap install nextcloud --channel=latest/beta
 
 ----
-## Testing fresh install
+## Testing or fresh install Nextcloud snap
 
 ### Setup testing environment per script (optional)
 
@@ -223,7 +223,7 @@ For quick (5 to 10 min.) automated fresh install tests;
 * run an auto install script (example below), 
 
 ----
-## Testing on VPS
+## Testing or installing Nextcloud snap on VPS
 
 * fire up your VPS and make sure snapd is installed, or run `sudo apt install snapd`
 * issue command `sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>` and continue manually **or**
