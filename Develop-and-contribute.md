@@ -124,7 +124,7 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 > [!IMPORTANT]
 > :warning: **never copy and paste!** without reading the script first :warning:
 >
-> **read the script** *edit* and *replace* values
+> **read the script** *edit* and *replace* `<variables>` & values
 
 ```bash
  #!/bin/bash
@@ -239,7 +239,7 @@ For quick (5 to 10 min.) automated fresh install tests;
 > [!IMPORTANT]
 > :warning: **never copy and paste!** without reading the script first :warning:
 >
-> **read the script** *edit* and *replace* values
+> **read the script** *edit* and *replace* `<variables>` & values
 
 ```
  #!/bin/bash
