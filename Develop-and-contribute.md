@@ -230,10 +230,11 @@ For quick (5 to 10 min.) automated fresh install tests;
   * copy the below bash script to your VPS and make executable `# chmod +x <SKRIPTNAME>`
   * edit and replace `<VARIABLES>`, `<ADMINUSER>` and `<PASSWORD>` in the script
   * execute the script
-* complete HTTPS Lets Encrypt certification `# nextcloud.enable-https lets-encrypt`
+* complete [HTTPS Lets Encrypt certification](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#https-encryption-with-lets-encrypt) `# nextcloud.enable-https lets-encrypt`
 * set [trusted domain/domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#trusted-domains-configuration) `# nextcloud.occ config:system:set trusted_domains 0 --value="<CLOUD.MY.DOMAIN.TLD>"`
 * truncate logs and restart the snap `# truncate -s 0 /var/snap/nextcloud/current/logs/nextcloud.log && snap restart nextcloud`
-* done :heavy_check_mark: install default apps and enjoy Nextcloud
+* open `<CLOUD.MY.DOMAIN.TLD>` in browser, install default apps and enjoy Nextcloud
+* done :heavy_check_mark: 
 
 #### Example script: 
 
@@ -248,11 +249,12 @@ For quick (5 to 10 min.) automated fresh install tests;
                 ## -scubamuc- https://scubamuc.github.io/ ##
 ## Setup Nextcloud snap testing environment --> VPS                            ##
 ## Script assumes test instance is a VPS with port 80 and 443 internet facing  ##
-## ## This script needs to be edited for your values                           ##
+## This script needs to be edited with your values and <variables>             ##
 #################################################################################
 ## Auto setup admin user excluding recommended apps                            ##
 ## IMPORTANT --> enter your adminuser and a SECURE password                    ##
 ## replace <ADMINUSER> and <PASSWORD> -- your adminuser and a SECURE password  ##
+#################################################################################
    sudo nextcloud.manual-install <ADMINUSER> <PASSWORD> 
 ## backup working config.php ##
     sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
