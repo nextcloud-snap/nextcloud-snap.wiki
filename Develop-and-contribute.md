@@ -231,7 +231,7 @@ For quick (5 to 10 min.) automated fresh install tests;
   * edit and replace `<VARIABLES>`, `<ADMINUSER>` and `<PASSWORD>` in the script
   * execute the script
 * complete HTTPS Lets Encrypt certification `# nextcloud.enable-https lets-encrypt`
-* set [trusted domain/domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#trusted-domains-configuration) `nextcloud.occ config:system:set trusted_domains 0 --value="<CLOUD.MY.DOMAIN.TLD>"`
+* set [trusted domain/domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#trusted-domains-configuration) `# nextcloud.occ config:system:set trusted_domains 0 --value="<CLOUD.MY.DOMAIN.TLD>"`
 * truncate logs and restart the snap `# truncate -s 0 /var/snap/nextcloud/current/logs/nextcloud.log && snap restart nextcloud`
 * done :heavy_check_mark: install default apps and enjoy Nextcloud
 
