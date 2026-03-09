@@ -275,7 +275,7 @@ For quick (5 to 10 min.) automated fresh install tests;
 ## fix missing mimetypes
     sudo nextcloud.occ maintenance:repair --include-expensive ;
 ## set mail address in user profile for admin user ##
-    sudo nextcloud.occ occ user:setting <ADMINUSER> settings email "<ADMINUSER>@example.tld"
+    sudo nextcloud.occ occ user:setting <ADMINUSER> settings email "<ADMINUSER>@example.tld>"
 ## recommend start Lets Encrypt certification using built in service, see Wiki 
  sudo nextcloud.enable-https lets-encrypt ;
 ## recommend truncate logs and restart the snap see Wiki
