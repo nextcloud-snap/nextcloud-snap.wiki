@@ -132,7 +132,7 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
                 ## -scubamuc- https://scubamuc.github.io/ ##
 ## Setup Nextcloud snap testing environment --> LXC, bare-metal, VM etc...
 ## Script assumes your test instance is behind a reverse proxy managing SSL
-## This script needs to be edited for your values
+## IMPORTANT: This script needs to be edited for your values --value=<yourvalue>
 #################################################################################
 ## Optional auto setup admin user excluding recommended apps ##
 #   sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
@@ -247,40 +247,41 @@ For quick (5 to 10 min.) automated fresh install tests;
  #!/bin/bash
 #################################################################################
                 ## -scubamuc- https://scubamuc.github.io/ ##
-## Setup Nextcloud snap testing environment --> VPS                            ##
-## Script assumes test instance is a VPS with port 80 and 443 internet facing  ##
-## This script needs to be edited with your values and <variables>             ##
+## Setup Nextcloud snap testing environment --> VPS                            
+## Script assumes instance is a VPS with port 80 and 443 internet facing
+## Script assumes you are root on VPS, no sudo required!  
+## IMPORTANT: This script needs to be edited for your values --value=<yourvalue>
 #################################################################################
-## Auto setup admin user excluding recommended apps                            ##
-## IMPORTANT --> enter your adminuser and a SECURE password                    ##
-## replace <ADMINUSER> and <PASSWORD> -- your adminuser and a SECURE password  ##
+## Auto-setup admin user **excluding** recommended apps                            
+## IMPORTANT --> enter your adminuser and a SECURE password                    
+## replace <ADMINUSER> and <PASSWORD> -- your adminuser and a SECURE password  
 #################################################################################
-   sudo nextcloud.manual-install <ADMINUSER> <PASSWORD> 
+    nextcloud.manual-install <ADMINUSER> <PASSWORD> 
 ## backup working config.php ##
-    sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
+    cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
 ## set default phone region edit <GB, DE, IT>##
-    sudo nextcloud.occ config:system:set default_phone_region --value="<GB>" ; 
+    nextcloud.occ config:system:set default_phone_region --value="<GB>" ; 
 ## set http compression (optional) ##
-    sudo snap set nextcloud http.compression=true ;
+    snap set nextcloud http.compression=true ;
 ## set trusted domains edit <CLOUD.MY.DOMAIN.TLD>##
-    sudo nextcloud.occ config:system:set trusted_domains 0 --value="<CLOUD.MY.DOMAIN.TLD>" ;
+    nextcloud.occ config:system:set trusted_domains 0 --value="<CLOUD.MY.DOMAIN.TLD>" ;
 ## set overwritehostprotocol ##
-    sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
+    nextcloud.occ config:system:set overwriteprotocol --value="https" ;
 ## disable appapi
-    sudo nextcloud.occ app:disable app_api ;
+    nextcloud.occ app:disable app_api ;
 ## update database
-    sudo nextcloud.occ maintenance:mimetype:update-db ;
+    nextcloud.occ maintenance:mimetype:update-db ;
 ## fix missing indices
-    sudo nextcloud.occ db:add-missing-indices ;
+    nextcloud.occ db:add-missing-indices ;
 ## fix missing mimetypes
-    sudo nextcloud.occ maintenance:repair --include-expensive ;
+    nextcloud.occ maintenance:repair --include-expensive ;
 ## set mail address in user profile for admin user ##
-    sudo nextcloud.occ occ user:setting <ADMINUSER> settings email "<ADMINUSER>@example.tld>"
+    nextcloud.occ occ user:setting <ADMINUSER> settings email "<ADMINUSER>@example.tld>"
 ## recommend start Lets Encrypt certification using built in service, see Wiki 
- sudo nextcloud.enable-https lets-encrypt ;
+    nextcloud.enable-https lets-encrypt ;
 ## recommend truncate logs and restart the snap see Wiki
- sudo truncate -s 0 /var/snap/nextcloud/current/logs/nextcloud.log ; 
- sudo snap restart nextcloud ;
+    truncate -s 0 /var/snap/nextcloud/current/logs/nextcloud.log ; 
+    snap restart nextcloud ;
 ## ensure Nextcloud snap is up and running with valid certificate.
 #################################################################################
 ```
