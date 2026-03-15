@@ -148,3 +148,19 @@ or [mod_proxy_wstunnel - Apache HTTP Server Version 2.4](https://httpd.apache.or
 > make sure you have a long `secretpasswordkey` (**min. 24 chars**, better **32 chars**) for each service!
 
 ----
+
+## NGINX proxy manager
+
+#### Signaling (Talk backend)
+
+* Hostname: signal.yourdomain.com
+* Scheme/upstream: http → signaling:8080
+* Options: enable Force SSL, HTTP/2, HSTS, WebSocket support
+
+Advanced:
+```
+    # Allow larger payloads if needed
+    client_max_body_size 100M;
+    # Real‑time signaling works better without proxy buffering
+    proxy_buffering off;
+```
