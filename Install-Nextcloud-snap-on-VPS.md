@@ -1,7 +1,7 @@
 # Install Nextcloud snap on VPS
 
 ### Requirements
- * Minimal VPS --> 1vcore, 2GBvram, 10GBvstorage 
+ * Minimal VPS --> 1vcore, 1GBvram, 10GBvstorage 
    * for better results, 2vcore, 4GMvram, 20GBvstorage
  * Domain/subdomain pointing to VPS IP
 
