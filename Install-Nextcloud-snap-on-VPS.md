@@ -1,11 +1,11 @@
 # Install Nextcloud snap on VPS
 
 ### Requirements
- * Minimal VPS --> 1vcore 2GBvram 10GBvstorage 
-   * better 2vcore 4GMvram 20GBvstorage
+ * Minimal VPS --> 1vcore, 2GBvram, 10GBvstorage 
+   * for better results, 2vcore, 4GMvram, 20GBvstorage
  * Domain/subdomain pointing to VPS IP
 
-Fire up your VPS, login as `root` and make sure snapd is installed, or run `apt install snapd`
+Fire up your VPS, SSH login as `root` and make sure snapd is installed, or run `apt install snapd`
   * Install Nextcloud snap in shell **including** admin user but **excluding** recommended apps                            
     * replace `<ADMINUSER>` and `<PASSWORD>` with your **Adminuser** and a **Secure** password  
 ```
@@ -74,4 +74,4 @@ nextcloud.occ config:system:set trusted_domains 0 --value="<CLOUD.MY.DOMAIN.TLD>
 * open `<CLOUD.MY.DOMAIN.TLD>` in browser, install default apps and enjoy Nextcloud
 * done :heavy_check_mark: 
 
-This can be automated by skript, see [examole script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Develop-and-contribute#example-script-1)
+This may be skripted, see [examole script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Develop-and-contribute#example-script-1)
