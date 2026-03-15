@@ -153,7 +153,7 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
     sudo nextcloud.occ app:disable app_api ;
 ## update database
     sudo nextcloud.occ maintenance:mimetype:update-db ;
-## fix missing indeces
+## fix missing indices
     sudo nextcloud.occ db:add-missing-indices ;
 ## fix missing mimetypes
     sudo nextcloud.occ maintenance:repair --include-expensive ;
@@ -270,7 +270,7 @@ For quick (5 to 10 min.) automated fresh install tests;
     sudo nextcloud.occ app:disable app_api ;
 ## update database
     sudo nextcloud.occ maintenance:mimetype:update-db ;
-## fix missing indeces
+## fix missing indices
     sudo nextcloud.occ db:add-missing-indices ;
 ## fix missing mimetypes
     sudo nextcloud.occ maintenance:repair --include-expensive ;
