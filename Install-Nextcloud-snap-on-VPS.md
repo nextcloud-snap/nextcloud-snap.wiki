@@ -27,7 +27,7 @@ nextcloud.occ config:system:set default_phone_region --value="<GB>"
 snap set nextcloud http.compression=true
 ```
 
-* set trusted domains edit <CLOUD.MY.DOMAIN.TLD>
+* set trusted domain/s edit <CLOUD.MY.DOMAIN.TLD> iterating (1..2..3..) for multiple domains/subdomains
 ```    
 nextcloud.occ config:system:set trusted_domains 0 --value="<CLOUD.MY.DOMAIN.TLD>"
 ```
