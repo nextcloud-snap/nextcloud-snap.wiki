@@ -132,7 +132,7 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
                 ## -scubamuc- https://scubamuc.github.io/ ##
 ## Setup Nextcloud snap testing environment --> LXC, bare-metal, VM etc...
 ## Script assumes your test instance is behind a reverse proxy managing SSL
-## IMPORTANT: This script needs to be edited for your values --value=<yourvalue>
+## IMPORTANT: Script needs to be edited for your values --value=<yourvalue>
 #################################################################################
 ## Optional auto setup admin user excluding recommended apps ##
 #   sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
@@ -250,7 +250,7 @@ For quick (5 to 10 min.) automated fresh install tests;
 ## Setup Nextcloud snap testing environment --> VPS                            
 ## Script assumes instance is a VPS with port 80 and 443 internet facing
 ## Script assumes you are root on VPS, no sudo required!  
-## IMPORTANT: This script needs to be edited for your values --value=<yourvalue>
+## IMPORTANT: Script needs to be edited for your values --value=<yourvalue>
 #################################################################################
 ## Auto-setup admin user **excluding** recommended apps                            
 ## IMPORTANT --> enter your adminuser and a SECURE password                    
