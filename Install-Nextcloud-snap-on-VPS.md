@@ -74,4 +74,4 @@ nextcloud.occ config:system:set trusted_domains 0 --value="<CLOUD.MY.DOMAIN.TLD>
 * open `<CLOUD.MY.DOMAIN.TLD>` in browser, install default apps and enjoy Nextcloud
 * done :heavy_check_mark: 
 
-This may be skripted, see [examole script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Develop-and-contribute#example-script-1)
+This may be skripted, see [example script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Develop-and-contribute#example-script-1)
