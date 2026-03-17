@@ -38,16 +38,23 @@ sudo snap logs nextcloud.nextcloud-cron
 
 example of service logs:
 
-```text
-Logs for Apache service: 'journalctl -u snap.nextcloud.apache.service'
-Logs for Mysql service:  'journalctl -u snap.nextcloud.mysql.service'
+Logs for Apache service: 
+
+```bash
+journalctl -u snap.nextcloud.apache.service
+```
+
+Logs for Mysql service:  
+
+```bash
+journalctl -u snap.nextcloud.mysql.service
 ```
 
 ## Manage Nextcloud snap service using `get` and `set`
 
 **View configuration with `get`:**
 
-```text
+```bash
 sudo snap get <SNAPNAME> <SERVICE>-<SETTING>
 ```
 
