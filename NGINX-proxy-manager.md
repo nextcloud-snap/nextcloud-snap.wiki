@@ -65,6 +65,15 @@ location /.well-known/caldav {return 301 $scheme://$host/remote.php/dav/;}
 location /.well-known/webfinger {return 301 $scheme://$host/index.php/.well-known/webfinger;}
 location /.well-known/nodeinfo {return 301 $scheme://$host/index.php/.well-known/nodeinfo;}
 ```
+**_optional tweaks_**
+```
+location /.well-known/carddav {return 301 $scheme://$host/remote.php/dav/;}
+location /.well-known/caldav {return 301 $scheme://$host/remote.php/dav/;}
+location ^~ /.well-known {return 301 $scheme://$host/index.php$uri;}
+client_body_buffer_size 512k;
+proxy_read_timeout 86400s;
+client_max_body_size 0;
+```
 
 ## Configure Nextcloud snap for reverse proxy
 
