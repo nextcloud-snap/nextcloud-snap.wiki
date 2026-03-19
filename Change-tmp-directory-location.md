@@ -1,6 +1,6 @@
-# Change Nextcloud snap temporary upload directory 
+# Change Nextcloud snap tmp directory location
 
-Running the snap on limited resources, it may be necessary to move the temporary upload directory to an external drive.
+Running the snap on limited resources, it may be necessary to move the tmp upload directory to an external drive.
 
 https://github.com/nextcloud-snap/nextcloud-snap/issues/2962
 
