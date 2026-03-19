@@ -1,6 +1,6 @@
 # Change Nextcloud snap temporary upload directory 
 
-Running the snap on limited resources, it may be necessary to move the temporary upload directory onto an external drive.
+Running the snap on limited resources, it may be necessary to move the temporary upload directory to an external drive.
 
 > Usually there is a folder `/var/snap/nextcloud/common/nextcloud/tmp`.
 But because my root (system) is on a very small SSD (doesn't like so many write operations), and the folder belongs to it.
