@@ -1,16 +1,22 @@
 # Change Nextcloud snap tmp directory location
 
-Running the snap on limited resources, it may be necessary to move the tmp upload directory to an external drive.
+Like it's explained [here](https://github.com/nextcloud-snap/nextcloud-snap/issues/2962#issuecomment-2703532223), if you have a use case where you are syncing a lot of small files to a few computers, you might want to move the load off your main drive, which is likely an SSD, and onto your storage drive, which is maybe a traditional spinning-rust HDD.
 
-https://github.com/nextcloud-snap/nextcloud-snap/issues/2962
+Since the snap [does not allow to modify the file where this is specified](https://github.com/nextcloud-snap/nextcloud-snap/issues/2962#issuecomment-2476378796) (`/snap/nextcloud/current/config/php/php-fpm.d/www.conf`), the only way to do so is the one explained [here](https://github.com/nextcloud-snap/nextcloud-snap/issues/2962#issuecomment-3858765232):
 
-> Usually there is a folder `/var/snap/nextcloud/common/nextcloud/tmp`.
-But because my root (system) is on a very small SSD (doesn't like so many write operations), and the folder belongs to it.
-I just created a `/tmp` folder on my data drive, where all the nextcloud data is stored.
-> 
-> In `/var/snap/nextcloud/common/nextcloud/` I renamed the folder to tmp to _tmp.
-And then i created a softlink to my data drive.
->
-> `ln -s /media/nextcloud/tmp tmp`
->
-> NOTE: `/media/nextcloud/` is my HDD drive
+1. Stop nextcloud:
+   ```
+   sudo snap stop nextcloud
+   ```
+2. Move the folder where nextcloud stores it's temporary files:
+   ```
+   sudo mv /var/snap/nextcloud/common/nextcloud/tmp /var/snap/nextcloud/common/nextcloud/_tmp
+   ```
+3. Create a symbolic link named like the original nextcloud tmp directory, targeting a directory from the data drive:
+   ```
+   sudo ln -s <directory-from-data-drive-for-tmp> /var/snap/nextcloud/common/nextcloud/tmp
+   ```
+4. Start nextcloud again:
+   ```
+   sudo snap start nextcloud
+   ```
