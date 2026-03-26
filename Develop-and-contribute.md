@@ -151,6 +151,9 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
     sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
 ## disable appapi
     sudo nextcloud.occ app:disable app_api ;
+## hide signalling HPB warning (optional)
+    sudo nextcloud.occ config:system:set hide_signaling_warning --value="yes";
+    sudo nextcloud.occ config:system:set spreed_hide_signaling_warning --value="yes";
 ## update database
     sudo nextcloud.occ maintenance:mimetype:update-db ;
 ## fix missing indices
@@ -269,6 +272,9 @@ For quick (5 to 10 min.) automated fresh install tests;
     nextcloud.occ config:system:set overwriteprotocol --value="https" ;
 ## disable appapi
     nextcloud.occ app:disable app_api ;
+## hide signalling HPB warning (optional)
+    sudo nextcloud.occ config:system:set hide_signaling_warning --value="yes";
+    sudo nextcloud.occ config:system:set spreed_hide_signaling_warning --value="yes";
 ## update database
     nextcloud.occ maintenance:mimetype:update-db ;
 ## fix missing indices
