@@ -180,7 +180,7 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 #################################################################################
 ## install required packages on host ##
 	sudo apt install fontconfig glibc-source ;
-## Set overwrite-cli ##
+## Set overwrite-cli edit <HTTPS://CLOUD.MY.DOMAIN.TLD>> ##
 	sudo nextcloud.occ config:system:set overwrite.cli.url --value="<HTTPS://CLOUD.MY.DOMAIN.TLD>" ;
 ## 1. Disable CODE ##
 	sudo nextcloud.occ app:disable richdocumentscode ;
