@@ -47,16 +47,22 @@ See documentation in `man snap` and [snap snapshot documentation](https://snapcr
 
 ## Backup Nextcloud USER addressbook
 
-may be automated using cronjob
+using a `curl` command the user address book is exported as `*.vcf` file to the current directory:
+
+```
+ curl -L -J -o -u "<USER>:<PASSWORD>" "https://cloud.domain.tld/remote.php/dav/addressbooks/users/<USER>/<addressbookname>/?export" 
+```
+
+example script for automated cronjob:
 
 ```
  #!/bin/bash
 #################################################################################
-# Auto-contacts-export  -scubamuc- https://scubamuc.github.io/                  #
+# NC-contacts-export  -scubamuc- https://scubamuc.github.io/                  #
 #################################################################################
 # Nextcloud snap automatic Adressbook export
 ## create cronjob to backup cotacts wekly on Saturday at 22:00
-##  0 22 * * 6 su - <$USER> /home/$USER/bin/auto-contacts-export.sh
+##  0 22 * * 6 su - <$USER> /home/$USER/bin/NC-contacts-export.sh
 #################################################################################
              #  Nextcloud contacts export #
  
