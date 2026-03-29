@@ -1,4 +1,4 @@
-# Backup Nextcloud USER addressbook
+# Export/Backup Nextcloud USER address book
 
 using a `curl` command the user address book is exported as `*.vcf` file to the current directory:
 
