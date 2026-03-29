@@ -45,7 +45,7 @@ See documentation in `man snap` and [snap snapshot documentation](https://snapcr
 
 ----
 
-## Backup Nextcloud addressbook
+## Backup Nextcloud USER addressbook
 
 may be automated using cronjob
 
