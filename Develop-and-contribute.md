@@ -107,7 +107,7 @@ The method below enables quick PR testing (_10-15 minutes per test, depending on
 
 Set up a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager) pointing to your test domain `testcloud.mydomain.tld` and get an SSL certificate for that test domain.
 
-#### [Procedure](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--testing-procedure.md)
+#### Procedure
 
 Assuming you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
 
