@@ -1,4 +1,4 @@
-# Configure HPB client push for Nextcloud snap 
+<h1 align="center">Configure HPB client push for Nextcloud snap</h1>
 
 Developers GitHub: https://github.com/nextcloud/notify_push
 
