@@ -1,4 +1,4 @@
-# [Nextcloud snap wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki)
+# [Nextcloud snap Wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki)
 
 ## Install Nextcloud snap
 
