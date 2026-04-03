@@ -1,6 +1,6 @@
 <h1 align="center">Collabora CODE & Nextcloud Office configuration</h1>
 
-CODE (**C**ollabora **O**ffice **D**evelopment **E**dition) is the development version of [Collabora online](https://www.collaboraonline.com/code/). Together with [Nextcloud office](https://apps.nextcloud.com/apps/richdocuments), its perfect for home use or small teams but not recommended for production environments. [Collabora Online - Built-in CODE Server](https://apps.nextcloud.com/apps/richdocumentscode) (`richdocumentscode`) and [Nextcloud office](https://apps.nextcloud.com/apps/richdocuments) (`richdocuments`) are third party apps included in the default Nextcloud installation and may require individual configuration. We **cannot support** every scenario, so do some research for your personal setup. 
+CODE (**C**ollabora **O**ffice **D**evelopment **E**dition) is the development version of [Collabora online](https://www.collaboraonline.com/code/). Together with [Nextcloud office](https://apps.nextcloud.com/apps/richdocuments), its perfect for home use or small teams but not recommended for production environments. [Collabora Online - Built-in CODE Server](https://apps.nextcloud.com/apps/richdocumentscode) (`richdocumentscode`) is a third party app included in the default Nextcloud installation and may require individual configuration. We **cannot support** every scenario. 
 
 > [!NOTE]
 > The following configuration examples consider two scenarios:
