@@ -1,4 +1,6 @@
-# FQDN (**F**ully **Q**ualified **D**omain **N**ame)
+<h1 align="center">Nextcloud snap host and FQDN</h1>
+
+## FQDN (**F**ully **Q**ualified **D**omain **N**ame)
 
 A fully qualified domain name (a.k.a *absolute domain name*) is a complete address that specifies its exact location in the internet’s domain name system [DNS](https://en.wikipedia.org/wiki/Domain_Name_System) and resolves a “human readable domain name” to an IP address. It includes the **hostname** and the **domain** name, which uniquely identify a specific server on the internet. This specifies all domain levels, including the top-level domain (**TLD**), in **hostname**.**domain**.**tld** format.
 
