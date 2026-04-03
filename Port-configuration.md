@@ -1,4 +1,4 @@
-## HTTP and HTTPS port configuration
+<h1 align="center">HTTP and HTTPS port configuration</h1>
 
 By default, the snap will listen on port 80. If you enable HTTPS, it will listen
 on both 80 and 443, and HTTP traffic will be redirected to HTTPS. But perhaps
