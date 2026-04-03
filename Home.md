@@ -1,6 +1,4 @@
-<p align="left" width="100%">
-    <img width="25%" src="https://github.com/user-attachments/assets/e32a41fc-59ad-45db-8bcc-572363f8ab7b" alt="first start">
-</p>
+<img width="15%" src="https://github.com/user-attachments/assets/e32a41fc-59ad-45db-8bcc-572363f8ab7b" alt="Nextcloud snap"> 
 
 # Nextcloud snap Wiki
 
