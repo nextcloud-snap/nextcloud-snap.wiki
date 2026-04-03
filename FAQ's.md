@@ -1,4 +1,4 @@
-# FAQ's
+<h1 align="center">Nextcloud snap FAQ's</h1>
 
 ## **Q: Why is Nextcloud snap sometimes out of sync with upstream Nextcloud?**
 
