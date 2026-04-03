@@ -1,4 +1,4 @@
-<h1 align="center">Nextcloud snap host and FQDN</h1>
+<h1 align="center">Hosts & FQDN configuration</h1>
 
 ## FQDN (**F**ully **Q**ualified **D**omain **N**ame)
 
