@@ -1,3 +1,6 @@
+<p align="center" width="100%">
+    <img width="15%" src="https://github.com/user-attachments/assets/e32a41fc-59ad-45db-8bcc-572363f8ab7b" alt="Nextcloud snap"> 
+</p>
 <h1 align="center">Installation requirements</h1>
 
 You have decided to use Nextcloud snap to set up Nextcloud as a safe home for your data, that's great!
