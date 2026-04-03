@@ -1,6 +1,8 @@
-<img width="15%" src="https://github.com/user-attachments/assets/e32a41fc-59ad-45db-8bcc-572363f8ab7b" alt="Nextcloud snap"> 
+<h1 align="center">Nextcloud snap Wiki</h1>
 
-# Nextcloud snap Wiki
+<p align="center" width="100%">
+    <img width="15%" src="https://github.com/user-attachments/assets/e32a41fc-59ad-45db-8bcc-572363f8ab7b" alt="Nextcloud snap"> 
+</p>
 
 ## Install Nextcloud snap
 
