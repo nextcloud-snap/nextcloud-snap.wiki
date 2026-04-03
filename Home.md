@@ -31,7 +31,7 @@
 * [**Managing encryption**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS))
 * [**OCC management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
 
-<h2 align="center">Manage data</h2>
+<h2 align="center">Manage Nextcloud snap data</h2>
 
 * [**Default path**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Default-path)
 * [**Change data directory**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
