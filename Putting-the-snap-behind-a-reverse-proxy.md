@@ -1,4 +1,4 @@
-<h1 align="center">Putting Nextcloud snap behind a reverse proxy</h1>
+<h1 align="center">Reverse proxy configuration</h1>
 
 ## Multiple domain names, sites, ports and services
 
