@@ -1,4 +1,4 @@
-<h1 align="center">HPB client push cofiguration</h1>
+<h1 align="center">HPB client push configuration</h1>
 
 Developers GitHub: https://github.com/nextcloud/notify_push
 
