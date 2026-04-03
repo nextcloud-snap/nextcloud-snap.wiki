@@ -160,7 +160,7 @@ or issue command on host (iterating values 0, 1, 2...):
 > Be aware that these values must be IPv4 or IPv6 addresses or IPv4 or IPv6 ranges in CIDR notation see [reverse proxy documentation](https://docs.nextcloud.com/server/stable/admin_manual/configuration_server/reverse_proxy_configuration.html)
 
 > [!TIP]
-> ## Local DNS
+> ### Local DNS
 > 
 > Make your Nextcloud snap instance known to your local DNS or Pihole by adding the instance IP and hostname to `/etc/hosts` on local DNS. This may improve site response as well as local up/download in your local network.
 
