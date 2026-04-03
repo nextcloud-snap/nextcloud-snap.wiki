@@ -1,7 +1,7 @@
 <p align="center" width="100%">
     <img width="15%" src="https://github.com/user-attachments/assets/e32a41fc-59ad-45db-8bcc-572363f8ab7b" alt="Nextcloud snap"> 
 </p>
-<h1 align="center">Install Nextcloud snap</h1>
+<h1 align="center">Nextcloud snap installation</h1>
 
 [![Get it from the Snap Store](https://snapcraft.io/static/images/badges/en/snap-store-white.svg)](https://snapcraft.io/nextcloud)
 
