@@ -2,11 +2,10 @@
 
 CODE (**C**ollabora **O**ffice **D**evelopment **E**dition) is the development version of [Collabora online](https://www.collaboraonline.com/code/). Together with [Nextcloud office](https://apps.nextcloud.com/apps/richdocuments), its perfect for home use or small teams but not recommended for production environments. [Collabora Online - Built-in CODE Server](https://apps.nextcloud.com/apps/richdocumentscode) (`richdocumentscode`) is a third party app included in the default Nextcloud installation and may require individual configuration. We **cannot support** every scenario. 
 
-> [!NOTE]
-> The following configuration examples consider two scenarios:
->
-> - Nextcloud snap is an internet facing instance with automated (SSL) HTTPS encryption using Lets Encrypt without a reverse proxy.
-> - Nextcloud snap is behind a reverse proxy which handles (SSL) HTTPS encryption and redirects only http to the Nextcloud snap.
+The following configuration examples consider two scenarios:
+
+- Nextcloud snap is an internet facing instance with automated (SSL) HTTPS encryption using Lets Encrypt without a reverse proxy.
+- Nextcloud snap is behind a reverse proxy which handles (SSL) HTTPS encryption and redirects only http to the Nextcloud snap.
 
 ###  1. Install missing packages
 Install missing packages on host: 
