@@ -1,4 +1,4 @@
-<h1 align="center">Nextcloud snap PHP configuration</h1>
+<h1 align="center">PHP configuration options</h1>
 
 Some Nextcloud snap settings may need to be done directly in the `config.php` configuration file. While the default configurations are mostly fine, it may be necessary to fine tune Nextcloud snap.
 
