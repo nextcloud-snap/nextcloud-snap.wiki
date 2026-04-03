@@ -1,6 +1,3 @@
-
-<img width="128" height="128" alt="grafik" src="https://github.com/user-attachments/assets/63902f01-412c-4ad4-910e-ceb389f9dcf7" />
-
 # [Nextcloud snap wiki](https://github.com/nextcloud-snap/nextcloud-snap/wiki)
 
 ## Install Nextcloud snap
