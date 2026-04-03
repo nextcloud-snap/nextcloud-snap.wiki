@@ -114,7 +114,6 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 * [Nextcloud-Info-overview](https://github.com/scubamuc/bash-scripts/blob/scubamuc-wiki/ncinfo_en.sh) script (optional)
 * install Nextcloud snap latest/beta or PR `--channel=beta/pr-<number>` on testing host.
 * complete Nextcloud [first start](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap#first-start). this should be done manually to ensure "upstream" issues are resolved.
-  * _optional_ auto setup admin user **excluding recommended apps** `sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>`
 * run automated configuration script (see example below).
 * truncate logs `sudo truncate -s 0 /var/snap/nextcloud/current/logs/nextcloud.log` clearing first setup logs, restart `sudo snap restart nextcloud`
 * check logs or run the [debugging script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script).
