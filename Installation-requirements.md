@@ -1,3 +1,5 @@
+<h1 align="center">Installation requirements</h1>
+
 You have decided to use Nextcloud snap to set up Nextcloud as a safe home for your data, that's great!
 
 Nextcloud snap is a community driven [snap installation](https://snapcraft.io/nextcloud) making [Nextcloud](https://nextcloud.com/) easy to install and simple to maintain. The ideal Nextcloud snap is an "install and forget" Nextcloud instance that works on most architectures and [updates itself](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#managing-automatic-updates) without requiring administrative skills. Combining Nextcloud with [snapd](https://ubuntu.com/core/services/guide/snaps-intro) makes it a perfect fit for IoT or scalable environments. Snapd is a secure and robust technology which the Nextcloud snap team has embraced. The team packages the latest stable upstream Nextcloud, adds some snap magic and releases that snap package upon testing fresh installs and automated updates, so that the Nextcloud snap community has peace of mind.
