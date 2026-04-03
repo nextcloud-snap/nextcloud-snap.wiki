@@ -1,4 +1,4 @@
-<h1 align="center">Configure CODE and Nextcloud office for Nextcloud snap</h1>
+<h1 align="center">CODE & Nextcloud Office configuration</h1>
 
 Built-in CODE Server (**C**ollabora **O**nline **D**evelopment **E**dition) and Nextcloud office are third party apps included in the default Nextcloud installation routine requiring individual configuration. We **cannot support** every scenario so you may need to do some research for your personal setup. 
 
