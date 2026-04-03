@@ -4,13 +4,13 @@
     <img width="15%" src="https://github.com/user-attachments/assets/e32a41fc-59ad-45db-8bcc-572363f8ab7b" alt="Nextcloud snap"> 
 </p>
 
-## Install Nextcloud snap
+<h2 align="center">Install Nextcloud snap</h2>
 
 * [**Requirements**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Installation-requirements)
 * [**Installation**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/install-Nextcloud-snap)
 * [**Configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap)
 
-## Configure Nextcloud snap
+<h2 align="center">Configure Nextcloud snap</h2>
 
 * [**HTTP/HTTPS port configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Port-configuration)
 * [**PHP configuration options**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php)
@@ -19,7 +19,7 @@
 * [**CODE & Nextcloud Office configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap)
 * [**HPB client-push configuration**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-HPB-client-push-for-Nextcloud-snap)
 
-## Manage Nextcloud snap
+<h2 align="center">Manage Nextcloud snap</h2>
 
 * [**Managing Nextcloud snap**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap)
 * [**Managing automatic updates**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-automatic-updates)
@@ -31,7 +31,7 @@
 * [**Managing encryption**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS))
 * [**OCC management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
 
-## Manage data
+<h2 align="center">Manage data</h2>
 
 * [**Default path**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Default-path)
 * [**Change data directory**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory)
