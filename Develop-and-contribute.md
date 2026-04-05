@@ -148,6 +148,8 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
     sudo nextcloud.occ config:system:set trusted_domains 0 --value="<CLOUD.MY.DOMAIN.TLD>" ;
 ## set overwritehostprotocol (optional) ##
     sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
+## set overwritehost (optional)
+    sudo nextcloud.occ config:system:set overwritehost --value="<CLOUD.MY.DOMAIN.TLD>"
 ## disable appapi
     sudo nextcloud.occ app:disable app_api ;
 ## hide signalling HPB warning (optional)
