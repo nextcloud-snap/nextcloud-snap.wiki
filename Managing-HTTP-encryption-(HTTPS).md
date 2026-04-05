@@ -1,6 +1,6 @@
 <h1 align="center">Managing Nextcloud snap HTTP encryption (HTTPS)</h1>
 
-Nextcloud snap includes a service for automated HTTPS encryption using Lets Encrypt, self-signed certificates, or custom certificates. 
+Nextcloud snap includes a service for automated HTTPS encryption and renewal using Lets Encrypt, self-signed certificates, or custom certificates. 
 
 > [!IMPORTANT]
 > Let's Encrypt will expect that Nextcloud is exposed on ports **80** and **443**. If you change ports and _don't_ put Nextcloud behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) such that ports 80 and 443 are sent to Nextcloud for that domain name, Let's Encrypt will be **unable** to **verify ownership** of your domain and will not grant certificates.
