@@ -1,3 +1,5 @@
+<h1 align="center">Managing Nextcloud snap with Snap</h1>
+
 ## Snap manual pages
 ```
 man snap
