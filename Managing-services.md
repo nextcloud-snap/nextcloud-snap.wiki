@@ -1,3 +1,5 @@
+<h1 align="center">Managing Nextcloud snap services</h1>
+
 ## Documentation
 
 [Snapcraft documentation](https://snapcraft.io/docs/service-management)
