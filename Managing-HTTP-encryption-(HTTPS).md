@@ -1,4 +1,4 @@
-# Lets Encrypt
+<h1 align="center">Managing Nextcloud snap HTTP encryption (HTTPS)</h1>
 
 Nextcloud snap includes a service for automated HTTPS encryption using Lets Encrypt, self-signed certificates, or custom certificates. 
 
