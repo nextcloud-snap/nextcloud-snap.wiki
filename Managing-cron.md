@@ -1,10 +1,10 @@
-## Managing Nextcloud snap cron
+<h1 align="center">Managing Nextcloud snap cron</h1>
 
-### View `cron` configuration with "get"
+## View `cron` configuration with "get"
 ```
 sudo snap get nextcloud nextcloud.cron-interval
 ```
-### Set `cron` configuration with "set"
+## Set `cron` configuration with "set"
 
 [Nextcloud documentation](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/background_jobs_configuration.html)
 
@@ -17,7 +17,7 @@ value =5m in minutes
 sudo snap set nextcloud nextcloud.cron-interval=5m
 ```
 
-### Restart `cron` manually 
+## Restart `cron` manually 
 ```
 sudo snap restart nextcloud.nextcloud-cron
 ```
@@ -39,7 +39,7 @@ value =5m in minutes
 sudo snap set nextcloud nextcloud.cron-interval=5m
 ```
 
-### Cronjob interval configuration
+## Cronjob interval configuration
 
 By default the cronjob interval up until Nextcloud 29.0.x was 15 minutes. Nextcloud from 30.0.x recommends a 5 Minute interval:
 
