@@ -1,5 +1,15 @@
 <h1 align="center">Managing Nextcloud snap with Snap</h1>
 
+Snapd is a secure and robust technology which the Nextcloud snap team has embraced. Snaps were designed to have a robust upgrade story. Combining Nextcloud with [snapd](https://ubuntu.com/core/services/guide/snaps-intro) makes it a perfect fit for IoT or scalable environments. The Nextcloud snap team packages a stable default upstream Nextcloud, adds some snap magic, tests and releases that snap package.
+
+Since [snaps](https://ubuntu.com/core/services/guide/snaps-intro) are Ubuntu-centric, its no surprise that Nextcloud snap was designed to run on Ubuntu and the reason why [Ubuntu is the only supported distribution](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Why-Ubuntu-is-the-only-supported-distro) for Nextcloud snap. The folks at [Canonical](https://ubuntu.com/community/governance/canonical) have made it really easy to [install Ubuntu](https://ubuntu.com/download/server) on almost any hardware out there.
+
+## Install snap
+```
+sudo apt update
+sudo apt install snapd
+```
+
 ## Snap manual pages
 ```
 man snap
