@@ -1,4 +1,5 @@
-# Managing automatic updates
+<h1 align="center">Managing automatic Nextcloud snap updates</h1>
+
 + [Snapcraft documentation](https://snapcraft.io/docs/managing-updates)
 
 Nextcloud snap is designed to update (refresh) automatically by default. 
