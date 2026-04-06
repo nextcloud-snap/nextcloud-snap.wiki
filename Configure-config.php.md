@@ -183,7 +183,7 @@ or issue occ command on host:
     sudo nextcloud.occ config:system:set has_internet_connection --value="true"
 
 
-## Setting default folder for shares
+## Setting default folder for shares with others
 
 edit `config.php` and add/edit line in `config.php`
 
