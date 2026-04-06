@@ -2,7 +2,6 @@
 
 Developers GitHub: https://github.com/nextcloud/notify_push
 
-> [!IMPORTANT]
 > This app attempts to solve the issue where Nextcloud clients have to periodically check the server if any files have been changed. In order to keep sync snappy, clients wants to check for updates often, which increases the load on the server.
 >
 > With many clients all checking for updates a large portion of the server load can consist of just these update checks.
