@@ -118,12 +118,13 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 * truncate logs `sudo truncate -s 0 /var/snap/nextcloud/current/logs/nextcloud.log` clearing first setup logs, restart `sudo snap restart nextcloud`
 * check logs or run the [debugging script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script).
 
-#### Example script: 
+#### Example script:
 
 > [!IMPORTANT]
 > :warning: **never copy and paste!** without reading the script first :warning:
 >
-> **read the script** *edit* and *replace* `<variables>` & values
+> **read the script** :eyes: *edit* and *replace* `<variables>` & values :exclamation:
+
 
 ```bash
  #!/bin/bash
@@ -198,7 +199,8 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 
 exit
 ```
-### Example test result
+
+#### Example test result
 ![grafik](https://github.com/user-attachments/assets/5ba2d439-0c83-4215-8927-fe6c1cfe40d1)
 
 ## Testing on existing installs
@@ -245,7 +247,7 @@ For quick (5 to 10 min.) automated fresh install tests;
 > [!IMPORTANT]
 > :warning: **never copy and paste!** without reading the script first :warning:
 >
-> **read the script** *edit* and *replace* `<variables>` & values
+> **read the script** :eyes: *edit* and *replace* `<variables>` & values :exclamation:
 
 ```
  #!/bin/bash
