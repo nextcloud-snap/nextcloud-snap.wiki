@@ -8,8 +8,7 @@ Snapd is a secure and robust technology which the Nextcloud snap team has embrac
 
 ## Install snap
 ```
-sudo apt update
-sudo apt install snapd
+sudo apt update && sudo apt install snapd
 ```
 
 ## Snap manual pages
