@@ -219,7 +219,14 @@ sudo snap set system refresh.retain=2
    * be aware that the value `disabled` may differ depending on your locale
 * remove disabled snaps `sudo snap remove <revision>`
 
-example script to remove all disabled snap revisions
+**Example script to remove all disabled snap revisions**
+
+>This will run `snap list -all` and extract the lines that contain the word `disabled`. This will be different depending on your locale, so check the output of the function first, then update `awk '/disabled/` to replace `disabled` with the label that is found in your output. 
+>
+>Save the script to a file (for example scrub-snaps.sh) and then set it as being executable:
+>
+>`sudo chmod +x scrub-snaps.sh`
+>
 
 ```bash
 #!/bin/bash
@@ -231,8 +238,10 @@ LANG=C snap list --all | awk '/disabled/{print $1, $3}' |
         snap remove "$name" --revision="$rev"
     done
 ```
->This will run `snap list -all` and extract the lines that contain the word `disabled`. This will be different depending on your locale, so check the output of the function first, then update `awk '/disabled/` to replace `disabled` with the label that is found in your output.
-
+>
+>Now you can run it, remembering to use sudo:
+>
+>`sudo ./scrub-snaps.sh`
 
 ----
 
