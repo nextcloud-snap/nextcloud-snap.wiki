@@ -229,7 +229,7 @@ LANG=C snap list --all | awk '/disabled/{print $1, $3}' |
         snap remove "$name" --revision="$rev"
     done
 ```
->This will run snap list -all and extract the lines that contain the word disabled. This will be different depending on your locale, so check the output of the function first, then update awk '/disabled/ to replace disabled with the label that is found in your output.
+>This will run `snap list -all` and extract the lines that contain the word `disabled`. This will be different depending on your locale, so check the output of the function first, then update `awk '/disabled/` to replace `disabled` with the label that is found in your output.
 
 
 ----
