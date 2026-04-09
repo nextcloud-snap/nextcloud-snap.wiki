@@ -213,11 +213,13 @@ Value = Number of revisions retained
 sudo snap set system refresh.retain=2
 ```
 
-## Remove disabled and unused snaps
+## Remove disabled snap revisions
 
-* check all snaps on your system `snap list --all`
-* remove disabled snaps
+* check all snaps on your system `snap list --all | grep 'disabled'`
+   * be aware that the value `disabled` may differ depending on your locale
+* remove disabled snaps `sudo snap remove <revision>`
 
+example script to remove all disabled snap revisions
 
 ```bash
 #!/bin/bash
