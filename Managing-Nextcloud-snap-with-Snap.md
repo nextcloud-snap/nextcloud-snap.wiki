@@ -212,6 +212,26 @@ Value = Number of revisions retained
 ```
 sudo snap set system refresh.retain=2
 ```
+
+## Remove disabled and unused snaps
+
+* check all snaps on your system `snap list --all`
+* remove disabled snaps
+
+
+```bash
+#!/bin/bash
+# This script will remove disabled snap revisions.
+set -eu
+
+LANG=C snap list --all | awk '/disabled/{print $1, $3}' |
+    while read name rev; do
+        snap remove "$name" --revision="$rev"
+    done
+```
+>This will run snap list -all and extract the lines that contain the word disabled. This will be different depending on your locale, so check the output of the function first, then update awk '/disabled/ to replace disabled with the label that is found in your output.
+
+
 ----
 
 # Remove Nextcloud snap from host
