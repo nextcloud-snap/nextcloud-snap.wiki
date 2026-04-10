@@ -219,7 +219,7 @@ sudo snap set system refresh.retain=2
 **Remove disabled snap revision manually**
 * check all snaps on your system `snap list --all | grep 'disabled'`
    * be aware that the value `disabled` may differ depending on your locale
-* remove disabled snaps `sudo snap remove <revision>`
+* remove disabled snap revision `sudo snap remove <snapname> --revision <revision>`
 
 **Example script to remove all disabled snap revisions**
 
