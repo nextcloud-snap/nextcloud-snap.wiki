@@ -214,6 +214,9 @@ sudo snap set system refresh.retain=2
 
 ## Remove disabled snap revisions
 
+* see [Snap retention](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap/_edit#snap-retention)! depending on retention, `disabled` snaps will be removed automatically.
+
+**Remove disabled snap revision manually**
 * check all snaps on your system `snap list --all | grep 'disabled'`
    * be aware that the value `disabled` may differ depending on your locale
 * remove disabled snaps `sudo snap remove <revision>`
@@ -221,11 +224,7 @@ sudo snap set system refresh.retain=2
 **Example script to remove all disabled snap revisions**
 
 >This will run `snap list -all` and extract the lines that contain the word `disabled`. This will be different depending on your locale, so check the output of the function first, then update `awk '/disabled/` to replace `disabled` with the label that is found in your output. 
->
->Save the script to a file (for example scrub-snaps.sh) and then set it as being executable:
->
->`sudo chmod +x scrub-snaps.sh`
->
+>Save the script to a file (for example `scrub-snaps.sh`) and then set it as being executable: `sudo chmod +x scrub-snaps.sh`
 
 ```bash
 #!/bin/bash
@@ -238,9 +237,7 @@ LANG=C snap list --all | awk '/disabled/{print $1, $3}' |
     done
 ```
 >
->Now you can run it, remembering to use sudo:
->
->`sudo ./scrub-snaps.sh`
+>Now you can run it, remembering to use sudo: `sudo ./scrub-snaps.sh`
 
 ----
 
