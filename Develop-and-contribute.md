@@ -175,6 +175,11 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
     sudo nextcloud.occ config:system:set mail_smtpname --value="smtpusername" ;
     sudo nextcloud.occ config:system:set mail_smtppassword --value="smtppassword" ;
     sudo nextcloud.occ config:system:set mail_smtpsecure --value="ssl" ;
+## Enable twofactor_email
+    sudo nextcloud.occ app:enable twofactor_email
+## Enable notify_push
+    sudo nextcloud.occ app:enable notify_push
+
 
 #################################################################################
 ## This section is optional for recommended apps and may be completely omitted!##
