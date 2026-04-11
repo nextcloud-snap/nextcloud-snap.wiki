@@ -151,11 +151,6 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
     sudo nextcloud.occ config:system:set overwriteprotocol --value="https" ;
 ## set overwritehost (optional)
     sudo nextcloud.occ config:system:set overwritehost --value="<CLOUD.MY.DOMAIN.TLD>"
-## disable appapi
-    sudo nextcloud.occ app:disable app_api ;
-## hide signalling HPB warning (optional)
-##  sudo nextcloud.occ config:system:set hide_signaling_warning --value="yes";
-##  sudo nextcloud.occ config:system:set spreed_hide_signaling_warning --value="yes";
 ## update database
     sudo nextcloud.occ maintenance:mimetype:update-db ;
 ## fix missing indices
@@ -175,10 +170,16 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
     sudo nextcloud.occ config:system:set mail_smtpname --value="smtpusername" ;
     sudo nextcloud.occ config:system:set mail_smtppassword --value="smtppassword" ;
     sudo nextcloud.occ config:system:set mail_smtpsecure --value="ssl" ;
+## optional apps and settings
 ## enable twofactor_email
     sudo nextcloud.occ app:enable twofactor_email
 ## enable notify_push
     sudo nextcloud.occ app:enable notify_push
+## hide signalling HPB warning (optional)
+    sudo nextcloud.occ config:system:set hide_signaling_warning --value="yes";
+    sudo nextcloud.occ config:system:set spreed_hide_signaling_warning --value="yes";
+## disable appapi
+    sudo nextcloud.occ app:disable app_api ;
 
 
 #################################################################################
