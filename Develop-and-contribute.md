@@ -173,6 +173,8 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 ## optional apps 
 ## enable twofactor_email
     sudo nextcloud.occ app:enable twofactor_email ;
+## enable twofactor_totp
+    sudo nextcloud.occ app:enable twofactor_totp ;
 ## enable notify_push
     sudo nextcloud.occ app:enable notify_push ;
 ## disable appapi
