@@ -35,6 +35,11 @@ sudo nextcloud.occ list
 sudo nextcloud.occ config:list system
 ```
 
+### Repair Nextcloud
+```
+sudo nextcloud.occ maintenance:repair
+```
+
 ### View apps in Nextcloud
 ```
 sudo nextcloud.occ app:list
@@ -130,9 +135,18 @@ sudo nextcloud.occ user:resetpassword admin
 sudo nextcloud.occ user:add USERNAME
 ```
 
-### Repair Nextcloud
+### Disable two-factor authentication
+
+This can be useful if the user forgot or lost their second factor. Afterwards users are free to enable this provider again via their personal settings.
+
+list `<uid>` (= `user id`) two-factor authentication state:
 ```
-sudo nextcloud.occ maintenance:repair
+sudo nextcloud.occ twofactorauth:state <uid>
+
+``` 
+disable two-factor authentication to enable reset
+```
+sudo nextcloud.occ twofactorauth:disable <uid> <provider_id>
 ```
 
 ## Nextcloud LDAP user management
