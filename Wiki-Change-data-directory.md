@@ -101,8 +101,8 @@ see also [path to data directory](https://github.com/nextcloud-snap/nextcloud-sn
 ----
 > [!CAUTION]
 > [**Pro-TIP!**](https://help.nextcloud.com/t/how-to-change-datadir-in-nextcloud-snap/205210)
-> 
-> Issue [occ-command](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console), making sure that path is mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap!
+>
+> Issue [occ-command](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console), making sure that `<YOUR PATH>` is mounted to either `/media` or `/mnt` as **root** with **root** permissions and [**connected**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory/_edit#connect-removable-media) to Snap!
 > ````
 > sudo nextcloud.occ maintenance:install --data-dir <YOUR PATH> --admin-user <YOUR USERNAME>
 > ````
@@ -110,7 +110,7 @@ see also [path to data directory](https://github.com/nextcloud-snap/nextcloud-sn
 > ```
 > sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.yourdomain.com"
 >```
-> * turn off maintenance mode 
+> * disable maintenance mode 
 > ```
 > sudo nextcloud.occ maintenance:mode --off
 > ```
