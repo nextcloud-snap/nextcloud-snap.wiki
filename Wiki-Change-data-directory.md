@@ -100,11 +100,10 @@ see also [path to data directory](https://github.com/nextcloud-snap/nextcloud-sn
 
 ----
 
-> Pro-TIP
-> **OCC command**
+> **Pro-TIP!**
 > [OCC management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
 >
-> Issue command, making sure that path is mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap!
+> Issue occ command, making sure that path is mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap!
 > ````
 > sudo nextcloud.occ maintenance:install --data-dir <YOUR PATH> --admin-user <YOUR USERNAME>
 > ````
