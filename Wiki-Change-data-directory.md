@@ -101,12 +101,17 @@ see also [path to data directory](https://github.com/nextcloud-snap/nextcloud-sn
 ----
 
 > **Pro-TIP!**
-> [OCC management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
 >
-> Issue occ command, making sure that path is mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap!
+> Issue [occ-command](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console), making sure that path is mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap!
 > ````
 > sudo nextcloud.occ maintenance:install --data-dir <YOUR PATH> --admin-user <YOUR USERNAME>
 > ````
-> * update [trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#trusted-domains-configuration)
-> * turn off maintenance mode `sudo nextcloud.occ maintenance:mode --off`
+> * update [trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-domains)
+> ```
+> sudo nextcloud.occ config:system:set trusted_domains 0 --value="cloud.yourdomain.com"
+>```
+> * turn off maintenance mode 
+> ```
+> sudo nextcloud.occ maintenance:mode --off
+> ```
 
