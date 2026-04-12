@@ -63,7 +63,6 @@ Example: `/var/snap/nextcloud/current/nextcloud/config/autoconfig.php`
  ```
  >**Tip**: Ensure installation is completed and **admin-user** is created before rebooting
 
-
 ## **4. Path to data directory**
 
 By default, the data directory in Nextcloud snap is `.../data`!
@@ -100,4 +99,15 @@ Zpools may be bind mounted to accomplish data access by the snap
 see also [path to data directory](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Wiki-Change-data-directory#path-to-data-directory)
 
 ----
+
+> Pro-TIP
+> **OCC command**
+> [OCC management console](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
+>
+> Issue command, making sure that path is mounted to either `/media` or `/mnt` as **root** with **root** permissions and **connected** to Snap!
+> ````
+> sudo nextcloud.occ maintenance:install --data-dir <YOUR PATH> --admin-user <YOUR USERNAME>
+> ````
+> * update [trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#trusted-domains-configuration)
+> * turn off maintenance mode `sudo nextcloud.occ maintenance:mode --off`
 
