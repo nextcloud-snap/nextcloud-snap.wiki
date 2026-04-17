@@ -137,10 +137,13 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 ## Optional auto setup admin user excluding recommended apps ##
 #   sudo nextcloud.manual-install <ADMINUSER> <PASSWORD>
 #################################################################################
+### connect snap interfaces ###
 # snap connect external media
         sudo snap connect nextcloud:removable-media
 # snap connect network observe
-        sudo snap connect nextcloud:removable-media
+        sudo snap connect nextcloud:network-observe
+# snap enable HTTP compression
+        sudo snap set nextcloud http.compression=true
 ### Nextcloud setup & configuration ###
 ## backup working config.php ##
     sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
@@ -175,7 +178,7 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
     sudo nextcloud.occ config:system:set mail_smtpname --value="smtpusername" ;
     sudo nextcloud.occ config:system:set mail_smtppassword --value="smtppassword" ;
     sudo nextcloud.occ config:system:set mail_smtpsecure --value="ssl" ;
-## optional apps 
+### optional apps ### 
 ## enable twofactor_email
     sudo nextcloud.occ app:enable twofactor_email ;
 ## enable twofactor_totp
