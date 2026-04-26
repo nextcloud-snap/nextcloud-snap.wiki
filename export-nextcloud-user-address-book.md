@@ -1,6 +1,6 @@
 # Export/Backup Nextcloud USER address book
 
-Nextcloud address books are stored in the nextcloud database per user. there is sadly no occ command to export user address book.
+Nextcloud address books are stored in the nextcloud database per user. There is currently no known occ-command to export user address book.
 This can be accomplished using a `curl` command. 
 
 The user address book is exported as `*.vcf` file to the current directory:
