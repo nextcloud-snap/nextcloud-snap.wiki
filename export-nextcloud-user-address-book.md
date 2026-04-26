@@ -13,8 +13,8 @@ example script for automated cronjob:
 #################################################################################
 # NC-contacts-export  -scubamuc- https://scubamuc.github.io/                  #
 #################################################################################
-# Nextcloud snap automatic Adressbook export
-## create cronjob to backup cotacts wekly on Saturday at 22:00
+## Nextcloud addressbook export
+## create cronjob to backup contacts weekly on Saturday at 22:00
 ##  0 22 * * 6 su - <$USER> /home/$USER/bin/NC-contacts-export.sh
 #################################################################################
              #  Nextcloud contacts export #
