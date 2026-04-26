@@ -1,14 +1,17 @@
 # Export/Backup Nextcloud USER address book
 
-using a `curl` command the user address book is exported as `*.vcf` file to the current directory:
+Nextcloud address books are stored in the nextcloud database per user. there is sadly no occ command to export user address book.
+This can be accomplished using a `curl` command. 
 
-```
- curl -L -J -o -u "<USER>:<PASSWORD>" "https://cloud.domain.tld/remote.php/dav/addressbooks/users/<USER>/<addressbookname>/?export" 
+The user address book is exported as `*.vcf` file to the current directory:
+
+```bash
+ curl -L -J -o -u "<USER>:<PASSWORD>" "https://cloud.domain.tld/remote.php/dav/addressbooks/users/<USER>/<addressbookname>/?export"
 ```
 
-example script for automated cronjob:
+Example script for automated cronjob defining the output directory:
 
-```
+```bash
  #!/bin/bash
 #################################################################################
 # NC-contacts-export  -scubamuc- https://scubamuc.github.io/                  #
