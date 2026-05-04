@@ -149,8 +149,6 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
     sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
 ## set default phone region edit <GB, DE, IT>##
     sudo nextcloud.occ config:system:set default_phone_region --value="<GB>" ; 
-## set http compression (optional) ##
-    sudo snap set nextcloud http.compression=true ;
 ## set trusted proxies (if reverse proxy is present) edit <REVERSE.PROXY.IP> ##
     sudo nextcloud.occ config:system:set trusted_proxies 0 --value="<REVERSE.PROXY.IP>" ;
 ## set trusted domains edit <CLOUD.MY.DOMAIN.TLD>##
