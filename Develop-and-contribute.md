@@ -244,7 +244,7 @@ For quick (5 to 10 min.) automated fresh install tests;
 
 * fire up your VPS and make sure snapd is installed, or run `# apt install snapd`
 * issue command `# nextcloud.manual-install <ADMINUSER> <PASSWORD>` and continue manually **or**
-  * copy the below bash script to your VPS and make executable `# chmod +x <SKRIPTNAME>`
+  * copy the bash script to your VPS and make executable `# chmod +x <SKRIPTNAME>`
   * edit and replace `<VARIABLES>`, `<ADMINUSER>` and `<PASSWORD>` in the script
   * execute the script
 * complete [HTTPS Lets Encrypt certification](https://github.com/nextcloud-snap/nextcloud-snap/wiki/configure-Nextcloud-snap#https-encryption-with-lets-encrypt) `# nextcloud.enable-https lets-encrypt`
