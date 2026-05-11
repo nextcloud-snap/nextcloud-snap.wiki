@@ -181,54 +181,6 @@ First check your [logs](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Ma
    sudo nextcloud.occ app:remove appname
 ```
 
-### Known incompatible third party apps
-
-#### Duplicate finder app
-
-* [Duplicate Finder](https://github.com/eldertek/duplicatefinder)
-   * Disable **duplicatefinder**: 
-```bash
-sudo nextcloud.occ app:disable duplicatefinder
-```
-
-#### Recognize app
-
-* [Recognize](https://apps.nextcloud.com/apps/recognize)
-   * Disable **recognize**: 
-```bash
-sudo nextcloud.occ app:disable recognize
-```
-   >[!NOTE]
-   > Recognize app path to `node.js` is reset by the app after an Nextcloud snap update. The admin would need to configure the path to be `/var/snap/nextcloud/current/nextcloud/extra-apps/recognize/bin/node`.
-   
-   > [!TIP]
-   > uninstall Recognize app before an update and reinstall after update -- if the Snap will not start after update, [revert](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#revert-nextcloud-snap) and remove Recognize, then [update manually](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-Nextcloud-snap-with-Snap#update-nextcloud-snap) and reinstall Recognize
-   
-   > [!IMPORTANT]
-   > Latest Recognize versions, when in WASM mode, require Node.js 20, which in turn requires a version of glibc >= 2.28 (more context [here](https://github.com/nextcloud/recognize/issues/1130)). The nextcloud snap is still using glibc 2.27 (from core18) due to [Snap confinement](https://snapcraft.io/docs/snap-confinement), so Recognize's WASM mode won't work with the snap till [this issue](https://github.com/nextcloud-snap/nextcloud-snap/issues/2908) is solved.
-
-
-#### Memories app
-
-   >[!NOTE]
-   > Similar to [Recognize](https://github.com/nextcloud-snap/nextcloud-snap/wiki/FAQ's#recognize-app) the Memories app tries to load `tensorflow` in `node.js` and will bump into glibc 2.27 and fail due to [Snap confinement](https://snapcraft.io/docs/snap-confinement), so the Memories app won't work with the snap until [this issue](https://github.com/nextcloud-snap/nextcloud-snap/issues/2908) is solved.
-
-* [Memories](https://apps.nextcloud.com/apps/memories)
-  * Disable **memories**:  
-```bash
-sudo nextcloud.occ app:disable memories
-```
-
-#### Preview generator app
-
-> [!NOTE]
-> The `preview generator app` installed manually besides 'default nextcloud previews' to generate previews for all sorts of media files, gobbles up disk space blowing up the database and increasing CPU load. **After uninstalling** the `preview generator app` you can safely delete the `/var/snap/nextcloud/common/nextcloud/data/appdata_occredxxxx/preview/` directory. The file previews will be regenerated with 'default nextcloud previews' without requiring the `preview generator app` saving disk space and CPU load.
-
-The "cached" files will want to be removed from the system drive to free up space. You will need to [rescan and cleanup](https://github.com/nextcloud-snap/nextcloud-snap/wiki/database%E2%80%90apps%E2%80%90files%E2%80%90maintenance#rescan-and-cleanup) files and apps after removing the `Preview generator app`, and sometimes the database too.
-
-> [!IMPORTANT]
-> Be patient, regenerating default previews may take a while depending on system resources, files quantity or external media to be scanned!
-
 ----
 ## **Q: How can I enable birthday calendar for contacts?**
 
