@@ -1,3 +1,17 @@
+# Reloading Apparmor profiles after updates
+## Nextcloud snap fails to load due to updated apparmor profiles
+
+Check if apparmor is preventing Nextcloud snap from starting:
+
+```bash
+aa-complain /usr/lib/snapd/snap-confine && snap restart nextcloud
+```
+if Nextcloud snap fires up after moving the "snap-confine" profile to complain, then your Apparmor profiles need to be reinitialised! When apparmor profiles are updated or new profiles are added, snapd needs to be restarted in order to re initialise them.
+
+Restart snapd to re initialise updated profiles by issuing the following command:
+
+`snap disable snapd && snap enable snapd` 
+
 # Apparmor profile `syslog` warnings
 
 In some cases **apparmor="DENIED"** `syslog` warnings on the host system are "complaining" about failing Apparmor audits. These warnings are nothing to worry about since the snap is doing exactly what it should and **confining** the snap! The warning means, that automated Apparmor audits are failing because the request is being denied due to snap confinement. Not being able to audit those profiles should have no effect on the Nextcloud snap.
