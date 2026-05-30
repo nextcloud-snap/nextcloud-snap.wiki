@@ -1,10 +1,10 @@
 # Reloading Apparmor profiles after updates
 ## Nextcloud snap fails to load due to updated apparmor profiles
 
-Check if apparmor is preventing Nextcloud snap from starting:
+Test whether apparmor is preventing Nextcloud snap from starting:
 
 ```bash
-aa-complain /usr/lib/snapd/snap-confine && snap restart nextcloud
+sudo aa-complain /usr/lib/snapd/snap-confine && sudo snap restart nextcloud
 ```
 if Nextcloud snap fires up after moving the "snap-confine" profile to complain, then your Apparmor profiles need to be reinitialised! When apparmor profiles are updated or new profiles are added, snapd needs to be restarted in order to re initialise them.
 
