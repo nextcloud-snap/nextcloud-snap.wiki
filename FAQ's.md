@@ -356,5 +356,5 @@ In a self-hosted environment on **Ubuntu** where **SSH** is available on the loc
 From Nextcloud vs. 33.0.x it is possible to share PHP services for multiple instances on bare-metal install. This is not possible for Nextcloud snap and that setup warning can be disabled by setting an interger vaue `-1` in the configuration file or by issuing the command:
 
 ```
-sudo nextcloud.occ config:system:set serverid --type integer --value=-1
+sudo nextcloud.occ config:system:set serverid --type integer --value=0
 ```
