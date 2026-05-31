@@ -349,5 +349,5 @@ you can specify a custom link, where the user is redirected to, when clicking th
 From Nextcloud vs. 33.0.x it is possible to share PHP services for multiple instances on bare-metal install. This is not possible for Nextcloud snap and that setup warning can be disabled by setting an interger vaue `-1` in the configuration file or by issuing the command:
 
 ```
-occ config:system:set serverid --type integer --value=-1
+occ config:system:set serverid --type integer --value=0
 ```
