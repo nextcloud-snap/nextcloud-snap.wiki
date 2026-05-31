@@ -343,3 +343,11 @@ sudo nextcloud.occ config:system:set lost_password_link --value="disabled"
 you can specify a custom link, where the user is redirected to, when clicking the "reset password" link after a failed login-attempt
 
   `'lost_password_link' => 'https://example.org/link/to/password/reset',`
+
+## Set or disable Server ID
+
+From Nextcloud vs. 33.0.x it is possible to share PHP services for multiple instances on bare-metal instances. This is not possible for Nextcloud snap and that setup warning can be disabled by setting an interger vaue `-1` in the configuration file or by issuing the command:
+
+```
+occ config:system:set serverid --type integer --value=-1
+```
