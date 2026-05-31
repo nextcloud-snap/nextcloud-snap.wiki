@@ -1,6 +1,8 @@
 # Reloading Apparmor profiles after updates
 ## Nextcloud snap fails to load due to updated apparmor profiles
 
+https://github.com/canonical/lxd/issues/18378
+
 Test whether apparmor is preventing Nextcloud snap from starting:
 
 ```bash
