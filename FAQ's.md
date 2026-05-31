@@ -350,3 +350,11 @@ see [Apparmor profile auditing](https://github.com/nextcloud-snap/nextcloud-snap
 In a self-hosted environment on **Ubuntu** where **SSH** is available on the local network, yet blocked externally (firewall/router), you can access any **local non-root** directory, such as your home directory by connecting to local server via SFTP using the [external storage app](https://docs.nextcloud.com/server/25/admin_manual/configuration_files/external_storage_configuration_gui.html#enabling-external-storage-support).
 
 <img src="https://user-images.githubusercontent.com/54933878/218519969-ff6ae69f-1f29-4f2a-b1c7-a5429cebdac1.png" width=50% height=50%>
+
+## ++Q: How can I set or disable the "set server ID" setup warning 
+
+From Nextcloud vs. 33.0.x it is possible to share PHP services for multiple instances on bare-metal instances. This is not possible for Nextcloud snap and that setup warning can be disabled by setting an interger vaue `-1` in the configuration file or by issuing the command:
+
+```
+sudo nextcloud.occ config:system:set serverid --type integer --value=-1
+```
