@@ -351,7 +351,7 @@ In a self-hosted environment on **Ubuntu** where **SSH** is available on the loc
 
 <img src="https://user-images.githubusercontent.com/54933878/218519969-ff6ae69f-1f29-4f2a-b1c7-a5429cebdac1.png" width=50% height=50%>
 
-## ++Q: How can I set or disable the "set server ID" setup warning 
+## **Q: How can I set or disable the "set server ID" setup warning?** 
 
 From Nextcloud vs. 33.0.x it is possible to share PHP services for multiple instances on bare-metal instances. This is not possible for Nextcloud snap and that setup warning can be disabled by setting an interger vaue `-1` in the configuration file or by issuing the command:
 
