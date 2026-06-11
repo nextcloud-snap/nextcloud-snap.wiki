@@ -14,6 +14,23 @@ Restart snapd to re-initialise updated profiles by issuing the following command
 
 `snap disable snapd && snap enable snapd` 
 
+re-enable apparmor profile after re-initialising apparmor profiles
+```bash
+sudo aa-enforce /usr/lib/snapd/snap-confine && sudo snap restart nextcloud
+``` 
+
+## Steps to resolve Apparmor update issues when running snaps on LXD/LXC as snap
+
+* **on (LXD) host**: `snap disable snapd && snap enable snapd` to re initialise updated Apparmor profiles on host
+* **on (LXC) host** running Nextcloud snap: `apt update && apt upgrade` -->  issue command: `snap disable snapd && snap enable snapd` to re initialise Apparmor profiles on LXC
+* the Apparmor documentation mentions "snap is different" but doesn't explain why and how. Due to running LXD as snap on the host system (bare-metal), Apparmor profile updates/upgrades should be re initialised after reboot. LXC running on that (LXD) host will not re initialise Apparmor profile changes automatically and will need to be re initialised manually by disabling and re enabling snapd on LXC.
+
+Since running LXD as a snap is literally running containerised LXD, with LXC-containers running a containerized Nextcloud snap, thus running containers within containers in a container, causing Apparmor profile version inconsistencies within nested containers.
+
+Upgrading and re initialising Apparmor profiles within each nested container step by step seems the only method to consistently make Nextcloud snap available after Apparmor profile upgrades.
+
+
+
 # Apparmor profile `syslog` warnings
 
 In some cases **apparmor="DENIED"** `syslog` warnings on the host system are "complaining" about failing Apparmor audits. These warnings are nothing to worry about since the snap is doing exactly what it should and **confining** the snap! The warning means, that automated Apparmor audits are failing because the request is being denied due to snap confinement. Not being able to audit those profiles should have no effect on the Nextcloud snap.
