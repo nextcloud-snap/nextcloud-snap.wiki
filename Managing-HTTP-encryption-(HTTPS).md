@@ -83,6 +83,9 @@ Enable self signed certificate:
 ```
 sudo nextcloud.enable-https self-signed
 ```
+### renewal of self signed certificates
+
+
 
 ## Custom certificate for Nextcloud snap
 
