@@ -73,17 +73,17 @@ Check renewal by issuing:
 sudo journalctl -u snap.nextcloud.renew-certs.service
 ```
 
-## Self signed certificate in Nextcloud snap
+## Self-signed certificate in Nextcloud snap
 
 > [!IMPORTANT]
 > Generate and use a limited self-signed certificate. This is easier to setup than Let's Encrypt certificates, but will cause warnings in browsers and due to being very basic won't work with some applications.
 
-Enable self signed certificate:
+Enable self-signed certificate:
 
 ```
 sudo nextcloud.enable-https self-signed
 ```
-### Renewing self signed certificates
+### Renewing self-signed certificates
 
 https://github.com/nextcloud-snap/nextcloud-snap/issues/3437#issuecomment-4679025008
 
