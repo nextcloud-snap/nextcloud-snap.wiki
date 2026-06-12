@@ -83,7 +83,7 @@ Enable self signed certificate:
 ```
 sudo nextcloud.enable-https self-signed
 ```
-### Renewing of self signed certificates
+### Renewing self signed certificates
 
 https://github.com/nextcloud-snap/nextcloud-snap/issues/3437#issuecomment-4679025008
 
