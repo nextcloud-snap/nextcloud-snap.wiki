@@ -1,6 +1,17 @@
 # Configure Euro‐Office & Nextcloud Office for Nextcloud snap with Docker
 
 
+> [!NOTE]
+>**Be aware, this how to is as-is and is not supported by the Nextcloud snap team!**
+
+* official documentation
+https://help.nextcloud.com/t/how-to-install-euro-office-in-nextcloud/246445
+
+This example will require [Docker](https://www.docker.com/) and a [Reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Putting-the-snap-behind-a-reverse-proxy) for the Euro-Office document server.
+
+Install Docker on host. Create a DNS for subdomain like `eurooffice.mydomain.tld`. Create a proxy host for **http** on port 9980 on reverse proxy pointing to that host and get the domain name encrypted.
+
+
 <img width="1189" height="810" alt="grafik" src="https://github.com/user-attachments/assets/b2c7a66e-8202-4a28-80ca-02c3a21b9a48" />
 
 
