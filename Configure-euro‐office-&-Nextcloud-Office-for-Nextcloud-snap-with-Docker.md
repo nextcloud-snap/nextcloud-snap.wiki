@@ -1,8 +1,21 @@
+# Configure Euro‐Office & Nextcloud Office for Nextcloud snap with Docker
 
-
-<img width="1189" height="810" alt="grafik" src="https://github.com/user-attachments/assets/358acd77-fac2-4f7a-b8a6-f9585007db71" />
 
 <img width="1189" height="810" alt="grafik" src="https://github.com/user-attachments/assets/b2c7a66e-8202-4a28-80ca-02c3a21b9a48" />
+
+
+> [!IMPORTANT]
+> make sure you have a long `JWT_SECRET` (**min. 24 chars**, better **32 chars**) for each service!
+>
+> ### Create a random 32 character password with `openssl` for each service;
+> Make sure you create a long `JWT_SECRET` (min. 24 chars, better 32 chars) **for each service**! 
+> Note down the `JWT_SECRET` as you will need them for creating the Docker stack and for configuring Nextcloud Office.
+> * issue command in host shell
+>```bash
+>openssl rand -hex 32
+>```
+>
+> ![grafik](https://github.com/user-attachments/assets/ba52530d-ed98-4857-a224-fb969be28a8d)
 
 ## Docker stack
 
@@ -31,3 +44,6 @@ volumes:
     euro-office_logs:
 ```
 
+## Test
+
+<img width="1189" height="810" alt="grafik" src="https://github.com/user-attachments/assets/358acd77-fac2-4f7a-b8a6-f9585007db71" />
