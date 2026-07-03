@@ -12,7 +12,7 @@ This example will require [Docker](https://www.docker.com/) and a [Reverse proxy
 Install Docker on host. Create a DNS for subdomain like `eurooffice.mydomain.tld`. Create a proxy host for HTTP & WSS (Websockets Support) for port `8890` on reverse proxy pointing to that host and get the domain name encrypted.
 
 
-<img width="1189" height="810" alt="grafik" src="https://github.com/user-attachments/assets/b2c7a66e-8202-4a28-80ca-02c3a21b9a48" />
+<img width="1160" height="808" alt="grafik" src="https://github.com/user-attachments/assets/2822f1a8-6df7-4dac-a953-9cde3313e9a5" />
 
 
 > [!IMPORTANT]
