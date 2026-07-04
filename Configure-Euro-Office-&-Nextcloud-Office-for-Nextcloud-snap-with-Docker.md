@@ -70,7 +70,7 @@ sudo nextcloud.occ app:enable eurooffice
 ```
 https://eurooffice.mydomain.tld
 ```
-* enter your secret (JWT_SECRET as defined in docker stack `9316adec2dd1c83cdab77777d75424e2fd000957h386ba45k92e6860g1713403`)
+* enter secret key (JWT_SECRET as defined in docker stack `9316adec2dd1c83cdab77777d75424e2fd000957h386ba45k92e6860g1713403`)
 
 <img width="618" height="391" alt="grafik" src="https://github.com/user-attachments/assets/9bec60fc-afb7-4e4b-b568-4cf9a10b70c0" />
 
