@@ -1,6 +1,5 @@
 # Configure Euro‐Office & Nextcloud Office for Nextcloud snap with Docker
 
-
 > [!NOTE]
 >**Be aware, this how to is as-is and is not supported by the Nextcloud snap team!**
 
@@ -55,6 +54,23 @@ volumes:
     euro-office_logs:
 ```
 
-## Test
+## Install Nextcloud Office connector on Nextcloud snap
 
-<img width="1189" height="810" alt="grafik" src="https://github.com/user-attachments/assets/358acd77-fac2-4f7a-b8a6-f9585007db71" />
+* Install "Nextcloud Office" from app store in Nextcloud
+
+or
+
+* issue in commandline:
+```
+sudo nextcloud.occ app:enable eurooffice
+```
+## configure Nextcloud Office in Nextcloud
+
+* enter the host URL 
+```
+https://eurooffice.mydomain.tld
+```
+* enter your long JWT_SECRET as defined in docker stack `9316adec2dd1c83cdab77777d75424e2fd000957h386ba45k92e6860g1713403`
+
+<img width="618" height="391" alt="grafik" src="https://github.com/user-attachments/assets/9bec60fc-afb7-4e4b-b568-4cf9a10b70c0" />
+
