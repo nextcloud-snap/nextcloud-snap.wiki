@@ -10,8 +10,7 @@ This example will require [Docker](https://www.docker.com/) and a [Reverse proxy
 
 Install Docker on host. Create a DNS for subdomain like `eurooffice.mydomain.tld`. Create a proxy host for HTTP & WSS (Websockets Support) for port `8890` on reverse proxy pointing to that host and get the domain name encrypted.
 
-
-<img width="1160" height="808" alt="grafik" src="https://github.com/user-attachments/assets/2822f1a8-6df7-4dac-a953-9cde3313e9a5" />
+<img width="719" height="697" alt="grafik" src="https://github.com/user-attachments/assets/3880e702-d406-4fed-8ef5-431b0fd16c97" />
 
 
 > [!IMPORTANT]
@@ -69,5 +68,8 @@ sudo nextcloud.occ app:enable eurooffice
 * enter your documentserver URL `https://eurooffice.mydomain.tld`
 * enter secret key (JWT_SECRET as defined in docker stack `9316adec2dd1c83cdab77777d75424e2fd000957h386ba45k92e6860g1713403`)
 
-<img width="618" height="391" alt="grafik" src="https://github.com/user-attachments/assets/9bec60fc-afb7-4e4b-b568-4cf9a10b70c0" />
+<img width="720" height="509" alt="grafik" src="https://github.com/user-attachments/assets/592779ef-6b50-4fbd-bea5-9ace9d7cfcf7" />
+
+
+
 
