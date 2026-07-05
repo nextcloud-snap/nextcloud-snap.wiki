@@ -14,10 +14,10 @@ Install Docker on host. Create a DNS for subdomain like `eurooffice.mydomain.tld
 
 
 > [!IMPORTANT]
-> make sure you have a long `JWT_SECRET` (**min. 24 chars**, better **32 chars**) for each service!
+> make sure you create a `JWT_SECRET` (**32 char**) for that service! **Note**: the document server will fail to start correctly without a **32 char** `JWT_SECRET`!
 >
 > ### Create a random 32 character password with `openssl` for that service;
-> Make sure you create a long `JWT_SECRET` (min. 24 chars, better 32 chars) **for that service**! 
+> Make sure you create a `JWT_SECRET` (32 chars) **for that service**! 
 > Note down the `JWT_SECRET` as you will need them for creating the Docker stack and for configuring Nextcloud Office.
 > * issue command in host shell
 >```bash
