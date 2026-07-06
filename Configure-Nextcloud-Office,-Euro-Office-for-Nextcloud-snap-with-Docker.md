@@ -1,4 +1,4 @@
-# Configure Nextcloud Office, Euro Office for Nextcloud snap with Docker
+# Nextcloud Office, Euro Office for Nextcloud snap with Docker
 
 > [!NOTE]
 >**Be aware, this how to is as-is and is not supported by the Nextcloud snap team!**
