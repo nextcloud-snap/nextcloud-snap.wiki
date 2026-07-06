@@ -6,7 +6,8 @@
 
 * [How to configure Talk:HPB (Talk **H**igh **P**erformance **B**ackend) for Nextcloud snap with docker](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-talk-HPB-with-Docker)
 * [How to configure Files:HPB (Files **H**igh **P**erformance **B**ackend) for Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-HPB-client-push-for-Nextcloud-snap)
-* [How to install and configure Collabora CODE server for Nextcloud snap with docker](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-collabora-CODE-with-docker)
+* [How to install and configure Euro Office documentserver for Nextcloud snap with Docker](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-Nextcloud-Office,-Euro-Office-for-Nextcloud-snap-with-Docker)
+* [How to install and configure Collabora CODE server for Nextcloud snap with Docker](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-collabora-CODE-with-docker)
 * [How to install and configure Collabora CODE on a separate server for Nextcloud snap](https://github.com/yannicklescure/wiki-md/blob/main/nextcloud/install-configure-collabora-online-nextcloud-snap-server.md)
 * [How to generate image previews in Nextcloud with Imaginary with docker](https://help.nextcloud.com/t/how-to-generate-image-previews-in-nextcloud-with-imaginary-with-docker/228822)
 * [How to install FreshRSS news aggregation in Nextcloud snap with docker](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/NEXTCLOUD.snap--howto-freshrss-news.md)
