@@ -237,7 +237,7 @@ For quick (5 to 10 min.) automated fresh install tests;
 * fire up a dedicated machine, VM or container, 
 * set up a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager) pointing to your test domain `testcloud.mydomain.tld`, 
 * get an SSL certificate for that test domain,
-* run an auto install script (see example), 
+* run an auto install script [see example above](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Develop-and-contribute#example-script)  
 
 ----
 ## Testing or installing Nextcloud snap on VPS
