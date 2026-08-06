@@ -84,7 +84,9 @@ sudo crontab -e
 >* clean trash  `* * * * * nextcloud.occ trashbin:cleanup --all-users`
 
 ### Add root cronjob as user 
->best practice to run user scripts requiring root privileges as cronjob
+>_best practice_ to run user scripts requiring root privileges as root cronjob.
+>
+> thus the user will not need to be logged in and root will "switch user `su`" running the script as user.
 ```bash
 * * * * * su <USER> /home/<USER>/path/to/script.sh
 ```
