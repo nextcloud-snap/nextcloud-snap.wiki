@@ -18,6 +18,13 @@ re-enable apparmor profile after re-initialising apparmor profiles
 ```bash
 sudo aa-enforce /usr/lib/snapd/snap-confine && sudo snap restart nextcloud
 ``` 
+Some folks reinstall apparmor completely
+
+```
+$ sudo dpkg --purge --force-depends apparmor
+$ sudo apt-get install apparmor
+$ sudo reboot
+```
 
 ## Steps to resolve Apparmor update issues when running snaps on LXD/LXC as snap
 
