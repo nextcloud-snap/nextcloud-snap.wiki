@@ -34,6 +34,15 @@ Since running LXD as a snap is literally running containerised LXD, with LXC-con
 
 Upgrading and re initialising Apparmor profiles within each nested container step by step seems the only method to consistently make Nextcloud snap available after Apparmor profile upgrades.
 
+```
+sudo dpkg --purge --force-depends apparmor && sudo apt-get install apparmor && sudo reboot
+```
+Note that it may be necessary to set the "snap-confine" profile to `complain` instead of `enforce` to fire up Nextcloud snap on (LXC) host.
+
+```bash
+sudo aa-complain /usr/lib/snapd/snap-confine && sudo snap restart nextcloud
+```
+
 
 
 # Apparmor profile `syslog` warnings
