@@ -12,9 +12,6 @@ Apparmor comes with a predefined profiles, but there are also additional upstrea
 sudo apt install apparmor-profiles-extra
 ```
 
-## Install `squashfuse` on LXC host
-* Nextcloud snap in LXC --> recommends `sudo apt install squashfuse` in LXC host.
-
 ## Apparmor profile auditing
 
 However if you're "allergic" to log "spamming" or believe these log entries are causing issues, let Apparmor scan the logs on the host system and **audit/correct** the profiles causing those log entries. 
