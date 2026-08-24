@@ -61,7 +61,7 @@ Some folks reinstall apparmor completely
 sudo dpkg --purge --force-depends apparmor && sudo apt-get install apparmor && sudo reboot
 ```
 
-## Steps to resolve Apparmor update issues when running snaps on LXD/LXC as snap
+## Steps to resolve Apparmor update issues when running snaps on "LXD snap"
 
 * **on (LXD) host**: `snap disable snapd && snap enable snapd` to re initialise updated Apparmor profiles on host
 * **on (LXC) host** running Nextcloud snap: `apt update && apt upgrade` -->  issue command: `snap disable snapd && snap enable snapd` to re initialise Apparmor profiles on LXC
