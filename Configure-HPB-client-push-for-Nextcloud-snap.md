@@ -51,7 +51,6 @@ WantedBy = multi-user.target
   - Replace `ARCHITECTURE` with one of the following, depending on your system. Some examples:
     - x86_64
     - aarch64
-    - armv7
   - Replace `CHANGEME` in `DATABASE_URL` with the config value `dbpassword`. \
   Get via cli with: `sudo nextcloud.occ config:system:get dbpassword`.
 
