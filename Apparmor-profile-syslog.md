@@ -79,3 +79,16 @@ Note that it may be necessary to set the "snap-confine" profile to `complain` in
 ```bash
 sudo aa-complain /usr/lib/snapd/snap-confine && sudo snap restart nextcloud
 ```
+
+----
+
+# If all else fails
+
+> [!WARNING]
+> Make sure you know exaclty why you're doing this!
+
+## Disable apparmor for lxc container
+
+```
+lxc config set <CONTAINERNAME> raw.lxc lxc.apparmor.profile=unconfined
+```
