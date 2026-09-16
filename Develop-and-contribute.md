@@ -85,6 +85,24 @@ Whenever someone creates (or pushes an update to) a pull request, a snap is auto
 
 # Testing
 
+## Channels
+
+List all available channels:
+
+    sudo snap info nextcloud
+
+Install or test the latest stable Nextcloud snap
+
+    sudo snap install nextcloud --channel=latest/stable
+
+Install or test edge Nextcloud snap
+
+    sudo snap install nextcloud --channel=latest/edge
+
+or any other releasesee: [check channels and releases](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Release-strategy)
+
+    sudo snap install nextcloud --channel=33/stable 
+
 ## Testing pull requests
 
 You can test the changes you see in the pull request by installing the snap from that channel:
