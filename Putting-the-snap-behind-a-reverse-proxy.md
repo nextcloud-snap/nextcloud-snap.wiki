@@ -213,5 +213,6 @@ sudo nextcloud.occ config:system:set overwritehost --value="my.domain.com"
 ## Proxy options
 
 * [NGINX proxy manager reverse proxy with termination](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
+* [Traefik reverse proxy and Talk HPB (aio‐talk) for Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Traefik-reverse-proxy-and-Talk-HPB-(aio%E2%80%90talk)-for-Nextcloud-snap)
 * [Hosts & FQDN configuration](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
 * [Nextcloud reverse proxy documentation](https://docs.nextcloud.com/server/27/go.php?to=admin-reverse-proxy)
