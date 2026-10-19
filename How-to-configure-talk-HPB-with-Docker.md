@@ -164,3 +164,9 @@ Advanced:
     # Real‑time signaling works better without proxy buffering
     proxy_buffering off;
 ```
+
+-----
+
+## Traefik reverse proxy and Talk High Performance Backend (HPB)
+
+[Traefik reverse proxy and Talk HPB (aio‐talk) for Nextcloud snap](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Traefik-reverse-proxy-and-Talk-HPB-(aio%E2%80%90talk)-for-Nextcloud-snap)
