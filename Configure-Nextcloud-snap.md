@@ -138,6 +138,8 @@ The snap allows manual configuration of APC shared memory size for APCu (the amo
 The string expects units, e.g. `128M` = 128 megabytes
 `sudo snap set nextcloud php.apc-shm-size=128M` 
 
+----
+
 ## Trusted domains configuration
 
 By default, Nextcloud snap will accept HTTP requests addressed to localhost from the server itself. But when you're setting things up on a remote or virtual server (like an AWS EC2 instance) you’ll need to tell Nextcloud to expect remote browser requests made to your IP address or domain name. Note how you assign a separate ID number (iterating values 0, 1, 2...) for each domain. See [multiple trusted domains](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-trusted-domains) for `config.php` configuration options
