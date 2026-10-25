@@ -49,7 +49,7 @@ if Nextcloud snap fires up after setting the "snap-confine" profile to `complain
 
 Restart snapd to re-initialise updated profiles by issuing the following command:
 
-`snap disable snapd && snap enable snapd` 
+`snap disable snapd && sudo snap enable snapd` 
 
 re-enable apparmor profile after re-initialising apparmor profiles
 ```bash
