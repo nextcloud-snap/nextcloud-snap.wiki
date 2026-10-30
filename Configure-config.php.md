@@ -253,6 +253,33 @@ see docs: https://docs.nextcloud.com/server/latest/admin_manual/configuration_fi
 > sudo nextcloud.occ groupfolders:trashbin:cleanup -f 
 > ```
 
+## Setting Nextcloud snap log level
+
+<img width="888" height="275" alt="grafik" src="https://github.com/user-attachments/assets/3f084149-3ddf-4bc7-86dd-63b7fc34d014" />
+
+* set the logging backend [file, syslog, errorlog, systemd]
+* set the log level [debug, info, warning, error, fatal]
+
+example command for log level *debug* (extremely verbose)
+```
+sudo nextcloud.occ log:manage --level=debug
+```
+
+example command for log level *info* (very verbose)
+```
+sudo nextcloud.occ log:manage --level=info
+```
+
+example command for log level *warning* (verbose)
+```
+sudo nextcloud.occ log:manage --level=warning
+```
+
+example command for log level *error* (less verbose)
+```
+sudo nextcloud.occ log:manage --level=error
+```
+
 ## **Skeleton** for default Nextcloud documents, files and folders etc.
 
 Default documents, files and folders for new users may be placed in a "skeleton" directory. Thus new users will find documents files an folders in their Nextcloud upon first login.
