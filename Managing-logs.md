@@ -9,6 +9,16 @@ In the event of an issue the Nextcloud logs could help figure out a probable cau
 > sudo lnav /var/snap/nextcloud/current/logs/nextcloud.log
 > ```
 
+## Chosing the correct log level
+see [setting Nextcloud snap log level](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-config.php#setting-nextcloud-snap-log-level)
+
+available log levels 
+* debug (extremely verbose)
+* info (very verbose)
+* warning (verbose)
+* error (less verbose)
+* fatal (quiet)
+
 ## Watch Nextcloud snap log (live)
 ```
 sudo nextcloud.occ log:watch
