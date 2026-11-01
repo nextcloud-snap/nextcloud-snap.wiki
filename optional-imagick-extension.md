@@ -27,6 +27,25 @@ ghostscript), font previews, plus png/jpeg/webp/gif. Note that Nextcloud keeps
 most of those previews disabled until you list them in the `enabledPreviewProviders`
 config value.
 
+example config.php array
+
+```
+  'enabledPreviewProviders' =>
+  array (
+    0 => 'OC\\Preview\\Imaginary',
+    1 => 'OC\\Preview\\OpenDocument',
+    2 => 'OC\\Preview\\PDF',
+    3 => 'OC\\Preview\\MSOfficeDoc',
+    4 => 'OC\\Preview\\MarkDown',
+    5 => 'OC\\Preview\\MP3',
+    6 => 'OC\\Preview\\MP4',
+    7 => 'OC\\Preview\\AVI',
+    8 => 'OC\\Preview\\Movie',
+    9 => 'OC\\Preview\\MKV',
+    10 => 'OC\\Preview\\XCF',
+  ),
+```
+
 To stop using it:
 
     sudo snap disconnect nextcloud:imagick
@@ -34,3 +53,38 @@ To stop using it:
 or remove the imagick snap. Disconnecting or removing it stops the exposure
 from that point on; it does not undo anything that happened while the plug was
 connected.
+
+## Adding Nextcloud Preview Providers
+
+Nextcloud Preview Providers that can be added to the enabledPreviewProviders array in the config/config.php file. 
+see https://help.nextcloud.com/t/preview-settings-not-described-well/197952
+
+### No External Dependencies
+
+These providers can be enabled without any additional software dependencies.
+
+    OC\Preview\PNG
+    OC\Preview\JPEG
+    OC\Preview\GIF
+    OC\Preview\BMP
+    OC\Preview\XBitmap
+    OC\Preview\MarkDown
+    OC\Preview\MP3
+    OC\Preview\TXT
+    OC\Preview\Krita
+
+### ImageMagick Dependency
+
+These providers require the ImageMagick extension to be installed and enabled.
+
+    OC\Preview\SVG
+    OC\Preview\TIFF
+    OC\Preview\PDF
+    OC\Preview\Illustrator
+    OC\Preview\Photoshop
+    OC\Preview\Postscript
+    OC\Preview\Font
+    OC\Preview\HEIC
+    OC\Preview\TGA
+    OC\Preview\SGI
+
