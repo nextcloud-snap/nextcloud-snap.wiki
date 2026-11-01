@@ -1,13 +1,10 @@
 # Optional ImageMagick `imagick` extension
 
-Nextcloud's theming app warns when the PHP `imagick` module isn't enabled. It
-isn't bundled here on purpose: ImageMagick has a long history of CVEs in its
-image-parsing code, and the extension runs inside this snap's `php-fpm` (with
-this snap's privileges), so it is opt-in.
+Nextcloud's theming app warns when the PHP `imagick` module isn't enabled. It isn't included in the Nextcloud snap on purpose: ImageMagick has a long history of CVEs in its image-parsing code, and the extension runs inside this snap's `php-fpm` (with this snap's privileges), so it is opt-in.
 
-The companion **imagick** snap (https://snapcraft.io/imagick) ships
-`imagick.so` plus a self-built, full-featured ImageMagick 7 behind a `content`
-interface. Install it and connect the plug:
+To enable ImageMagick install the companion **imagick** snap (https://snapcraft.io/imagick) and connect the plug. The companion ships `imagick.so` plus a self-built, full-featured ImageMagick 7 behind a `content` interface. 
+
+Install imagick snap and connect the plug:
 
     sudo snap install imagick
     sudo snap connect nextcloud:imagick imagick:php-extensions
