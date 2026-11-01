@@ -48,8 +48,11 @@ To stop using it:
 
     sudo snap disconnect nextcloud:imagick
 
-or remove the imagick snap. Disconnecting or removing it stops the exposure
-from that point on; it does not undo anything that happened while the plug was
+or remove the imagick snap. 
+
+    sudo snap remove imagick
+
+Disconnecting or removing it stops the exposure from that point on; it does not undo anything that happened while the plug was
 connected.
 
 ## Adding Nextcloud Preview Providers
