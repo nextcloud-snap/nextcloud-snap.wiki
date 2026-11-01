@@ -57,8 +57,8 @@ connected.
 
 ## Adding Nextcloud Preview Providers
 
-Nextcloud Preview Providers that can be added to the enabledPreviewProviders array in the config/config.php file. 
-see https://help.nextcloud.com/t/preview-settings-not-described-well/197952
+Nextcloud Preview Providers that can be added to the enabledPreviewProviders array in the config/config.php file. See [Nextcloud documentation](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/config_sample_php_parameters.html#previews) and 
+see [community support](https://help.nextcloud.com/t/preview-settings-not-described-well/197952)
 
 ### No External Dependencies
 
