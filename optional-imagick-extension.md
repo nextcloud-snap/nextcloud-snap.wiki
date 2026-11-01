@@ -32,17 +32,15 @@ example config.php array
 ```
   'enabledPreviewProviders' =>
   array (
-    0 => 'OC\\Preview\\Imaginary',
-    1 => 'OC\\Preview\\OpenDocument',
+    0 => 'OC\\Preview\\SVG',
+    1 => 'OC\\Preview\\TIFF',
     2 => 'OC\\Preview\\PDF',
-    3 => 'OC\\Preview\\MSOfficeDoc',
-    4 => 'OC\\Preview\\MarkDown',
-    5 => 'OC\\Preview\\MP3',
-    6 => 'OC\\Preview\\MP4',
-    7 => 'OC\\Preview\\AVI',
-    8 => 'OC\\Preview\\Movie',
-    9 => 'OC\\Preview\\MKV',
-    10 => 'OC\\Preview\\XCF',
+    3 => 'OC\\Preview\\Illustrator',
+    4 => 'OC\\Preview\\Postscript',
+    5 => 'OC\\Preview\\Font',
+    6 => 'OC\\Preview\\HEIC',
+    7 => 'OC\\Preview\\TGA',
+    8 => 'OC\\Preview\\SGI',
   ),
 ```
 
