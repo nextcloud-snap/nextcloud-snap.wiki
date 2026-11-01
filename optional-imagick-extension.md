@@ -1,4 +1,4 @@
-# Optional imagick extension
+# Optional ImageMagick `imagick` extension
 
 Nextcloud's theming app warns when the PHP `imagick` module isn't enabled. It
 isn't bundled here on purpose: ImageMagick has a long history of CVEs in its
