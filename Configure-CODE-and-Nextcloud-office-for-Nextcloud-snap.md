@@ -112,6 +112,16 @@ You should get a green check if you've followed the above sequence for your devi
 - For **ARM64** devices: There is an actual upstream issue with ARM64 devices since v23.5.5. \
 Keep tracking and help with providing your system and setup information [here](https://github.com/CollaboraOnline/richdocumentscode/issues/226)
 
+## Nextcloud-Office a.k.a Euro-Office (`office` app) breaks Nextcloud office (`richdocuments` app) and Built-in Collabora CODE (`richdocumentscode` app)
+
+Nextcloud upstream is implementing **"Nextcloud Office"** a.k.a **"Euro Office"** (`office` app) as their default office app and forcing installation during fresh installs, thus breaking *"Collabora built-in CODE"* (`richdocumentscode` app) document server which in turn causes *"Nextcloud Office (Collabora)"* (`richdocuments`app) to fail.
+
+workaround: until this is fixed upstream, simply remove Nextcloud Office (`office` app):
+
+sudo nextcloud.occ app:disable office
+
+and [reconfigure CODE](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap#5-configure-code)
+
 ----
 See also:
 * [**Hosts and FQDN**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Hosts-and-FQDN-for-Nextcloud-snap)
