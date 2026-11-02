@@ -118,7 +118,7 @@ Nextcloud upstream is implementing **"Nextcloud Office"** a.k.a **"Euro Office"*
 
 workaround: until this is fixed upstream, simply remove Nextcloud Office (`office` app):
 
-sudo nextcloud.occ app:disable office
+    sudo nextcloud.occ app:disable office
 
 and [reconfigure CODE](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Configure-CODE-and-Nextcloud-office-for-Nextcloud-snap#5-configure-code)
 
