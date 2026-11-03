@@ -64,11 +64,18 @@ With that command, you should be back up and running right at the moment before 
 
 This warning is **only** a suggestion. The "theming app" uses Imagick to generate favicons. The theming app works fine without the Imagick PHP module enabled, but this may differ from system to system. 
 
-> [!NOTE]
-> You will have to live with that warning... Nextcloud snap does not ship the Imagick PHP module!
+### Optional ImageMagick `imagick` extension
 
-> [!CAUTION]
-> Imagick is a security concern, and as such **isn't enabled on purpose**! You see this warning because the theming app uses Imagick to generate favicons. As a result, that particular feature (favicon generation) isn't possible while using the snap.
+see [Install optional ImageMagick](https://github.com/nextcloud-snap/nextcloud-snap/wiki/optional-imagick-extension)
+
+Nextcloud's theming app warns when the PHP `imagick` module isn't enabled. It isn't included in the Nextcloud snap on purpose: ImageMagick has a long history of CVEs in its image-parsing code, and the extension runs inside this snap's `php-fpm` (with this snap's privileges), so it is opt-in.
+
+To enable ImageMagick install the [companion **imagick** snap](https://snapcraft.io/imagick) and connect the plug. The companion ships `imagick.so` plus a self-built, full-featured ImageMagick 7 behind a `content` interface. 
+
+Install imagick snap and connect the plug:
+
+    sudo snap install imagick
+    sudo snap connect nextcloud:imagick imagick:php-extensions
 
 ----
 ### "No High-performance backend configured"
@@ -82,6 +89,8 @@ disable setup warning in **Administration settings** --> **Talk** --> _disable w
 <p align="center" width="100%">
     <img width="50%" src="https://github.com/user-attachments/assets/f6a7ef55-4223-4a37-8f24-7b1084ac0dac" alt="disable HPB warning">
 </p>
+
+see [How to configure Talk:HPB (Talk High Performance Backend) for Nextcloud snap with docker](https://github.com/nextcloud-snap/nextcloud-snap/wiki/How-to-configure-talk-HPB-with-Docker)
 
 ----
 ## **Q: Add missing indices warning is displayed, how can I add missing indices to the database?**
