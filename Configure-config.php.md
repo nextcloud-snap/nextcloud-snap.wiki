@@ -380,6 +380,15 @@ As sharing services is not possible with Nextcloud snap,  that setup warning can
 sudo nextcloud.occ config:system:set serverid --type integer --value=0
 ```
 
+## Nextcloud Text editor file locking timeout
+
+Nextcloud's file-locking is great for large groups and teams collaborating/editing *.md documents with the Nextcloud text editor. Folks are using the Notes app will soon bump into locking issues, as notes uses the text editor too. This may cause syncronisation issues on android and IOS devices using t5he nextcloud notes app.
+
+* simple solution for small instances: 
+  * disable file locking `sudo nextcloud.occ app:disable file_lock`
+* larger instances, set `files_lock` timeout, unlocking files automatically
+  * `sudo nextcloud.occ config:app:set files_lock lock_timeout --value=120`
+
 
 
 
