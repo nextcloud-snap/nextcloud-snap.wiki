@@ -133,6 +133,11 @@ To disable it, run:
 > 
 > You can significantly improve your Nextcloud server performance with memory caching, where frequently-requested objects are stored in memory for faster retrieval. There are two types of caches to use: a PHP opcode cache, which is commonly called opcache, and data cache for your web server, commonly called “memcache”. https://docs.nextcloud.com/server/stable/admin_manual/configuration_server/caching_configuration.html
 
+> The snap uses APCu for local caching on systems with >= 2GB. By default,
+APCu allocates 32M of shared memory but the Nextcloud documentation recommends
+128MB as a starting point. If your Nextcloud admin panel shows a warning that
+the APCu cache is full, you may need to increase this value.
+
 The snap allows manual configuration of APC shared memory size for APCu (the amount of memory allocated for local caching). Depending on the available memory and requirements the value can be adjusted by issuing the command:
 
 The string expects units, e.g. `128M` = 128 megabytes
