@@ -84,6 +84,26 @@ If you'd like to set the memory limit to a higher value (say, 512M), run:
 To set it to be unlimited (not recommended), use -1:
 
     sudo snap set nextcloud php.memory-limit=-1
+----
+
+## ACPu memory configuration
+
+### Memory caching
+> [!NOTE]
+> You can significantly improve your Nextcloud server performance with memory caching, where frequently-requested objects are stored in memory for faster retrieval. There are two types of caches to use: a PHP opcode cache, which is commonly called opcache, and data cache for your web server, commonly called “memcache”. https://docs.nextcloud.com/server/stable/admin_manual/configuration_server/caching_configuration.html
+
+> [!TIP]
+> The snap uses APCu for local caching on systems with >= 2GB. By default,
+APCu allocates 32M of shared memory but the Nextcloud documentation recommends
+128MB as a starting point. If your Nextcloud admin panel shows a warning that
+the APCu cache is full, you may need to increase this value.
+
+The snap allows manual configuration of APC shared memory size for APCu (the amount of memory allocated for local caching). Depending on the available memory and requirements the value can be adjusted by issuing the command:
+
+The string expects units, e.g. `128M` = 128 megabytes, issue command in host shell:
+```
+sudo snap set nextcloud php.apc-shm-size=128M 
+```
 
 ----
 
@@ -125,26 +145,6 @@ To disable it, run:
 
     sudo snap set nextcloud http.compression=false
 
-----
-
-## Configure ACPu caching memory
-
-### Memory caching
-> [!NOTE]
-> You can significantly improve your Nextcloud server performance with memory caching, where frequently-requested objects are stored in memory for faster retrieval. There are two types of caches to use: a PHP opcode cache, which is commonly called opcache, and data cache for your web server, commonly called “memcache”. https://docs.nextcloud.com/server/stable/admin_manual/configuration_server/caching_configuration.html
-
-> [!TIP]
-> The snap uses APCu for local caching on systems with >= 2GB. By default,
-APCu allocates 32M of shared memory but the Nextcloud documentation recommends
-128MB as a starting point. If your Nextcloud admin panel shows a warning that
-the APCu cache is full, you may need to increase this value.
-
-The snap allows manual configuration of APC shared memory size for APCu (the amount of memory allocated for local caching). Depending on the available memory and requirements the value can be adjusted by issuing the command:
-
-The string expects units, e.g. `128M` = 128 megabytes, issue command in host shell:
-```
-sudo snap set nextcloud php.apc-shm-size=128M 
-```
 ----
 
 ## Trusted domains configuration
