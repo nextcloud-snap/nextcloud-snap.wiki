@@ -195,6 +195,8 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
     sudo nextcloud.occ config:system:set mail_smtppassword --value="smtppassword" ;
     sudo nextcloud.occ config:system:set mail_smtpsecure --value="ssl" ;
 ### optional apps ### 
+## set server-ID
+    sudo nextcloud.occ config:system:set serverid --type integer --value=0
 ## enable twofactor_email
     sudo nextcloud.occ app:enable twofactor_email ;
 ## enable twofactor_totp
@@ -213,6 +215,8 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 	sudo apt install fontconfig glibc-source ;
 ## Set overwrite-cli edit <HTTPS://CLOUD.MY.DOMAIN.TLD>> ##
 	sudo nextcloud.occ config:system:set overwrite.cli.url --value="<HTTPS://CLOUD.MY.DOMAIN.TLD>" ;
+## Disable Nextcloud office
+        sudo nextcloud.occ app:disable office
 ## 1. Disable CODE ##
 	sudo nextcloud.occ app:disable richdocumentscode ;
 ## 2. Disable Nextcloud office ##
