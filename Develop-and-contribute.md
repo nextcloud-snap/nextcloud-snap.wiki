@@ -157,11 +157,11 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 #################################################################################
 ### connect snap interfaces ###
 # snap connect external media
-        sudo snap connect nextcloud:removable-media
+    sudo snap connect nextcloud:removable-media
 # snap connect network observe
-        sudo snap connect nextcloud:network-observe
+    sudo snap connect nextcloud:network-observe
 # snap enable HTTP compression
-        sudo snap set nextcloud http.compression=true
+    sudo snap set nextcloud http.compression=true
 ### Nextcloud setup & configuration ###
 ## backup working config.php ##
     sudo cp /var/snap/nextcloud/current/nextcloud/config/config.php /var/snap/nextcloud/current/ ;
@@ -212,23 +212,23 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 ## auto setup Collabora built-in CODE & Nextcloud office for Nextcloud snap    ##
 #################################################################################
 ## install required packages on host ##
-	sudo apt install fontconfig glibc-source ;
+    sudo apt install fontconfig glibc-source ;
 ## Set overwrite-cli edit <HTTPS://CLOUD.MY.DOMAIN.TLD>> ##
-	sudo nextcloud.occ config:system:set overwrite.cli.url --value="<HTTPS://CLOUD.MY.DOMAIN.TLD>" ;
+    sudo nextcloud.occ config:system:set overwrite.cli.url --value="<HTTPS://CLOUD.MY.DOMAIN.TLD>" ;
 ## Disable Nextcloud office
-        sudo nextcloud.occ app:disable office
+    sudo nextcloud.occ app:disable office
 ## 1. Disable CODE ##
-	sudo nextcloud.occ app:disable richdocumentscode ;
+    sudo nextcloud.occ app:disable richdocumentscode ;
 ## 2. Disable Nextcloud office ##
-	sudo nextcloud.occ app:disable richdocuments ;
+    sudo nextcloud.occ app:disable richdocuments ;
 ## 3. Delete public_wopi configuration ##
-	sudo nextcloud.occ config:app:delete richdocuments public_wopi_url ;
+    sudo nextcloud.occ config:app:delete richdocuments public_wopi_url ;
 ## 4. Delete wopi_url configuration ##
-	sudo nextcloud.occ config:app:delete richdocuments wopi_url ;
+    sudo nextcloud.occ config:app:delete richdocuments wopi_url ;
 ## 5. Enable Nextcloud office ##
-	sudo nextcloud.occ app:enable richdocuments ;
+    sudo nextcloud.occ app:enable richdocuments ;
 ## 6. Enable CODE ##
-	sudo nextcloud.occ app:enable richdocumentscode ;
+    sudo nextcloud.occ app:enable richdocumentscode ;
 
 exit
 ```
