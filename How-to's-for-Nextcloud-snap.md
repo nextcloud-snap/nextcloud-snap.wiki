@@ -18,7 +18,7 @@
 * [How to enable video previews for Nextcloud snap](https://github.com/yannicklescure/wiki-md/blob/main/nextcloud/enable-video-previews-for-nextcloud-snap.md)
 * [How to cleanup database and files maintenance](https://github.com/nextcloud-snap/nextcloud-snap/wiki/database%E2%80%90apps%E2%80%90files%E2%80%90maintenance)
 * [TTY/SSH web-shell in Nextcloud](https://github.com/scubamuc/wiki-md/blob/scubamuc-wiki/SYSTEM.ttyd-shell-in-a-browser.md)
-* [CUSTOM-CA-FOR-LDAPS](https://github.com/lug-gh/wiki-md/blob/main/NEXTCLOUD.snap--CUSTOM-CA-FOR-LDAPS_wiki.md)
+* [Custom CA for LDAPS in Nextcloud snap](https://github.com/lug-gh/wiki-md/blob/main/NEXTCLOUD.snap--CUSTOM-CA-FOR-LDAPS_wiki.md)
 
 # Users wiki docs and how-to's
 
