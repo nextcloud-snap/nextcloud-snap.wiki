@@ -27,7 +27,7 @@
 * [**Managing logs**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-logs)
 * [**Managing services**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-services)
 * [**Managing cron**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-cron)
-* [**Managing HTTPS encryption**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS))
+* [**Managing HTTP encryption**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Managing-HTTP-encryption-(HTTPS))
 * [**OCC management console**](https://github.com/nextcloud-snap/nextcloud-snap/wiki/OCC-management-console)
 
 ## Manage Nextcloud snap data
