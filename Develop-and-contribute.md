@@ -110,7 +110,7 @@ as soon a pull requests have bee merged into `develop`, the beta release is crea
 ### procedure:
 * create an issue `-- Testing XX.X.X develop, latest/beta = XCX.X.Xsnap1 --`
 * install nextcloud snap `latest/beta`
-* run tests as described below
+* run tests as [recommended below](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Develop-and-contribute#testing-or-fresh-install-nextcloud-snap) --> feel free to deviate as you prefer!
 * confirm tests in issue
 * wait for nextcloud-snap-devs to release and close issue 
 
