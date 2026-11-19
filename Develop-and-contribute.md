@@ -111,8 +111,8 @@ as soon a pull requests have bee merged into `develop`, the beta release is crea
 * create an issue `-- Testing XX.X.X develop, latest/beta = XCX.X.Xsnap1 --`
 * install nextcloud snap `latest/beta`
 * run tests as [recommended below](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Develop-and-contribute#testing-or-fresh-install-nextcloud-snap) --> feel free to deviate as you prefer!
-* confirm tests in issue
-* wait for nextcloud-snap-devs to release and close issue 
+* confirm tests in issue, screenshots are welcome but not necessary, upon test failure, run [debugging script](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Issue-Debugging-Scripts#debugging-script)
+* wait for nextcloud-snap-devs to confirm, release and close issue 
 
 ### 
     
