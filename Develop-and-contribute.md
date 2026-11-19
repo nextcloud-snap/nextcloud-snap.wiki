@@ -103,14 +103,26 @@ or any other releasesee: [check channels and releases](https://github.com/nextcl
 
     sudo snap install nextcloud --channel=33/stable 
 
+## Testing beta releases
+
+as soon a pull requests have bee merged into develop, the beta release is created automatically and includes all merged PR's. This is the ideal time for tesing beta releases and wher the community is welcome to help testing 👍 
+
+### procedure:
+* create an issue `-- Testing XX.X.X develop, latest/beta = XCX.X.Xsnap1 --`
+* install nextcloud snap `latest/beta`
+* run tests as described below
+* confirm tests in issue
+* wait for nextcloud-snap-devs to release and close issue 
+
+### 
+    
+    sudo snap install nextcloud --channel=latest/beta
+
 ## Testing pull requests
 
 You can test the changes you see in the pull request by installing the snap from that channel:
 
     sudo snap install nextcloud --channel=beta/pr-<number>
-or
-    
-    sudo snap install nextcloud --channel=latest/beta
 
 ----
 ## Testing or fresh install Nextcloud snap
