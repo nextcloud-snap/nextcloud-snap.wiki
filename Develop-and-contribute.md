@@ -105,7 +105,7 @@ or any other releasesee: [check channels and releases](https://github.com/nextcl
 
 ## Testing beta releases
 
-as soon a pull requests have bee merged into develop, the beta release is created automatically and includes all merged PR's. This is the ideal time for tesing beta releases and wher the community is welcome to help testing 👍 
+as soon a pull requests have bee merged into `develop`, the beta release is created automatically and includes all merged PR's. This is the ideal time for testing beta releases and where the community is most welcome to help testing 👍 
 
 ### procedure:
 * create an issue `-- Testing XX.X.X develop, latest/beta = XCX.X.Xsnap1 --`
