@@ -221,7 +221,7 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 ## check if anything failed
 2> /dev/null && echo     everything went OK || echo     something went wrong!
 
-##exit
+exit
 ```
 
 #### Example test result
