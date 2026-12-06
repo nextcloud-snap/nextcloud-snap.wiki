@@ -158,6 +158,7 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 
 ```bash
  #!/bin/bash
+##    set -e
 #################################################################################
                 ## -scubamuc- https://scubamuc.github.io/ ##
 ## Setup Nextcloud snap testing environment --> LXC, bare-metal, VM etc...
@@ -219,7 +220,7 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
     sudo nextcloud.occ app:disable app_api &&
     echo ""
 ## check if anything failed
-2> /dev/null && echo OK || echo Failed
+# 2> /dev/null && echo OK || echo Failed
 
 exit
 ```
