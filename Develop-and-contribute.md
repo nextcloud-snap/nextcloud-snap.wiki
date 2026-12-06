@@ -217,9 +217,9 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
     sudo nextcloud.occ app:enable notify_push &&
 ## disable appapi
     sudo nextcloud.occ app:disable app_api &&
-
+    echo ""
 ## check if anything failed
-2> /dev/null && echo OK || echo Failed
+2> /dev/null && echo     everything went OK || echo     something went wrong!
 
 ##exit
 ```
