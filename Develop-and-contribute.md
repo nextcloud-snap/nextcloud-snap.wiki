@@ -275,7 +275,7 @@ For quick (5 to 10 min.) automated fresh install tests;
 >
 > **read the script** :eyes: *edit* and *replace* `<variables>` & values :exclamation:
 
-```
+```bash
  #!/bin/bash
 ## Stop execution on the first error
     set -e
