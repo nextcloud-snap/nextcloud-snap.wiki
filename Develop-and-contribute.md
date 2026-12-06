@@ -159,7 +159,7 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 ```bash
  #!/bin/bash
 ## Stop execution on the first error
-#    set -e
+    set -e
 #################################################################################
                 ## -scubamuc- https://scubamuc.github.io/ ##
 ## Setup Nextcloud snap testing environment --> LXC, bare-metal, VM etc...
