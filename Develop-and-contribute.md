@@ -218,7 +218,10 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
 ## disable appapi
     sudo nextcloud.occ app:disable app_api &&
 
-exit
+## check if anything failed
+2> /dev/null && echo OK || echo Failed
+
+##exit
 ```
 
 #### Example test result
