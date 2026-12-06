@@ -277,6 +277,8 @@ For quick (5 to 10 min.) automated fresh install tests;
 
 ```
  #!/bin/bash
+## Stop execution on the first error
+    set -e
 #################################################################################
                 ## -scubamuc- https://scubamuc.github.io/ ##
 ## Setup Nextcloud snap testing environment --> VPS                            
