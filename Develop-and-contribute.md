@@ -137,6 +137,16 @@ The method below enables quick PR testing (_10-15 minutes per test, depending on
 
 Set up a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager) pointing to your test domain `testcloud.mydomain.tld` and get an SSL certificate for that test domain.
 
+#### Expected results
+
+* Nextcloud-snap fresh install tests ✔️
+  * Default Nextcloud recommended app install wizard ✔️
+* Ubuntu LTS system check ✔️
+* Nextcloud snap services check ✔️
+* Nextcloud configuration & logs check ✔️
+  * Built-in Collabora CODE & Nextcloud Office (Collabora) ✔️
+* Security scan check ✔️
+
 #### Procedure
 
 Assuming you're running your tests behind a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager)
