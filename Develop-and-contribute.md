@@ -73,7 +73,7 @@ When you're satisfied with your tinkering, you can uninstall the Nextcloud snap 
 
     sudo snap remove nextcloud
 
-# Pull requests
+## Testing Pull requests
 
 :warning: **Anyone can create a pull request**. Make sure you trust the author and/or the changes made by the author before installing a snap automatically built from the pull request. :warning:
 
@@ -83,9 +83,7 @@ Whenever someone creates (or pushes an update to) a pull request, a snap is auto
 
 [[images/pr-snap-builder.png]]
 
-# Testing
-
-## Channels
+## Testing Channels
 
 List all available channels:
 
@@ -125,11 +123,11 @@ You can test the changes you see in the pull request by installing the snap from
     sudo snap install nextcloud --channel=beta/pr-<number>
 
 ----
-## Testing or fresh install Nextcloud snap
+## Nextcloud-snap fresh install tests
 
 ### Setup testing environment per script (optional)
 
-Create your testing environment on a dedicated machine, VM or container. Example LXD/LXC [reference and specs](https://github.com/scubamuc/scubamuc.github.io). You can also test on your productive system... but things could break.
+Create your testing environment on a dedicated machine, VM or container. Example LXD/LXC [reference and specs](https://github.com/scubamuc/scubamuc.github.io). You can also test on your productive system... be sure to backup as things could break.
 
 You may want to automate installation for testing, thus maintaining a reproducible environment. No need to do repetitive stuff if you can automate it. See also [Nextcloud snap auto install example](https://github.com/nextcloud-snap/nextcloud-snap/wiki/Develop-and-contribute#example-script) for quick automated fresh install tests on a dedicated machine, VM or container using an auto install script.
 
@@ -137,15 +135,15 @@ The method below enables quick PR testing (_10-15 minutes per test, depending on
 
 Set up a [reverse proxy](https://github.com/nextcloud-snap/nextcloud-snap/wiki/NGINX-proxy-manager) pointing to your test domain `testcloud.mydomain.tld` and get an SSL certificate for that test domain.
 
-#### Expected results
+#### Default Nextcloud-snap fresh install tests
 
-* Nextcloud-snap fresh install tests ✔️
-  * Default Nextcloud recommended app install wizard ✔️
-* Ubuntu LTS system check ✔️
-* Nextcloud snap services check ✔️
-* Nextcloud configuration & logs check ✔️
-  * Built-in Collabora CODE & Nextcloud Office (Collabora) ✔️
-* Security scan check ✔️
+* Nextcloud-snap fresh install tests :heavy_check_mark: 
+  * Default Nextcloud recommended app install wizard :heavy_check_mark: 
+* Ubuntu LTS system check :heavy_check_mark: 
+* Nextcloud snap services check :heavy_check_mark: 
+* Nextcloud configuration & logs check :heavy_check_mark: 
+  * Built-in Collabora CODE & Nextcloud Office (Collabora) :heavy_check_mark: 
+* Security scan check :heavy_check_mark: 
 
 #### Procedure
 
