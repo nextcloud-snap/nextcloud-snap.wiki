@@ -73,6 +73,10 @@ When you're satisfied with your tinkering, you can uninstall the Nextcloud snap 
 
     sudo snap remove nextcloud
 
+----
+
+# Testing
+
 ## Testing Pull requests
 
 :warning: **Anyone can create a pull request**. Make sure you trust the author and/or the changes made by the author before installing a snap automatically built from the pull request. :warning:
