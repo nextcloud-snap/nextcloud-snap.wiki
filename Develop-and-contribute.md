@@ -234,6 +234,9 @@ Assuming you're running your tests behind a [reverse proxy](https://github.com/n
     echo ""
 ## check if anything failed
 # 2> /dev/null && echo OK || echo Failed
+## Final verification step
+   echo "Running final verification..."
+   sudo nextcloud.occ status ;
 
 ```
 
